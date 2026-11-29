@@ -199,21 +199,44 @@ export default function MarketingOsPage() {
   useEffect(() => {
     let cancelled = false
     setState({ status: 'loading', page: null })
-    fetch(`${SERVICE_OS_API_BASE}/marketing-os/pages/by-url?path=${encodeURIComponent(path)}`)
-      .then(async (res) => {
-        if (res.status === 404) return { notFound: true }
-        if (!res.ok) throw new Error(`by-url ${res.status}`)
-        const json = await res.json()
-        return { page: json?.data || null }
-      })
-      .then((result) => {
+    const fetchPage = async (p) => {
+      const res = await fetch(`${SERVICE_OS_API_BASE}/marketing-os/pages/by-url?path=${encodeURIComponent(p)}`)
+      if (res.status === 404) return null
+      if (!res.ok) throw new Error(`by-url ${res.status}`)
+      const json = await res.json()
+      return json?.data || null
+    }
+    /* PT-227 D-3: forgiving city slugs. A /service-areas/<variant> address
+       (dania, dania-beach-fl, dania-beach-florida) used to dead-end at the
+       404 even though the real city page exists. Try the canonical forms
+       before giving up: strip a -fl / -florida suffix, then known aliases. */
+    const candidatesFor = (p) => {
+      const m = p.match(/^\/service-areas\/([^/]+)$/)
+      if (!m) return []
+      const slug = m[1]
+      const out = []
+      if (slug.endsWith('-florida')) out.push(slug.slice(0, -'-florida'.length))
+      if (slug.endsWith('-fl')) out.push(slug.slice(0, -'-fl'.length))
+      const aliases = { dania: 'dania-beach' }
+      if (aliases[slug]) out.push(aliases[slug])
+      return out.map((s) => `/service-areas/${s}`)
+    }
+    ;(async () => {
+      try {
+        let page = await fetchPage(path)
+        if (!page) {
+          for (const cand of candidatesFor(path)) {
+            page = await fetchPage(cand)
+            if (page) break
+          }
+        }
         if (cancelled) return
-        if (result.notFound || !result.page) setState({ status: 'not-found', page: null })
-        else setState({ status: 'ready', page: result.page })
-      })
-      .catch(() => {
+        if (!page) setState({ status: 'not-found', page: null })
+        else setState({ status: 'ready', page })
+      } catch {
         if (!cancelled) setState({ status: 'error', page: null })
-      })
+      }
+    })()
     return () => {
       cancelled = true
     }

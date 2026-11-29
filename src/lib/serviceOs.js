@@ -416,7 +416,7 @@ export function openTurboSearch() {
   if (typeof window === 'undefined') return
   let tries = 0
   const clickBtn = () => {
-    const btn = document.querySelector('.tsw-btn')
+    const btn = document.querySelector('.tsq-btn') || document.querySelector('.tsw-btn')
     if (btn) {
       btn.click()
       return
