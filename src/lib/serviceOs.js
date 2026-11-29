@@ -406,6 +406,26 @@ export function openSpeedy() {
   }
 }
 
+/**
+ * Open the Turbo Search panel. The embed (turbo-search-embed.js, loaded
+ * by the page template) exposes no API — its floating button (.tsw-btn)
+ * is the open trigger — so click it, retrying briefly in case the
+ * deferred embed script has not run yet.
+ */
+export function openTurboSearch() {
+  if (typeof window === 'undefined') return
+  let tries = 0
+  const clickBtn = () => {
+    const btn = document.querySelector('.tsw-btn')
+    if (btn) {
+      btn.click()
+      return
+    }
+    if (tries++ < 20) setTimeout(clickBtn, 150)
+  }
+  clickBtn()
+}
+
 export function trackByToken(token) {
   const t = encodeURIComponent(String(token || '').trim())
   return api(`/tracking/by-token/${t}`)

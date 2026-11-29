@@ -171,6 +171,41 @@ section {
   background-color: #fff;
 }
 
+.turbo-search-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background-color: #0A265C;
+  color: #fff;
+  padding: 8px 18px;
+  border: 2px solid #E31E24;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.turbo-search-btn svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+.turbo-search-btn:hover {
+  background-color: #0d3176;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 38, 92, 0.35);
+}
+
+.turbo-search-btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
 .portal-login-btn {
   background-color: #0f77cc;
   color: #fff;
