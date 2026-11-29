@@ -211,13 +211,13 @@ export default function MarketingOsPage() {
        404 even though the real city page exists. Try the canonical forms
        before giving up: strip a -fl / -florida suffix, then known aliases. */
     const candidatesFor = (p) => {
-      const m = p.match(/^\/service-areas\/([^/]+)$/)
+      const m = p.match(/^\/service-areas\/([^/]+)\/?$/)
       if (!m) return []
       const slug = m[1]
       const out = []
       if (slug.endsWith('-florida')) out.push(slug.slice(0, -'-florida'.length))
       if (slug.endsWith('-fl')) out.push(slug.slice(0, -'-fl'.length))
-      const aliases = { dania: 'dania-beach' }
+      const aliases = { dania: 'dania-beach', 'ft-lauderdale': 'fort-lauderdale' }
       if (aliases[slug]) out.push(aliases[slug])
       return out.map((s) => `/service-areas/${s}`)
     }
