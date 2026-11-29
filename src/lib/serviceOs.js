@@ -426,6 +426,20 @@ export function openTurboSearch() {
   clickBtn()
 }
 
+export function openGuide() {
+  if (typeof window === 'undefined') return
+  let tries = 0
+  const clickBtn = () => {
+    const btn = document.querySelector('.sg-btn')
+    if (btn) {
+      btn.click()
+      return
+    }
+    if (tries++ < 20) setTimeout(clickBtn, 150)
+  }
+  clickBtn()
+}
+
 export function trackByToken(token) {
   const t = encodeURIComponent(String(token || '').trim())
   return api(`/tracking/by-token/${t}`)

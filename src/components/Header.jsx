@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { SERVICE_OS_LINKS, SERVICE_OS_WEB, openSpeedy, openTurboSearch, useAttributionSearch, withAttribution } from '../lib/serviceOs'
+import { SERVICE_OS_LINKS, SERVICE_OS_WEB, openSpeedy, openGuide, openTurboSearch, useAttributionSearch, withAttribution } from '../lib/serviceOs'
 import { ShieldBadge } from './RacingMotifs'
 
 function Header() {
@@ -108,6 +108,16 @@ function Header() {
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3" /><path d="M15.6 15.6 20.4 20.4" /></svg>
               Turbo Search
+            </button>
+            <button
+              type="button"
+              className="guide-btn"
+              onClick={openGuide}
+              aria-label="Open the Speedy Guide — go anywhere on this site"
+              title="Speedy Guide"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M15.5 8.5l-2.1 4.9-4.9 2.1 2.1-4.9z" fill="currentColor" stroke="none" /></svg>
+              Guide
             </button>
             <Link
               to="/account"

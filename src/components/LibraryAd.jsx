@@ -34,7 +34,7 @@ const CSS = `
 .tlad{max-width:1120px;margin:30px auto;padding:0 20px}
 .tlad-card{display:block;position:relative;background:#0a1a33;border-radius:16px;overflow:hidden;text-decoration:none}
 .tlad-card img{width:100%;height:auto;display:block}
-.tlad-chip{position:absolute;left:16px;bottom:16px;background:#e63946;color:#fff;font-weight:800;font-size:14.5px;border-radius:999px;padding:9px 16px;line-height:1;box-shadow:0 4px 14px rgba(4,12,28,.35)}
+.tlad-chip{position:absolute;right:16px;bottom:16px;background:#e63946;color:#fff;font-weight:800;font-size:14.5px;border-radius:999px;padding:9px 16px;line-height:1;box-shadow:0 4px 14px rgba(4,12,28,.35)}
 .tlad-text{padding:30px 28px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
 .tlad-headline{font-size:clamp(22px,3.4vw,30px);font-weight:800;color:#fff;line-height:1.2;margin:0}
 .tlad-subline{font-size:16px;color:#c8d2e0;line-height:1.5;margin:0}
