@@ -560,26 +560,25 @@
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 12px;
   min-width: 0;
-  padding: 12px 6px;
+  padding: 12px 4px;
   text-align: center;
 }
 
 .zip-directory-metric dt {
   color: rgba(255, 255, 255, 0.7);
-  font-size: 0.68rem;
+  font-size: 0.6rem;
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0;
   margin-bottom: 6px;
-  overflow-wrap: break-word;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .zip-directory-metric dd {
   color: #fff;
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 800;
   margin: 0;
-  overflow-wrap: break-word;
   text-transform: none;
 }
 
