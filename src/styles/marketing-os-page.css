@@ -139,6 +139,16 @@
   background: #c92622;
 }
 
+.mop-btn-wa {
+  background: #22c05e;
+  border-color: #22c05e;
+  color: #fff;
+}
+
+.mop-btn-wa:hover {
+  background: #16a34a;
+}
+
 .mop-btn-ghost {
   background: transparent;
   border-color: #9db9e8;

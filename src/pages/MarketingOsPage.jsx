@@ -95,6 +95,9 @@ function Section({ section, banner }) {
               <HeroCta label={section.primaryCta} primary />
               <HeroCta label={section.secondaryCta} />
               <HeroCta label={section.tertiaryCta} />
+              <a className="mop-btn mop-btn-wa" href="https://wa.me/19549317997?text=Hi%20Top%20Speed%20Appliance%2C%20I%20need%20appliance%20repair" target="_blank" rel="noopener noreferrer">
+                Chat on WhatsApp
+              </a>
             </div>
             {banner ? (
               <figure className={`ts-poster ${banner.mode === 'graphic' ? 'ts-poster-graphic' : 'ts-poster-photo'}`}>
