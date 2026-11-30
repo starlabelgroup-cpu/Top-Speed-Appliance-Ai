@@ -217,6 +217,8 @@ function ServiceDirectoryPage() {
           </div>
         </div>
       </section>
+
+      <div data-tsl-listings></div>
     </div>
   )
 }
