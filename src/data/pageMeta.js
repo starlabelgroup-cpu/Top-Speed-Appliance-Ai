@@ -84,6 +84,22 @@ const PAGE_META = {
     title: 'Refer & Earn — ApplianceReferral by Top Speed | Top Speed Appliance',
     description: 'Share your Top Speed referral code: your friend gets $25 off their first eligible repair, and you earn service credit — $25 per completed referral, rising to $35 and $50, plus milestone bonuses. Businesses and property managers refer on the partner track, same terms.',
   },
+  '/homeownersaccounts': {
+    title: 'Homeowner Accounts — Appliance Connect | Top Speed Appliance',
+    description: 'Open a free Top Speed homeowner account in Appliance Connect: book any of the 9 services, track your tech live, keep every receipt, and earn referral rewards. $99 diagnostic credited toward your approved repair.',
+  },
+  '/propertymanagersaccounts': {
+    title: 'Property Manager Accounts — Appliance Connect Pro | Top Speed Appliance',
+    description: 'One free Appliance Connect Pro account for every unit you manage: $45 per-unit service call, $185 flat labor per unit, live tracking and per-property invoices across 65 cities.',
+  },
+  '/topspeedcommercialaccounts': {
+    title: 'Top Speed Commercial Accounts | Top Speed Appliance',
+    description: 'Open a Top Speed commercial account for restaurants, laundromats and facilities: commercial appliance repair priced by written quote, dispatched through Service Setters, backed by a 90-day warranty.',
+  },
+  '/applianceprocommercialaccounts': {
+    title: 'Appliance Pro Commercial Accounts | Top Speed Appliance',
+    description: 'Appliance Pro is the commercial-only portal of Top Speed Appliance: jobs, written quotes, invoices and partner referrals for businesses, on the single Service OS.',
+  },
   '/account': {
     title: 'Your Top Speed Account — Appliance Connect | Top Speed Appliance',
     description: 'One account for your whole home: sign in to the Top Speed Service OS for your appliance garage, service history, offers and referrals.',

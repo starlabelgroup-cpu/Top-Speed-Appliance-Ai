@@ -31,6 +31,7 @@ const BrandsPage = lazy(() => import('./pages/BrandsPage'))
 const ServiceDirectoryPage = lazy(() => import('./pages/ServiceDirectoryPage'))
 const InfoPage = lazy(() => import('./pages/InfoPage'))
 const ReferPage = lazy(() => import('./pages/ReferPage'))
+const AccountLandingPage = lazy(() => import('./pages/AccountLandingPage'))
 
 /** ApplianceReferral: capture ?c=CODE on any landing/navigation. */
 function ReferralCapture() {
@@ -153,6 +154,10 @@ function AppRoutes() {
           <Route path="/appliance-repair-palm-beach-gardens-fl" element={<CityPage city="palm-beach-gardens-fl" />} />
 
           <Route path="/account" element={<AccountPage />} />
+          <Route path="/homeownersaccounts" element={<AccountLandingPage track="homeowners" />} />
+          <Route path="/propertymanagersaccounts" element={<AccountLandingPage track="property-managers" />} />
+          <Route path="/topspeedcommercialaccounts" element={<AccountLandingPage track="topspeed-commercial" />} />
+          <Route path="/applianceprocommercialaccounts" element={<AccountLandingPage track="appliance-pro-commercial" />} />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin/leads" element={<AdminLeadsPage />} />
           <Route path="/:seoSlug" element={<SeoLandingPage />} />

@@ -2124,3 +2124,13 @@
 .ts-fleet-tile { margin: 0; background: #fff; border: 1.5px solid #D8E2F2; border-radius: 14px; padding: 16px 8px 12px; }
 .ts-fleet-tile img { width: 96px; height: 64px; }
 .ts-fleet-tile figcaption { margin-top: 8px; font-size: 13px; font-weight: 600; color: #0C1B31; }
+
+/* --- Account landing pages (2026-11-30) --- */
+.al-eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E94E5C;margin:26px 0 6px}
+.al-ctas{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
+.al-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:26px 0}
+.al-card{background:#0d1b31;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:20px}
+.al-card h3{margin:0 0 8px;font-size:1.05rem;color:#fff}
+.al-card p{margin:0;line-height:1.55;color:#b9c7da}
+.al-note{line-height:1.6;color:#8fa3bc;border-top:1px solid rgba(255,255,255,.08);padding-top:16px}
+@media (max-width:760px){.al-grid{grid-template-columns:1fr}}

@@ -812,6 +812,22 @@
       "destination": "/index.html"
     },
     {
+      "source": "/homeownersaccounts",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/propertymanagersaccounts",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/topspeedcommercialaccounts",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/applianceprocommercialaccounts",
+      "destination": "/index.html"
+    },
+    {
       "source": "/miami",
       "destination": "/index.html"
     },
