@@ -619,6 +619,9 @@ const ServicePageComponent = ({ service }) => {
       <a href={PHONE_HREF} className="cta-button cta-secondary" onClick={() => trackEvent('click_call')}>
         Call to Book: {PHONE_DISPLAY}
       </a>
+      <a href="https://wa.me/19549317997?text=Hi%20Top%20Speed%20Appliance%2C%20I%20need%20appliance%20repair" className="cta-button cta-wa" target="_blank" rel="noopener noreferrer">
+        Chat on WhatsApp
+      </a>
     </div>
   )
 

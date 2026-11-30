@@ -143,6 +143,9 @@ const CityPageComponent = ({ city }) => {
               <span className="ts-eyebrow-icon" aria-hidden="true"><RacingIcon name="sign" size={18} /></span>
               <svg className="fxi" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="3.4" stroke="#E8322E"/><circle cx="12" cy="12" r="1" fill="#E8322E" stroke="none"/></svg> Schedule Service Today
             </button>
+            <a href="https://wa.me/19549317997?text=Hi%20Top%20Speed%20Appliance%2C%20I%20need%20appliance%20repair" className="cta-button cta-wa" target="_blank" rel="noopener noreferrer">
+              Chat on WhatsApp
+            </a>
           </div>
         </div>
       </section>

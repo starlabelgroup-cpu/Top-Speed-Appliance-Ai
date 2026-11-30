@@ -101,6 +101,17 @@
   border: 2px solid white;
 }
 
+.cta-wa {
+  background: #22c05e;
+  color: white;
+  border: 2px solid #22c05e;
+}
+
+.cta-wa:hover {
+  background: #16a34a;
+  transform: translateY(-2px);
+}
+
 .cta-secondary:hover {
   background: white;
   color: #d10000;

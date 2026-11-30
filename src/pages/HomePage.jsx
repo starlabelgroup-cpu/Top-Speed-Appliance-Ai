@@ -107,7 +107,7 @@ export default function HomePage() {
             </ul>
             <div className="os-hero-links">
               <a className="sms" href="sms:+18444607038"><svg className="fxi" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 5.5A1.8 1.8 0 0 1 5.8 3.7h12.4A1.8 1.8 0 0 1 20 5.5v8.3a1.8 1.8 0 0 1-1.8 1.8H13l-4.6 3.9v-3.9H5.8A1.8 1.8 0 0 1 4 13.8z"/><path d="M7.6 9.3h.01M12 9.3h.01M16.4 9.3h.01" strokeWidth="2.6" stroke="#E8322E"/></svg> Text Us</a>
-              <a className="wa" href="https://wa.me/18444607038" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a className="wa" href="https://wa.me/19549317997?text=Hi%20Top%20Speed%20Appliance%2C%20I%20need%20appliance%20repair" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             </div>
           </div>
           <div id="meet-speedy">
