@@ -28,7 +28,7 @@ const TRACKS = {
     note: 'Honest pricing: the $99 residential diagnostic is collected at booking and credited in full toward your approved repair. Repair labor is a flat $210 and every repair is backed by a 90-day parts & labor warranty. Mon–Fri, 8am–7pm · 65 cities across Broward, Palm Beach & Miami-Dade.',
     ctas: [
       { label: 'Create your free account', href: SERVICE_OS_LINKS.signup, style: 'red' },
-      { label: 'Open Appliance Connect', href: SERVICE_OS_LINKS.app, style: 'ghost' },
+      { label: 'Sign in to Appliance Connect', href: SERVICE_OS_LINKS.app, style: 'ghost' },
       { label: 'Book a repair', to: '/book', style: 'ghost' },
     ],
   },
@@ -45,7 +45,7 @@ const TRACKS = {
     note: 'Accounts are free and complete on the spot — you pay only for booked work at the property-manager rate. Mon–Fri, 8am–7pm · 65 cities across Broward, Palm Beach & Miami-Dade · 90-day parts & labor warranty on repairs.',
     ctas: [
       { label: 'Create your free account', href: SERVICE_OS_LINKS.signup, style: 'red' },
-      { label: 'Open Appliance Connect Pro', href: SERVICE_OS_LINKS.connectProApp, style: 'ghost' },
+      { label: 'Sign in to Appliance Connect Pro', href: SERVICE_OS_LINKS.connectProApp, style: 'ghost' },
       { label: 'Property manager details', href: SERVICE_OS_LINKS.propertyManagers, style: 'ghost' },
     ],
   },
@@ -62,6 +62,7 @@ const TRACKS = {
     note: 'Open Monday–Friday, 8am–7pm across 65 cities in Broward, Palm Beach & Miami-Dade. Commercial accounts are free to open — you pay only for approved, quoted work.',
     ctas: [
       { label: 'Open Appliance Pro', href: SERVICE_OS_LINKS.appliancePro, style: 'red' },
+      { label: 'Sign in to Appliance Pro', href: SERVICE_OS_LINKS.appliancePro, style: 'ghost' },
       { label: 'Create your free account', href: SERVICE_OS_LINKS.signup, style: 'ghost' },
       { label: 'Book service', to: '/book', style: 'ghost' },
     ],
@@ -79,6 +80,7 @@ const TRACKS = {
     note: 'Accounts are free and complete on the spot. Commercial work is priced by written quote. Mon–Fri, 8am–7pm · 65 cities across Broward, Palm Beach & Miami-Dade.',
     ctas: [
       { label: 'Open Appliance Pro', href: SERVICE_OS_LINKS.appliancePro, style: 'red' },
+      { label: 'Sign in to Appliance Pro', href: SERVICE_OS_LINKS.appliancePro, style: 'ghost' },
       { label: 'Create your free account', href: SERVICE_OS_LINKS.signup, style: 'ghost' },
       { label: 'Book service', to: '/book', style: 'ghost' },
     ],
