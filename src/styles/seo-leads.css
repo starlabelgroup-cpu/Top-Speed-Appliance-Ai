@@ -559,23 +559,27 @@
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 12px;
-  padding: 12px;
+  min-width: 0;
+  padding: 12px 6px;
   text-align: center;
 }
 
 .zip-directory-metric dt {
   color: rgba(255, 255, 255, 0.7);
-  font-size: 0.78rem;
+  font-size: 0.68rem;
   font-weight: 700;
+  letter-spacing: 0.03em;
   margin-bottom: 6px;
+  overflow-wrap: break-word;
   text-transform: uppercase;
 }
 
 .zip-directory-metric dd {
   color: #fff;
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 800;
   margin: 0;
+  overflow-wrap: break-word;
   text-transform: none;
 }
 
