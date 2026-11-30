@@ -1020,6 +1020,318 @@
       "destination": "/index.html"
     },
     {
+      "source": "/appliance-repair-dania",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-dania",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-dania",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-dania",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-dania",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-dania",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-hallandale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-hallandale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-hallandale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-hallandale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-hallandale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-hallandale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-north-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-north-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-north-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-north-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-north-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-north-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-southwest-ranches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-southwest-ranches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-southwest-ranches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-southwest-ranches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-southwest-ranches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-southwest-ranches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-oakland-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-oakland-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-oakland-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-oakland-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-oakland-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-oakland-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-tamarac",
+      "destination": "/index.html"
+    },
+    {
       "source": "/blog/:slug",
       "destination": "/index.html"
     },
