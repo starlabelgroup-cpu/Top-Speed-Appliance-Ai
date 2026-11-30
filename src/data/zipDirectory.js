@@ -1,18 +1,5 @@
 export const ZIP_DIRECTORY = [
   {
-    "zip": "00041",
-    "city": "West Broward County",
-    "state": "FL",
-    "population": -99,
-    "populationDensity": -99,
-    "areaSquareMiles": 798.15,
-    "county": "Broward County",
-    "areaCodes": [
-      "954",
-      "754"
-    ]
-  },
-  {
     "zip": "33004",
     "city": "Dania",
     "state": "FL",
@@ -196,7 +183,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33063",
-    "city": "Pompano Beach",
+    "city": "Margate",
     "state": "FL",
     "population": 54053,
     "populationDensity": 5907.43,
@@ -222,7 +209,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33065",
-    "city": "Pompano Beach",
+    "city": "Coral Springs",
     "state": "FL",
     "population": 52621,
     "populationDensity": 6076.33,
@@ -235,7 +222,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33066",
-    "city": "Pompano Beach",
+    "city": "Coconut Creek",
     "state": "FL",
     "population": 16729,
     "populationDensity": 5260.6900000000005,
@@ -248,7 +235,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33067",
-    "city": "Pompano Beach",
+    "city": "Coconut Creek",
     "state": "FL",
     "population": 27443,
     "populationDensity": 2522.33,
@@ -261,7 +248,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33068",
-    "city": "Pompano Beach",
+    "city": "North Lauderdale",
     "state": "FL",
     "population": 53317,
     "populationDensity": 8856.64,
@@ -287,7 +274,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33071",
-    "city": "Pompano Beach",
+    "city": "Coral Springs",
     "state": "FL",
     "population": 39469,
     "populationDensity": 4939.8,
@@ -300,7 +287,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33073",
-    "city": "Pompano Beach",
+    "city": "Coconut Creek",
     "state": "FL",
     "population": 32558,
     "populationDensity": 3746.61,
@@ -313,7 +300,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33076",
-    "city": "Pompano Beach",
+    "city": "Parkland",
     "state": "FL",
     "population": 35317,
     "populationDensity": 2875.98,
@@ -430,7 +417,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33313",
-    "city": "Fort Lauderdale",
+    "city": "Lauderhill",
     "state": "FL",
     "population": 58855,
     "populationDensity": 9664.2,
@@ -443,7 +430,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33314",
-    "city": "Fort Lauderdale",
+    "city": "Davie",
     "state": "FL",
     "population": 24163,
     "populationDensity": 2748.92,
@@ -482,7 +469,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33317",
-    "city": "Fort Lauderdale",
+    "city": "Plantation",
     "state": "FL",
     "population": 37222,
     "populationDensity": 3861.2000000000003,
@@ -495,7 +482,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33319",
-    "city": "Fort Lauderdale",
+    "city": "Lauderhill",
     "state": "FL",
     "population": 49357,
     "populationDensity": 6932.16,
@@ -508,7 +495,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33321",
-    "city": "Fort Lauderdale",
+    "city": "Tamarac",
     "state": "FL",
     "population": 46468,
     "populationDensity": 5673.75,
@@ -521,7 +508,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33322",
-    "city": "Fort Lauderdale",
+    "city": "Plantation",
     "state": "FL",
     "population": 38440,
     "populationDensity": 6696.860000000001,
@@ -534,7 +521,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33323",
-    "city": "Fort Lauderdale",
+    "city": "Sunrise",
     "state": "FL",
     "population": 20457,
     "populationDensity": 2525.56,
@@ -547,7 +534,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33324",
-    "city": "Fort Lauderdale",
+    "city": "Plantation",
     "state": "FL",
     "population": 46782,
     "populationDensity": 4868.05,
@@ -560,7 +547,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33325",
-    "city": "Fort Lauderdale",
+    "city": "Davie",
     "state": "FL",
     "population": 28870,
     "populationDensity": 3042.15,
@@ -573,7 +560,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33326",
-    "city": "Fort Lauderdale",
+    "city": "Weston",
     "state": "FL",
     "population": 33307,
     "populationDensity": 3832.8,
@@ -586,7 +573,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33327",
-    "city": "Fort Lauderdale",
+    "city": "Weston",
     "state": "FL",
     "population": 23603,
     "populationDensity": 2823.33,
@@ -599,7 +586,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33328",
-    "city": "Fort Lauderdale",
+    "city": "Davie",
     "state": "FL",
     "population": 26823,
     "populationDensity": 2925.08,
@@ -612,7 +599,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33330",
-    "city": "Fort Lauderdale",
+    "city": "Southwest Ranches",
     "state": "FL",
     "population": 16421,
     "populationDensity": 1476.71,
@@ -625,7 +612,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33331",
-    "city": "Fort Lauderdale",
+    "city": "Southwest Ranches",
     "state": "FL",
     "population": 22516,
     "populationDensity": 1876.33,
@@ -638,7 +625,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33332",
-    "city": "Fort Lauderdale",
+    "city": "Weston",
     "state": "FL",
     "population": 11695,
     "populationDensity": 753.54,
@@ -651,7 +638,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33334",
-    "city": "Fort Lauderdale",
+    "city": "Oakland Park",
     "state": "FL",
     "population": 29851,
     "populationDensity": 6006.24,
@@ -664,7 +651,7 @@ export const ZIP_DIRECTORY = [
   },
   {
     "zip": "33351",
-    "city": "Fort Lauderdale",
+    "city": "Tamarac",
     "state": "FL",
     "population": 35119,
     "populationDensity": 5902.35,

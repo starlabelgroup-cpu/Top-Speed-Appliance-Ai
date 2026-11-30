@@ -39,7 +39,7 @@ export default function ZipDirectory() {
 
   const normalizedSearch = searchTerm.trim().toLowerCase()
   const totalZipCount = ZIP_DIRECTORY.length
-  const countyCount = COUNTY_OPTIONS.length
+  const cityCount = new Set(ZIP_DIRECTORY.map(entry => entry.city)).size
 
   const filteredZips = useMemo(() => {
     let baseList = normalizedSearch
@@ -91,7 +91,7 @@ export default function ZipDirectory() {
           <p className="zip-directory-badge">Official ZIP Directory</p>
           <h2 className="zip-directory-title">Full Searchable ZIP Coverage</h2>
           <p className="zip-directory-description">
-            Cross-reference every South Florida ZIP we service. Share these links in directory listings, concierge scripts, and QR flyers.
+            Cross-reference every Broward County ZIP we service. Share these links in directory listings, concierge scripts, and QR flyers.
           </p>
         </div>
         <div className="zip-directory-summary">
@@ -110,8 +110,8 @@ export default function ZipDirectory() {
             </span>
           </div>
           <div className="zip-directory-summary-item">
-            <span className="zip-directory-summary-label">Counties Covered</span>
-            <span className="zip-directory-summary-value">{countyCount}</span>
+            <span className="zip-directory-summary-label">Cities Covered</span>
+            <span className="zip-directory-summary-value">{cityCount}</span>
           </div>
         </div>
       </div>

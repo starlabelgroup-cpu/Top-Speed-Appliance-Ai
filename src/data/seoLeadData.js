@@ -43,7 +43,20 @@ export const SEO_CITIES_BY_COUNTY = {
     'Coral Springs',
     'Pompano Beach',
     'Sunrise',
-    'Deerfield Beach'
+    'Deerfield Beach',
+    'Dania',
+    'Hallandale',
+    'Margate',
+    'Coconut Creek',
+    'North Lauderdale',
+    'Parkland',
+    'Lauderhill',
+    'Plantation',
+    'Davie',
+    'Weston',
+    'Southwest Ranches',
+    'Oakland Park',
+    'Tamarac'
   ],
   'miami-dade-county': [
     'Miami',
