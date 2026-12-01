@@ -21,10 +21,23 @@ const INFO_PAGES = {
           'Commercial and installation jobs are quoted after an assessment',
         ],
       },
+      {
+        title: 'The Rate Card',
+        items: [
+          'Residential diagnostic — $99, collected at booking and credited in full toward an approved repair (still due if you decline the repair)',
+          'Residential repair labor — $210 flat',
+          'Installation labor — $150 flat',
+          'Property managers — $45 per-unit service call + $185 labor per unit',
+          'Commercial — priced by written quote; the $99 diagnostic never applies to commercial work',
+          'Parts and materials — priced separately in your written quote',
+          'No work is ever done without your approved written quote',
+        ],
+      },
     ],
     faqs: [
-      { question: 'Do I pay if I do not approve the repair?', answer: 'Call us for the current diagnostic policy before booking so you know what applies to your visit.' },
-      { question: 'Is pricing the same for every appliance?', answer: 'Repair pricing depends on the appliance and the parts it needs. We confirm the price before any work begins.' },
+      { question: 'Do I pay if I do not approve the repair?', answer: 'Yes — the $99 residential diagnostic is due even if you decline the repair. If you approve the repair, the full $99 is credited toward it, so you never pay it twice.' },
+      { question: 'How much does a repair cost?', answer: 'Residential repair labor is $210 flat, plus any parts your appliance needs — parts are priced in the written quote you approve before work begins. Installation labor is $150 flat.' },
+      { question: 'Is pricing the same for every appliance?', answer: 'Labor is flat by job type, not by appliance. What changes from job to job is the parts your appliance needs, and those are always quoted and approved in writing first.' },
     ],
   },
   warranty: {
@@ -42,10 +55,19 @@ const INFO_PAGES = {
           'Support if the same problem returns after a covered repair',
         ],
       },
+      {
+        title: 'The 90-Day Warranty',
+        items: [
+          'Every completed repair is covered for 90 days — parts and labor',
+          'If the same problem returns within 90 days, we come back and make it right',
+          'Your warranty terms are written on your invoice',
+          'Commercial repairs carry the warranty terms stated in the written quote',
+        ],
+      },
     ],
     faqs: [
-      { question: 'How long does the warranty last?', answer: 'Our repairs are covered by a warranty on parts and labor. Ask the technician for the exact terms on your invoice.' },
-      { question: 'Does the warranty cover commercial repairs?', answer: 'Commercial repairs are covered under the terms quoted before work begins. Call to confirm the details for your equipment.' },
+      { question: 'How long does the warranty last?', answer: '90 days. Parts and labor on the completed repair are covered for 90 days from the day the repair is finished.' },
+      { question: 'Does the warranty cover commercial repairs?', answer: 'Commercial repairs are covered under the warranty terms in the written quote you approve before work begins.' },
     ],
   },
   reviews: {
