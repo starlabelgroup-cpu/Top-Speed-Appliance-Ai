@@ -21,7 +21,7 @@ const CityPageComponent = ({ city }) => {
     'fort-lauderdale': {
       displayName: 'Fort Lauderdale',
       seoTitle: 'Appliance Repair in Fort Lauderdale, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance offers fast appliance repair in Fort Lauderdale. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Fort Lauderdale from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Fort Lauderdale, FL',
       intro: 'Top Speed Appliance offers professional appliance repair in Fort Lauderdale, FL. Our licensed technicians provide fast, same-day service for all major appliances. We service washers, dryers, refrigerators, ovens, and more — all with transparent pricing and trusted service.',
       neighborhoods: ['Downtown Fort Lauderdale', 'Las Olas', 'Victoria Park', 'Flagler Village', 'Colee Hammock', 'Oakland Park']
@@ -29,7 +29,7 @@ const CityPageComponent = ({ city }) => {
     'hollywood-fl': {
       displayName: 'Hollywood',
       seoTitle: 'Appliance Repair in Hollywood, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance provides fast appliance repair in Hollywood. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Hollywood from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Hollywood, FL',
       intro: 'Top Speed Appliance delivers professional appliance repair in Hollywood, FL. From washers and dryers to refrigerators and ovens, we provide fast, same-day service for all major brands. Our local technicians are licensed, insured, and dedicated to reliable repairs.',
       neighborhoods: ['Downtown Hollywood', 'Hollywood Beach', 'Young Circle', 'Dania Beach', 'Liberia', 'Emerald Hills']
@@ -37,7 +37,7 @@ const CityPageComponent = ({ city }) => {
     'plantation-fl': {
       displayName: 'Plantation',
       seoTitle: 'Appliance Repair in Plantation, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance provides fast appliance repair in Plantation. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Plantation from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Plantation, FL',
       intro: 'Top Speed Appliance provides trusted appliance repair in Plantation, FL. Our experienced technicians repair washers, dryers, refrigerators, and ovens, offering same-day service for all major brands. We\'re your local Plantation appliance repair specialists.',
       neighborhoods: ['Central Plantation', 'Westview', 'Plantation Acres', 'West Broward', 'Oak Ridge', 'Colonades']
@@ -45,7 +45,7 @@ const CityPageComponent = ({ city }) => {
     'pembroke-pines-fl': {
       displayName: 'Pembroke Pines',
       seoTitle: 'Appliance Repair in Pembroke Pines, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance provides fast appliance repair in Pembroke Pines. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Pembroke Pines from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Pembroke Pines, FL',
       intro: 'Top Speed Appliance provides reliable appliance repair in Pembroke Pines, FL. Our licensed technicians repair washers, dryers, refrigerators, and ovens with same-day service available. We\'re dedicated to fast, honest repairs for all major brands.',
       neighborhoods: ['Pembroke Lakes', 'Chapel Trail', 'Silver Lakes', 'Heritage Park', 'Pembroke Gardens', 'Pembroke Commons']
@@ -53,7 +53,7 @@ const CityPageComponent = ({ city }) => {
     'delray-beach-fl': {
       displayName: 'Delray Beach',
       seoTitle: 'Appliance Repair in Delray Beach, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance offers fast appliance repair in Delray Beach. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Delray Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Delray Beach, FL',
       intro: 'Top Speed Appliance brings professional appliance repair to Delray Beach, FL. Our certified technicians service washers, dryers, refrigerators, and ovens with same-day appointments available. Fast, reliable, and honest service for all major brands.',
       neighborhoods: ['Downtown Delray Beach', 'Atlantic Avenue', 'West Delray', 'Delray Manors', 'Oriole Road', 'Delray Oaks']
@@ -61,7 +61,7 @@ const CityPageComponent = ({ city }) => {
     'boynton-beach-fl': {
       displayName: 'Boynton Beach',
       seoTitle: 'Appliance Repair in Boynton Beach, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance provides fast appliance repair in Boynton Beach. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Boynton Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Boynton Beach, FL',
       intro: 'Top Speed Appliance brings fast appliance repair to Boynton Beach, FL. Our licensed technicians repair all major appliance brands with same-day service available. We handle washers, dryers, refrigerators, ovens, and more — all with upfront, honest pricing.',
       neighborhoods: ['Downtown Boynton Beach', 'Gateway Center', 'Leisureville', 'Heatherwood', 'Olympus', 'Seacrest']
@@ -69,7 +69,7 @@ const CityPageComponent = ({ city }) => {
     'jupiter-fl': {
       displayName: 'Jupiter',
       seoTitle: 'Appliance Repair in Jupiter, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance provides fast appliance repair in Jupiter. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Jupiter from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Jupiter, FL',
       intro: 'Top Speed Appliance brings professional appliance repair to Jupiter, FL. Our certified technicians service washers, dryers, refrigerators, and ovens with same-day availability. Fast, reliable repairs for all major brands from your local Jupiter service team.',
       neighborhoods: ['Downtown Jupiter', 'Jupiter Island', 'Tequesta', 'Abacoa', 'North Jupiter Ridge', 'Limestone Creek']
@@ -77,7 +77,7 @@ const CityPageComponent = ({ city }) => {
     'palm-beach-gardens-fl': {
       displayName: 'Palm Beach Gardens',
       seoTitle: 'Appliance Repair in Palm Beach Gardens, FL | Same-Day Service',
-      metaDescription: 'Top Speed Appliance provides fast appliance repair in Palm Beach Gardens. Washer, dryer, refrigerator & oven repair. Call today.',
+      metaDescription: 'Appliance repair in Palm Beach Gardens from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Palm Beach Gardens, FL',
       intro: 'Top Speed Appliance offers professional appliance repair in Palm Beach Gardens, FL. Our licensed technicians repair all major appliance brands with same-day service available. From washers and dryers to refrigerators and ovens — we handle it all with trusted service.',
       neighborhoods: ['Downtown Palm Beach Gardens', 'Gardens Mall', 'PGA Boulevard', 'Military Trail', 'Northlake', 'Allamanda']

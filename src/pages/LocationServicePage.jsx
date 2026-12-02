@@ -96,7 +96,7 @@ export default function LocationServicePage({ citySlug: citySlugProp, serviceSlu
     page
       ? {
           title: `${page.serviceName} in ${page.cityName} FL | Top Speed Appliance`,
-          description: `Same-day ${page.serviceName.toLowerCase()} in ${page.cityName}. Licensed & insured technicians. Call Top Speed Appliance today.`,
+          description: `Same-day ${page.serviceName.toLowerCase()} in ${page.cityName}. Licensed & insured technicians. $99 diagnostic credited toward your repair, 90-day warranty. Mon–Fri 8am–7pm — call Top Speed Appliance today.`,
           canonicalPath,
           ogImage: 'https://cdn.builder.io/api/v1/image/assets%2Fa186f40324f047e6b518d0ea27bf7f66%2F5b2cddc584514ebd90bab47dfa9fab6c?format=webp&width=1200',
           schema: buildFaqSchema({

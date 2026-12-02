@@ -20,7 +20,7 @@ const LOCATION_PAGE_META = Object.fromEntries(
     entry.canonicalPath,
     {
       title: `${entry.serviceName} in ${entry.cityName} FL | Top Speed Appliance`,
-      description: `Same-day ${entry.serviceName.toLowerCase()} in ${entry.cityName}. Licensed & insured technicians. Call Top Speed Appliance today.`,
+      description: `Same-day ${entry.serviceName.toLowerCase()} in ${entry.cityName}. Licensed & insured technicians. $99 diagnostic credited toward your repair, 90-day warranty. Mon–Fri 8am–7pm — call Top Speed Appliance today.`,
     },
   ])
 )
@@ -30,35 +30,35 @@ const LOCATION_PAGE_META = Object.fromEntries(
 const CITY_PAGE_META = {
   '/appliance-repair-fort-lauderdale': {
     title: 'Appliance Repair in Fort Lauderdale, FL | Same-Day Service',
-    description: 'Top Speed Appliance offers fast appliance repair in Fort Lauderdale. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Fort Lauderdale from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-hollywood-fl': {
     title: 'Appliance Repair in Hollywood, FL | Same-Day Service',
-    description: 'Top Speed Appliance provides fast appliance repair in Hollywood. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Hollywood from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-plantation-fl': {
     title: 'Appliance Repair in Plantation, FL | Same-Day Service',
-    description: 'Top Speed Appliance provides fast appliance repair in Plantation. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Plantation from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-pembroke-pines-fl': {
     title: 'Appliance Repair in Pembroke Pines, FL | Same-Day Service',
-    description: 'Top Speed Appliance provides fast appliance repair in Pembroke Pines. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Pembroke Pines from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-delray-beach-fl': {
     title: 'Appliance Repair in Delray Beach, FL | Same-Day Service',
-    description: 'Top Speed Appliance offers fast appliance repair in Delray Beach. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Delray Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-boynton-beach-fl': {
     title: 'Appliance Repair in Boynton Beach, FL | Same-Day Service',
-    description: 'Top Speed Appliance provides fast appliance repair in Boynton Beach. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Boynton Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-jupiter-fl': {
     title: 'Appliance Repair in Jupiter, FL | Same-Day Service',
-    description: 'Top Speed Appliance provides fast appliance repair in Jupiter. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Jupiter from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-palm-beach-gardens-fl': {
     title: 'Appliance Repair in Palm Beach Gardens, FL | Same-Day Service',
-    description: 'Top Speed Appliance provides fast appliance repair in Palm Beach Gardens. Washer, dryer, refrigerator & oven repair. Call today.',
+    description: 'Appliance repair in Palm Beach Gardens from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
 }
 
@@ -66,7 +66,7 @@ const PAGE_META = {
   '/': HOME_META,
   '/service-areas': {
     title: 'Appliance Repair Service Areas in South Florida | Top Speed Appliance',
-    description: 'See every South Florida city we serve for refrigerator, washer, dryer, oven, and dishwasher repair.',
+    description: 'Top Speed Appliance serves 65 cities across Broward, Miami-Dade and Palm Beach for refrigerator, washer, dryer, oven, and dishwasher repair. See every city we serve.',
   },
   '/service-request': {
     title: 'Request Appliance Repair Service | Top Speed Appliance',
@@ -114,19 +114,19 @@ const PAGE_META = {
   },
   '/brands': {
     title: 'Appliance Brands We Repair | Top Speed Appliance',
-    description: 'Appliance repair for Samsung, LG, GE, Whirlpool, Bosch, Sub-Zero, Miele, and more. Book online or by email.',
+    description: 'Appliance repair for Samsung, LG, GE, Whirlpool, Bosch, Sub-Zero, Miele, and more in South Florida. $99 diagnostic credited toward your repair. Book online or by email.',
   },
   '/pricing': {
     title: 'Appliance Repair Pricing in South Florida | Top Speed Appliance',
-    description: 'Appliance repair pricing in South Florida. Quotes are provided upfront, and you approve the price before any work begins.',
+    description: 'Appliance repair pricing in South Florida: $99 diagnostic credited toward your repair, $210 flat labor, parts separate — quoted upfront, and you approve the price before any work begins.',
   },
   '/warranty': {
     title: 'Appliance Repair Warranty | Top Speed Appliance',
-    description: 'Warranty coverage on appliance repairs from Top Speed Appliance in South Florida. Book online or call 844-460-7038.',
+    description: 'Every Top Speed Appliance repair in South Florida is backed by a 90-day parts & labor warranty. Book online or call 844-460-7038 to schedule your visit.',
   },
   '/reviews': {
     title: 'Customer Reviews | Top Speed Appliance',
-    description: 'Top Speed Appliance serves South Florida homes and businesses for appliance repair, installation, and commercial service.',
+    description: 'Top Speed Appliance serves South Florida homes and businesses for appliance repair, installation, and commercial service — $99 diagnostic credited toward repair, 90-day warranty, Mon–Fri 8am–7pm.',
   },
   '/blog': {
     title: 'Appliance Repair Tips and Guides | Top Speed Appliance',
@@ -138,35 +138,35 @@ const PAGE_META = {
   },
   '/refrigerator-repair': {
     title: 'Refrigerator Repair Near Me in South Florida | Top Speed Appliance',
-    description: 'Refrigerator repair in South Florida from Top Speed Appliance. Book online or call 844-460-7038 to schedule a visit.',
+    description: 'Refrigerator repair in South Florida from Top Speed Appliance. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm — book online or call 844-460-7038.',
   },
   '/washer-repair': {
     title: 'Washer Repair Near Me in South Florida | Top Speed Appliance',
-    description: 'Washer repair in South Florida from Top Speed Appliance. Book online or call 844-460-7038 to schedule a visit.',
+    description: 'Washer repair in South Florida from Top Speed Appliance. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm — book online or call 844-460-7038.',
   },
   '/dryer-repair': {
     title: 'Dryer Repair Near Me in South Florida | Top Speed Appliance',
-    description: 'Dryer repair in South Florida from Top Speed Appliance. Book online or call 844-460-7038 to schedule a visit.',
+    description: 'Dryer repair in South Florida from Top Speed Appliance. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm — book online or call 844-460-7038.',
   },
   '/dishwasher-repair': {
     title: 'Dishwasher Repair Near Me in South Florida | Top Speed Appliance',
-    description: 'Dishwasher repair in South Florida from Top Speed Appliance. Book online or call 844-460-7038 to schedule a visit.',
+    description: 'Dishwasher repair in South Florida from Top Speed Appliance. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm — book online or call 844-460-7038.',
   },
   '/oven-stove-repair': {
     title: 'Oven and Range Repair Near Me in South Florida | Top Speed Appliance',
-    description: 'Oven and range repair in South Florida from Top Speed Appliance. Book online or call 844-460-7038 to schedule a visit.',
+    description: 'Oven and range repair in South Florida from Top Speed Appliance. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm — book online or call 844-460-7038.',
   },
   '/microwave-repair': {
     title: 'Microwave Repair Near Me in South Florida | Top Speed Appliance',
-    description: 'Microwave repair in South Florida from Top Speed Appliance. Book online or call 844-460-7038 to schedule a visit.',
+    description: 'Microwave repair in South Florida from Top Speed Appliance. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm — book online or call 844-460-7038.',
   },
   '/commercial-appliance-repair': {
     title: 'Commercial Appliance Repair in South Florida | Top Speed Appliance',
-    description: 'Commercial appliance repair in South Florida. Request a quote or call 844-460-7038 to discuss your equipment.',
+    description: 'Commercial appliance repair in South Florida for restaurants, hotels, laundromats and facilities. Priced by written quote, priority dispatch for down equipment, 90-day warranty. Mon–Fri 8am–7pm — call 844-460-7038.',
   },
   '/appliance-installation': {
     title: 'Appliance Installation in South Florida | Top Speed Appliance',
-    description: 'Appliance installation in South Florida from Top Speed Appliance. Installation is quoted before work begins. Call 844-460-7038.',
+    description: 'Appliance installation in South Florida from Top Speed Appliance. Installation is quoted upfront before work begins, backed by a 90-day warranty. Mon–Fri 8am–7pm — call 844-460-7038 to schedule.',
   },
   ...LOCATION_PAGE_META,
   ...CITY_PAGE_META,
