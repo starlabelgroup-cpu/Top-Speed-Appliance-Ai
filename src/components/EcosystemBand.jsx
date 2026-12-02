@@ -1,4 +1,5 @@
 import React from 'react'
+import { useLocation } from 'react-router-dom'
 import { SERVICE_OS_WEB, openSpeedy } from '../lib/serviceOs'
 import SpeedySpark from './SpeedySpark'
 
@@ -23,6 +24,8 @@ const FAMILY = [
 ]
 
 export default function EcosystemBand() {
+  const { pathname } = useLocation()
+  const commercial = pathname.startsWith('/commercial')
   return (
     <section className="os-eco" aria-label="The Top Speed Ecosystem">
       <div className="os-wrap">
@@ -58,9 +61,19 @@ export default function EcosystemBand() {
 
         <div className="os-eco-foot">
           <p className="os-eco-insight">
-            <strong>Good to know:</strong> the $99 diagnostic is collected at booking and
-            credited in full toward your approved repair — and every booking gets live
-            8-stage tracking.
+            {commercial ? (
+              <>
+                <strong>Good to know:</strong> commercial service is priced by custom
+                written quote — you approve the price before work begins, and every
+                booking gets live 8-stage tracking.
+              </>
+            ) : (
+              <>
+                <strong>Good to know:</strong> the $99 diagnostic is collected at booking and
+                credited in full toward your approved repair — and every booking gets live
+                8-stage tracking.
+              </>
+            )}
           </p>
           <button type="button" className="os-eco-tell" onClick={openSpeedy}>
             <SpeedySpark size={20} /> Tell Speedy

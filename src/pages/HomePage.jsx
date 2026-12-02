@@ -6,6 +6,7 @@ import MobileStickyBar from '../components/MobileStickyBar'
 import SocialStreamBlock from '../components/SocialStreamBlock'
 import LibraryAd from '../components/LibraryAd'
 import { FleetStrip, RacingIcon, Stoplight } from '../components/RacingMotifs'
+import CommercialServices from '../components/CommercialServices'
 
 /**
  * Homepage — Figma frame 01 "Desktop Homepage — .NET × Service OS"
@@ -145,6 +146,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      <CommercialServices />
       {/* ---------- 2026 poster set ---------- */}
       <section className="os-section" style={{ paddingTop: 6 }}>
         <div className="os-wrap">

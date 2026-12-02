@@ -400,3 +400,33 @@
 /* Slim feature graphic for utility pages */
 .ts-poster-slim { max-width: 720px; }
 
+
+/* Pricing card is a WHITE card: the shared CTA variants are styled for
+   dark sections, which made Call to Book white-on-white (invisible)
+   inside the card. Restyle the variants within the card only. */
+.service-price-card .cta-primary {
+  background: #d10000;
+  color: #fff;
+  border-color: #d10000;
+}
+.service-price-card .cta-primary:hover {
+  background: #a80000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+}
+.service-price-card .cta-secondary {
+  background: #fff;
+  color: #d10000;
+  border-color: #d10000;
+}
+.service-price-card .cta-secondary:hover {
+  background: #fdecec;
+  color: #d10000;
+}
+@media (min-width: 768px) {
+  .service-price-card .service-ctas {
+    flex-wrap: wrap;
+  }
+  .service-price-card .cta-button {
+    flex: 1 1 28%;
+  }
+}
