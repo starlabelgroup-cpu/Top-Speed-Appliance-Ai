@@ -385,6 +385,10 @@
       "destination": "/index.html"
     },
     {
+      "source": "/commercial-booking",
+      "destination": "/index.html"
+    },
+    {
       "source": "/commercial-appliance-repair-boca-raton",
       "destination": "/index.html"
     },

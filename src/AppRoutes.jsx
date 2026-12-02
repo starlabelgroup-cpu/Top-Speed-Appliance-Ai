@@ -15,6 +15,7 @@ const BlogPost = lazy(() => import('./components/BlogPost'))
 const Privacy = lazy(() => import('./components/Privacy'))
 const ServiceRequestPage = lazy(() => import('./pages/ServiceRequestPage'))
 const BookPage = lazy(() => import('./pages/BookPage'))
+const CommercialBookingPage = lazy(() => import('./pages/CommercialBookingPage'))
 const TrackPage = lazy(() => import('./pages/TrackPage'))
 const AccountPage = lazy(() => import('./pages/AccountPage'))
 const MediaPage = lazy(() => import('./pages/MediaPage'))
@@ -56,6 +57,7 @@ function AppRoutes() {
           <Route path="/" element={<HomePage />} />
           <Route path="/service-request" element={<ServiceRequestPage />} />
           <Route path="/book" element={<BookPage />} />
+          <Route path="/commercial-booking" element={<CommercialBookingPage />} />
           <Route path="/track" element={<TrackPage />} />
           <Route path="/refer" element={<ReferPage />} />
           <Route path="/media-os" element={<MediaPage />} />

@@ -577,7 +577,19 @@ const INSTALL_FLOW = [
 ]
 const INSTALL_FLOW_SERVICES = ['installation', 'washerDryerInstallation']
 
+const COMMERCIAL_CATS = {
+  commercial: '',
+  commercialRefrigeration: 'refrigeration',
+  commercialCooking: 'cooking',
+  commercialDishwasher: 'dishwasher',
+  commercialLaundry: 'laundry',
+}
+
 const ServicePageComponent = ({ service }) => {
+  const isCommercial = Object.prototype.hasOwnProperty.call(COMMERCIAL_CATS, service)
+  const commercialHref = isCommercial
+    ? `/commercial-booking${COMMERCIAL_CATS[service] ? `?cat=${COMMERCIAL_CATS[service]}` : ''}`
+    : null
   const attrQs = useAttributionSearch()
   const config = SERVICE_CONFIG[service] || SERVICE_CONFIG.washer
   const pricing = config.pricing || {
@@ -608,6 +620,11 @@ const ServicePageComponent = ({ service }) => {
 
   const bookingButtons = (className) => (
     <div className="service-ctas">
+      {isCommercial && (
+        <a href={commercialHref} className={`cta-button cta-primary ${className}`}>
+          Book Commercial Service
+        </a>
+      )}
       <button
         type="button"
         className={`cta-button cta-primary ${className}`}
@@ -746,6 +763,26 @@ const ServicePageComponent = ({ service }) => {
           <li><a href={withAttribution('/appliance-repair-palm-beach-gardens-fl', attrQs)}>Appliance Repair in Palm Beach Gardens</a></li>
         </ul>
       </section>
+
+      {isCommercial && (
+        <section className="service-section">
+          <h2>Commercial Booking, Built for Businesses</h2>
+          <p>
+            One business form sends your request straight to our Service Setters with the equipment, unit count and urgency attached —
+            no phone tag. Priority and emergency requests move to the front of the queue during business hours (Mon–Fri 8am–7pm), every
+            job is priced with a custom written quote you approve before work starts, and recurring equipment can move onto a maintenance
+            plan quoted for your business.
+          </p>
+          <div className="service-ctas">
+            <a href={commercialHref} className="cta-button cta-primary">
+              Book Commercial Service
+            </a>
+            <a href="/applianceprocommercialaccounts" className="cta-button cta-secondary">
+              Open a Commercial Account
+            </a>
+          </div>
+        </section>
+      )}
 
       <section className="service-cta-middle">
         <h2>{config.ctaTitle || `Ready to Book Your ${config.name} Repair?`}</h2>

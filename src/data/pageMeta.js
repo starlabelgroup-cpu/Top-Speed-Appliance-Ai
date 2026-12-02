@@ -100,6 +100,10 @@ const PAGE_META = {
     title: 'Appliance Pro Commercial Accounts | Top Speed Appliance',
     description: 'Appliance Pro is the commercial-only portal of Top Speed Appliance: jobs, written quotes, invoices and partner referrals for businesses, on the single Service OS.',
   },
+  '/commercial-booking': {
+    title: 'Book Commercial Appliance Service | Top Speed Appliance',
+    description: 'Book commercial appliance repair for restaurants, hotels, laundromats and facilities: one business form straight to Service Setters, priority dispatch for down equipment, custom written quotes and maintenance plans. Mon–Fri 8am–7pm.',
+  },
   '/account': {
     title: 'Your Top Speed Account — Appliance Connect | Top Speed Appliance',
     description: 'One account for your whole home: sign in to the Top Speed Service OS for your appliance garage, service history, offers and referrals.',
