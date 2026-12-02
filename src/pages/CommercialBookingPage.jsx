@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { bookGuest, preferredWindowFor, SERVICE_CITIES } from '../lib/serviceOs'
 import { BOOKING_CONFIG } from '../config/bookingConfig'
 
@@ -105,6 +105,20 @@ function CommercialBookingPage() {
     plan: 'one-time',
     window: '',
   })
+  // Belt-and-suspenders: the prerendered page hydrates with the
+  // server state (no window on the server), so re-apply the ?cat=
+  // pre-pick after mount whenever the initial state came up empty.
+  useEffect(() => {
+    try {
+      const cat = new URLSearchParams(window.location.search).get('cat') || ''
+      if (cat && CATEGORIES.some((c) => c.key === cat)) {
+        setForm((f) => (f.category ? f : { ...f, category: cat }))
+      }
+    } catch {
+      // no usable param — nothing to pre-pick
+    }
+  }, [])
+
   const [error, setError] = useState('')
   const [submitting, setSubmitting] = useState(false)
   const [done, setDone] = useState(null)
