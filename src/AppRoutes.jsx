@@ -72,6 +72,17 @@ function AppRoutes() {
           <Route path="/pricing" element={<InfoPage page="pricing" />} />
           <Route path="/warranty" element={<InfoPage page="warranty" />} />
           <Route path="/reviews" element={<InfoPage page="reviews" />} />
+          <Route path="/appliance-repair" element={<InfoPage page="appliance-repair" />} />
+          <Route path="/locations" element={<InfoPage page="locations" />} />
+          <Route path="/schedule-service" element={<InfoPage page="schedule-service" />} />
+          <Route path="/request-a-quote" element={<InfoPage page="request-a-quote" />} />
+          <Route path="/faqs" element={<InfoPage page="faqs" />} />
+          <Route path="/about-us" element={<InfoPage page="about-us" />} />
+          <Route path="/contact-us" element={<InfoPage page="contact-us" />} />
+          <Route path="/our-technicians" element={<InfoPage page="our-technicians" />} />
+          <Route path="/turbo-search" element={<InfoPage page="turbo-search" />} />
+          <Route path="/ask-speedy" element={<InfoPage page="ask-speedy" />} />
+          <Route path="/tell-speedy" element={<InfoPage page="tell-speedy" />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/privacy" element={<Privacy />} />

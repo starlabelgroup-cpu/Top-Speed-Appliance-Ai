@@ -128,6 +128,50 @@ const PAGE_META = {
     title: 'Customer Reviews | Top Speed Appliance',
     description: 'Top Speed Appliance serves South Florida homes and businesses for appliance repair, installation, and commercial service — $99 diagnostic credited toward repair, 90-day warranty, Mon–Fri 8am–7pm.',
   },
+  '/appliance-repair': {
+    title: 'Appliance Repair Services | Top Speed Appliance',
+    description: 'Appliance repair services in South Florida: refrigerator, washer, dryer, dishwasher, oven and commercial repair. $99 diagnostic credited, $210 flat labor, 90-day warranty.',
+  },
+  '/locations': {
+    title: 'Service Locations | Top Speed Appliance',
+    description: 'Top Speed Appliance service locations: 65 cities across Broward, Palm Beach & Miami-Dade, Florida — appliance repair, installation and commercial service.',
+  },
+  '/schedule-service': {
+    title: 'Schedule Service | Top Speed Appliance',
+    description: 'Schedule appliance repair service online in a minute — pick your service and window, track your technician live. Mon–Fri 8am–7pm, (844) 460-7038.',
+  },
+  '/request-a-quote': {
+    title: 'Request a Quote | Top Speed Appliance',
+    description: 'Request a written quote for commercial appliance work, property portfolios and large jobs — no work ever starts without your approved written quote.',
+  },
+  '/faqs': {
+    title: 'FAQs | Top Speed Appliance',
+    description: 'Frequently asked questions about Top Speed Appliance repair: pricing, the $99 diagnostic, warranty, hours, service areas, booking and tracking.',
+  },
+  '/about-us': {
+    title: 'About Us | Top Speed Appliance',
+    description: 'About Top Speed Appliance LLC — Fort Lauderdale’s appliance repair, service and installation company. "The Faster, The Better."',
+  },
+  '/contact-us': {
+    title: 'Contact Us | Top Speed Appliance',
+    description: 'Contact Top Speed Appliance: call (844) 460-7038, book online, or ask Speedy AI — Mon–Fri 8am–7pm across Broward, Palm Beach & Miami-Dade.',
+  },
+  '/our-technicians': {
+    title: 'Our Technicians | Top Speed Appliance',
+    description: 'Meet the Top Speed Appliance technicians: licensed, EPA certified company techs and a vetted provider network — uniformed, tracked live, warranty-backed.',
+  },
+  '/turbo-search': {
+    title: 'Turbo Search | Top Speed Appliance',
+    description: 'Turbo Search — Top Speed’s own search engine, powered by Speedy AI. Search services, live listings, the shop and the web across Florida.',
+  },
+  '/ask-speedy': {
+    title: 'Ask Speedy AI | Top Speed Appliance',
+    description: 'Ask Speedy AI anything about appliance repair — symptoms, pricing, booking and tracking. Speedy answers instantly, any time.',
+  },
+  '/tell-speedy': {
+    title: 'Tell Speedy AI | Top Speed Appliance',
+    description: 'Tell Speedy AI what your appliance is doing — describe the symptom or share a photo, and Speedy guides the diagnosis and the booking.',
+  },
   '/blog': {
     title: 'Appliance Repair Tips and Guides | Top Speed Appliance',
     description: 'Appliance maintenance tips and repair guides from the Top Speed Appliance team.',

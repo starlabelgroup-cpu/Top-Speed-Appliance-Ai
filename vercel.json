@@ -1371,6 +1371,50 @@
     {
       "source": "/services/:serviceSlug/:symptomSlug",
       "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/locations",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/schedule-service",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/request-a-quote",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/faqs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about-us",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/our-technicians",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/turbo-search",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ask-speedy",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tell-speedy",
+      "destination": "/index.html"
     }
   ],
   "headers": [

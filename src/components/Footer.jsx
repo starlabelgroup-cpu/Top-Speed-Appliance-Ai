@@ -40,6 +40,47 @@ function Footer() {
       <p>Fast • Reliable • Professional</p>
       <p>Service-area business — repairs at your location across 65 cities in Broward, Palm Beach &amp; Miami-Dade.</p>
 
+      <div style={{ maxWidth: 1000, margin: '18px auto 4px', padding: '0 16px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', gap: 18, textAlign: 'left' }}>
+        <div>
+          <p style={{ fontWeight: 700, marginBottom: 8 }}>Repair Services</p>
+          <Link to="/appliance-repair" style={{ display: 'block', lineHeight: 1.9 }}>Appliance Repair</Link>
+          <Link to="/refrigerator-repair" style={{ display: 'block', lineHeight: 1.9 }}>Refrigerator Repair</Link>
+          <Link to="/washer-repair" style={{ display: 'block', lineHeight: 1.9 }}>Washer Repair</Link>
+          <Link to="/dryer-repair" style={{ display: 'block', lineHeight: 1.9 }}>Dryer Repair</Link>
+          <Link to="/dishwasher-repair" style={{ display: 'block', lineHeight: 1.9 }}>Dishwasher Repair</Link>
+          <Link to="/oven-stove-repair" style={{ display: 'block', lineHeight: 1.9 }}>Oven &amp; Stove Repair</Link>
+          <Link to="/commercial-appliance-repair" style={{ display: 'block', lineHeight: 1.9 }}>Commercial Appliance Repair</Link>
+        </div>
+        <div>
+          <p style={{ fontWeight: 700, marginBottom: 8 }}>Service Locations</p>
+          <Link to="/appliance-repair-fort-lauderdale" style={{ display: 'block', lineHeight: 1.9 }}>Fort Lauderdale</Link>
+          <Link to="/refrigerator-repair-miami-fl" style={{ display: 'block', lineHeight: 1.9 }}>Miami</Link>
+          <Link to="/appliance-repair-hollywood-fl" style={{ display: 'block', lineHeight: 1.9 }}>Hollywood</Link>
+          <Link to="/appliance-repair-plantation-fl" style={{ display: 'block', lineHeight: 1.9 }}>Plantation</Link>
+          <Link to="/locations" style={{ display: 'block', lineHeight: 1.9 }}>All Locations</Link>
+          <Link to="/service-areas" style={{ display: 'block', lineHeight: 1.9 }}>Service Areas</Link>
+        </div>
+        <div>
+          <p style={{ fontWeight: 700, marginBottom: 8 }}>Customer Center</p>
+          <Link to="/schedule-service" style={{ display: 'block', lineHeight: 1.9 }}>Schedule Service</Link>
+          <Link to="/request-a-quote" style={{ display: 'block', lineHeight: 1.9 }}>Request a Quote</Link>
+          <Link to="/track" style={{ display: 'block', lineHeight: 1.9 }}>Track My Tech</Link>
+          <Link to="/refer" style={{ display: 'block', lineHeight: 1.9 }}>Refer &amp; Earn</Link>
+          <Link to="/faqs" style={{ display: 'block', lineHeight: 1.9 }}>FAQs</Link>
+        </div>
+        <div>
+          <p style={{ fontWeight: 700, marginBottom: 8 }}>Top Speed</p>
+          <Link to="/turbo-search" style={{ display: 'block', lineHeight: 1.9 }}>Turbo Search</Link>
+          <Link to="/ask-speedy" style={{ display: 'block', lineHeight: 1.9 }}>Ask Speedy AI</Link>
+          <Link to="/tell-speedy" style={{ display: 'block', lineHeight: 1.9 }}>Tell Speedy AI</Link>
+          <a href="https://topspeedserviceos.com/top-speed-360" target="_blank" rel="noopener noreferrer" style={{ display: 'block', lineHeight: 1.9 }}>Top Speed 360</a>
+          <Link to="/about-us" style={{ display: 'block', lineHeight: 1.9 }}>About Us</Link>
+          <Link to="/reviews" style={{ display: 'block', lineHeight: 1.9 }}>Reviews</Link>
+          <Link to="/our-technicians" style={{ display: 'block', lineHeight: 1.9 }}>Our Technicians</Link>
+          <Link to="/contact-us" style={{ display: 'block', lineHeight: 1.9 }}>Contact Us</Link>
+        </div>
+      </div>
+
       <div className="footer-links-wrapper">
         <Link to="/privacy" className="footer-link">Privacy Policy</Link>
       </div>
