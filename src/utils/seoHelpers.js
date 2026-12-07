@@ -45,6 +45,7 @@ export const organizationSchema = {
   url: 'https://topspeedappliance.net',
   sameAs: [
     'https://www.facebook.com/profile.php?id=61596590488055',
+    'https://g.page/r/CcII31xB8cIPEBE/review',
     'https://www.instagram.com/rome64220/',
     'https://www.instagram.com/topspeedappliance/',
     'https://www.instagram.com/rom64220/',
