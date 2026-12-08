@@ -440,6 +440,30 @@
   .ask-speedy-sub { white-space: normal; }
 }
 
+/* P-84 (PT-374): phone-width header clip fix. The actions group was
+   flex:none with five nowrap children (~735px max-content), so as a
+   flex item of the strip it could not shrink or take its own row —
+   at phone width the row overflowed the viewport and REQUEST SERVICE
+   was clipped at the right edge ("REQUES…"), and the brand lockup
+   was squeezed into its 132px ellipsis cap ("Top Speed Appli…").
+   Fix: at ≤760px the actions take a full-width row of their own and
+   wrap internally; every action keeps its natural size (flex:none +
+   nowrap on the booking button) so labels wrap whole to the next
+   line instead of clipping; the lockup cap is lifted on that row so
+   the full brand name renders; the mobile sticky bar's labels get
+   the same no-clip guard. Layout only — no copy or pricing change. */
+@media (max-width: 760px) {
+  .header-strip-actions {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  .header-strip-actions > * { flex: none; }
+  .header-strip .book-now-btn { white-space: nowrap; }
+  .header-strip .os-lockup b { max-width: none; }
+  .os-stickybar a,
+  .os-stickybar button { white-space: nowrap; min-width: 0; }
+}
+
 /* ---------- footer (design frame 01) ---------- */
 
 .footer.footer-os {
