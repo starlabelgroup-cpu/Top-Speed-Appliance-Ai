@@ -57,14 +57,26 @@ const mainSchema = {
       sameAs: [
         'https://www.facebook.com/profile.php?id=61596590488055',
         'https://g.page/r/CcII31xB8cIPEBE/review',
-        'https://www.instagram.com/rome64220/',
-        'https://www.instagram.com/topspeedappliance/',
         'https://www.instagram.com/rom64220/',
+        'https://www.instagram.com/topspeedappliance/',
         'https://topspeedserviceos.com/',
         'https://www.topspeedappliance.net/',
+        'https://topspeedappliancerepair.com/',
+        'https://topspeedapplianceservice.com/',
+        'https://www.totalhomeappliance.com/',
+        'https://topspeedrepairs.com/',
+        'https://floridappliancerepair.com/',
+        'https://browardapplianceservice.com/',
         'https://www.appliancepro.net/',
+        'https://topspeedappliances.com/',
         'https://pepperlists.com/',
-        'https://appliancereferral.com/'
+        'https://www.cleanoutvents.com/',
+        'https://appliancereferral.com/',
+        'https://us1-appliance-repair.vercel.app/',
+        'https://us1-appliances.vercel.app/',
+        'https://book-ai-livid.vercel.app/',
+        'https://salonexpress.vercel.app/',
+        'https://freshroute-three.vercel.app/'
       ],
       parentOrganization: {
         '@type': 'Organization',
@@ -107,14 +119,26 @@ const networkSchema = {
       sameAs: [
         'https://www.facebook.com/profile.php?id=61596590488055',
         'https://g.page/r/CcII31xB8cIPEBE/review',
-        'https://www.instagram.com/rome64220/',
-        'https://www.instagram.com/topspeedappliance/',
         'https://www.instagram.com/rom64220/',
+        'https://www.instagram.com/topspeedappliance/',
         'https://topspeedserviceos.com/',
         'https://www.topspeedappliance.net/',
+        'https://topspeedappliancerepair.com/',
+        'https://topspeedapplianceservice.com/',
+        'https://www.totalhomeappliance.com/',
+        'https://topspeedrepairs.com/',
+        'https://floridappliancerepair.com/',
+        'https://browardapplianceservice.com/',
         'https://www.appliancepro.net/',
+        'https://topspeedappliances.com/',
         'https://pepperlists.com/',
-        'https://appliancereferral.com/'
+        'https://www.cleanoutvents.com/',
+        'https://appliancereferral.com/',
+        'https://us1-appliance-repair.vercel.app/',
+        'https://us1-appliances.vercel.app/',
+        'https://book-ai-livid.vercel.app/',
+        'https://salonexpress.vercel.app/',
+        'https://freshroute-three.vercel.app/'
       ]
     }
 

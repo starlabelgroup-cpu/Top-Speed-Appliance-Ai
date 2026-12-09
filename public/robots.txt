@@ -103,6 +103,13 @@ Disallow: /api/
 Disallow: /account
 Crawl-delay: 1
 
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /account
+Crawl-delay: 1
+
 # TopSpeed Appliance Network Sitemaps
 # Main Authority Site
 Sitemap: https://www.topspeedappliance.net/sitemap.xml
