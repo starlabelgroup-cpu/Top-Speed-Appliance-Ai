@@ -57,7 +57,7 @@ const PROMISES = [
   },
   {
     kicker: 'ONE DISPATCH TEAM',
-    text: 'Service Setters dispatch every job across our twelve Broward County cities \u2014 and every completed repair is warranty-backed.',
+    text: 'Service Setters dispatch every job across 65 cities served in Broward, Palm Beach & Miami-Dade \u2014 with instant auto-matching in our twelve Broward matcher cities \u2014 and every completed repair is warranty-backed.',
   },
 ]
 
@@ -102,7 +102,7 @@ export default function HomePage() {
               </Link>
             </div>
             <ul className="os-hero-chips">
-              <li>$99 diagnostic credited toward repair</li>
+              <li>$99 residential diagnostic credited toward repair</li>
               <li>Warranty-backed repairs</li>
               <li>Residential &amp; Commercial</li>
             </ul>
@@ -130,7 +130,8 @@ export default function HomePage() {
       <section className="os-section" id="services" style={{ paddingBottom: 30 }}>
         <div className="os-wrap">
           <p className="os-eyebrow"><span className="ts-eyebrow-icon" aria-hidden="true"><RacingIcon name="tools" size={18} /></span>What We Repair</p>
-          <h2 className="os-h2">Nine services. Twelve Broward cities. One dispatch team.</h2>
+          <h2 className="os-h2">Nine services. 65 cities served. One dispatch team.</h2>
+          <p className="os-sub" style={{ maxWidth: 760 }}>We serve 65 cities across Broward, Palm Beach &amp; Miami-Dade. In our twelve Broward matcher cities, bookings are auto-matched to a technician instantly; everywhere else, our Service Setters dispatch your job by hand.</p>
           <div className="os-services-grid">
             {SERVICE_TILES.map((s) => (
               <Link
@@ -157,7 +158,7 @@ export default function HomePage() {
               <img className="os-poster-img" src="/visuals/visual-same-day.webp" alt="Same-Day Appliance Repair — Top Speed Appliance poster" loading="lazy" />
               <img className="os-poster-img" src="/visuals/visual-washer-dryer.webp" alt="Washer or Dryer Not Working? We fix it FAST — call 844-460-7038" loading="lazy" />
               <img className="os-poster-img" src="/visuals/visual-ask-speedy.webp" alt="Ask Speedy AI — book in about a minute, photo diagnosis and instant booking" loading="lazy" />
-              <img className="os-poster-img" src="/visuals/visual-cities.webp" alt="Serving 12 Broward Cities — Top Speed Appliance" loading="lazy" />
+              <img className="os-poster-img" src="/visuals/visual-cities.webp" alt="Serving 65 cities across South Florida — Top Speed Appliance" loading="lazy" />
               <img className="os-poster-img" src="/visuals/visual-diagnostic.webp" alt="$99 diagnostic, credited toward your repair — Top Speed Appliance" loading="lazy" />
           </div>
         </div>

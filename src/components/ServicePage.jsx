@@ -19,7 +19,7 @@ const DEFAULT_BENEFITS = [
   `${SERVICE_FEE} service fee, quoted upfront`,
   'Same-day service available in most areas',
   'Licensed and insured technicians',
-  '12-month warranty on repairs'
+  '90-day parts & labor warranty on repairs'
 ]
 
 const COMMERCIAL_PRICING = {
@@ -28,7 +28,7 @@ const COMMERCIAL_PRICING = {
   note: 'Commercial repairs are quoted after diagnosis, and you approve the quote before work begins. Book online or call to schedule a visit.'
 }
 
-const COMMERCIAL_BENEFITS = ['Quotes provided before work begins', 'Scheduling around your business hours', 'Licensed and insured technicians', '12-month warranty on repairs']
+const COMMERCIAL_BENEFITS = ['Quotes provided before work begins', 'Scheduling around your business hours', 'Licensed and insured technicians', '90-day parts & labor warranty on repairs']
 
 const INSTALLATION_PRICING = {
   label: 'Pricing',
@@ -69,7 +69,7 @@ const SERVICE_CONFIG = {
       { question: 'How much does washer repair cost?', answer: `The ${SERVICE_FEE} service fee covers the technician visit and diagnosis. Parts and labor are quoted before any work begins.` },
       { question: 'Do you repair all washer brands?', answer: 'Yes, we service top-load, front-load, and HE washers from all major brands.' },
       { question: 'Can you come out the same day?', answer: 'Same-day service is available in most areas. Book online or call to check availability.' },
-      { question: 'Do you offer a warranty?', answer: 'Yes, all repairs come with a 12-month warranty on parts and labor.' }
+      { question: 'Do you offer a warranty?', answer: 'Yes, all repairs come with a 90-day warranty on parts and labor.' }
     ]
   },
   dryer: {
@@ -141,7 +141,7 @@ const SERVICE_CONFIG = {
       { question: 'How much does dishwasher repair cost?', answer: `The ${SERVICE_FEE} service fee covers the technician visit and diagnosis. Parts and labor are quoted before any work begins.` },
       { question: 'Why is my dishwasher not draining?', answer: 'Clogged filters, drain hoses, or failed drain pumps are common causes. We inspect and repair them.' },
       { question: 'Do you repair built-in dishwashers?', answer: 'Yes, we service built-in and portable dishwashers from all major brands.' },
-      { question: 'Do you offer a warranty?', answer: 'Yes, all repairs come with a 12-month warranty on parts and labor.' }
+      { question: 'Do you offer a warranty?', answer: 'Yes, all repairs come with a 90-day warranty on parts and labor.' }
     ]
   },
   microwave: {
@@ -235,7 +235,7 @@ const SERVICE_CONFIG = {
       { question: 'Which home appliances do you repair?', answer: 'We repair washers, dryers, refrigerators, ovens and stoves, dishwashers, and microwaves.' },
       { question: 'How much does a home appliance repair cost?', answer: `The ${SERVICE_FEE} service fee covers the technician visit and diagnosis. Parts and labor are quoted before any work begins.` },
       { question: 'Do you offer same-day service?', answer: 'Same-day service is available in most areas. Book online or call to check availability.' },
-      { question: 'Do you offer a warranty?', answer: 'Yes, all repairs come with a 12-month warranty on parts and labor.' }
+      { question: 'Do you offer a warranty?', answer: 'Yes, all repairs come with a 90-day warranty on parts and labor.' }
     ]
   },
   installation: {
@@ -345,7 +345,7 @@ const SERVICE_CONFIG = {
       { question: 'Do you repair commercial washers for apartment complexes?', answer: 'Yes, we service commercial washers and dryers for apartment complexes, hotels, and laundromats.' },
       { question: 'Can you repair coin and card-operated machines?', answer: 'Yes, we troubleshoot coin and card readers along with the mechanical and electrical parts.' },
       { question: 'How are commercial laundry repairs priced?', answer: 'Repairs are quoted after diagnosis, and you approve the quote before any work begins.' },
-      { question: 'Do you offer a warranty on commercial repairs?', answer: 'Yes, all repairs come with a 12-month warranty on parts and labor.' }
+      { question: 'Do you offer a warranty on commercial repairs?', answer: 'Yes, all repairs come with a 90-day warranty on parts and labor.' }
     ]
   },
   washerDryerInstallation: {

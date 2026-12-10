@@ -174,7 +174,7 @@ const CityPageComponent = ({ city }) => {
           <li>Same-day service available</li>
           <li>Honest and transparent pricing</li>
           <li>Trusted and reliable repairs</li>
-          <li>12-month warranty</li>
+          <li>90-day parts &amp; labor warranty</li>
         </ul>
       </section>
 

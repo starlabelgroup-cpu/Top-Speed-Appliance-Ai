@@ -99,7 +99,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'What is your warranty on repairs?',
-        answer: 'We back all repairs with a 12-month warranty on parts and labor, ensuring your peace of mind.'
+        answer: 'We back all repairs with a 90-day warranty on parts and labor, ensuring your peace of mind.'
       },
       {
         question: 'How quickly can you come out?',
@@ -330,7 +330,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Do you offer warranties on dryer repairs?',
-        answer: 'Yes, 12-month warranty on all parts and labor. Many repairs qualify for extended warranty protection.'
+        answer: 'Yes, a 90-day warranty on all parts and labor.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d912169.1913849098!2d-80.49050316000017!3d26.1548928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9155f90bfe4a7%3A0xfa1cd4b56ff00061!2sFort%20Lauderdale%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'
@@ -886,7 +886,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'What is the warranty on fridge repairs?',
-        answer: 'All repairs include a 12-month parts warranty and 1-year labor warranty for peace of mind.'
+        answer: 'All repairs include a 90-day parts & labor warranty for peace of mind.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d911389.3133988933!2d-80.42919175!3d26.7255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d8d0e23f61e3ab%3A0x2aba4e4ebd313a24!2sWest%20Palm%20Beach%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'
@@ -1553,7 +1553,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'What\'s the warranty on washer/dryer repairs?',
-        answer: 'All repairs include a 12-month warranty on parts and labor for your peace of mind.'
+        answer: 'All repairs include a 90-day warranty on parts and labor for your peace of mind.'
       },
       {
         question: 'How do I prevent mold in my front-load washer?',
@@ -1839,7 +1839,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'What\'s the warranty on your repairs?',
-        answer: 'All repairs include a 12-month warranty on parts and labor for complete peace of mind.'
+        answer: 'All repairs include a 90-day warranty on parts and labor for complete peace of mind.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d897809.8889346032!2d-80.36481945000001!3d26.8185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d918c5c1a33333%3A0x8b02dc91b27e1c26!2sPalm%20Beach%20Gardens%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'

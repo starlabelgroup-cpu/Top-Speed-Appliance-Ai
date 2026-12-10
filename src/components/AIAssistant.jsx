@@ -111,7 +111,7 @@ export default function AIAssistant() {
       return "We repair refrigerators, dryers, washers, ovens, dishwashers, and microwaves. What appliance do you need help with?"
 
     if (text.includes('warranty'))
-      return "All repairs come with a 12-month parts warranty. Labor is guaranteed!"
+      return "All repairs come with a 90-day parts & labor warranty."
 
     if (text.includes('emergency'))
       return "Yes! We offer emergency repair services. Call us or book an emergency appointment and we'll get there ASAP."
