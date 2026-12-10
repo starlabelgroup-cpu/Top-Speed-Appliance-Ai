@@ -147,8 +147,11 @@ export default function SpeedyFloat() {
   const [bookedRef, setBookedRef] = useState('')
   const [bookedPhone, setBookedPhone] = useState('')
   const [listening, setListening] = useState(false)
+  const [voiceNote, setVoiceNote] = useState('')
   const fileRef = useRef(null)
   const recogRef = useRef(null)
+  const voiceTimerRef = useRef(null)
+  const voiceFlagsRef = useRef({ userStopped: false, timedOut: false, gotResult: false, errored: false })
   const historyRef = useRef([])
   const bodyRef = useRef(null)
   const inputRef = useRef(null)
@@ -201,6 +204,20 @@ export default function SpeedyFloat() {
     async (raw) => {
       const text = String(raw || '').trim()
       if (!text || typing) return
+      /* Sending ends any live dictation first — no open mic behind
+       * a sent message. */
+      if (recogRef.current) {
+        voiceFlagsRef.current.userStopped = true
+        if (voiceTimerRef.current) clearTimeout(voiceTimerRef.current)
+        const rec = recogRef.current
+        recogRef.current = null
+        rec.onresult = null
+        rec.onerror = null
+        rec.onend = null
+        try { rec.abort() } catch { /* already stopped */ }
+        setListening(false)
+        setVoiceNote('')
+      }
       setInput('')
       setMsgs((m) => [...m, { role: 'me', text }])
       historyRef.current.push({ role: 'user', content: text })
@@ -339,38 +356,177 @@ export default function SpeedyFloat() {
     reader.readAsDataURL(f)
   }, [])
 
-  const toggleMic = useCallback(() => {
+  /* Voice state machine (PT-441 permanent mic fix, Ramone 2026-12-10).
+   * The old handler failed silently: onerror only reset state, no
+   * permission pre-check, no interim results, no timeout, and the
+   * transcript auto-sent. Now every path is visible and calm:
+   * denied permission never starts recognition, listening shows a
+   * live status line, interim words land in the composer as you
+   * speak, each error explains itself with a typing fallback, ~8s
+   * of silence aborts with a message, and the transcript NEVER
+   * auto-sends — the customer reviews it and taps Send. */
+  const voiceSay = useCallback((text) => {
+    setMsgs((m) => [...m, { role: 'bot', text }])
+  }, [])
+
+  const clearVoiceTimer = useCallback(() => {
+    if (voiceTimerRef.current) {
+      clearTimeout(voiceTimerRef.current)
+      voiceTimerRef.current = null
+    }
+  }, [])
+
+  const abortVoice = useCallback(() => {
+    clearVoiceTimer()
+    voiceFlagsRef.current.userStopped = true
+    const rec = recogRef.current
+    recogRef.current = null
+    if (rec) {
+      rec.onresult = null
+      rec.onerror = null
+      rec.onend = null
+      try { rec.abort() } catch { /* already stopped */ }
+    }
+    setListening(false)
+    setVoiceNote('')
+  }, [clearVoiceTimer])
+
+  /* Abort cleanup on unmount — never leave a live mic behind. */
+  useEffect(() => () => {
+    if (voiceTimerRef.current) clearTimeout(voiceTimerRef.current)
+    const rec = recogRef.current
+    if (rec) {
+      rec.onresult = null
+      rec.onerror = null
+      rec.onend = null
+      try { rec.abort() } catch { /* already stopped */ }
+    }
+  }, [])
+
+  const closePanel = useCallback(() => {
+    abortVoice()
+    setOpen(false)
+  }, [abortVoice])
+
+  const toggleMic = useCallback(async () => {
+    if (listening) {
+      voiceFlagsRef.current.userStopped = true
+      clearVoiceTimer()
+      const rec = recogRef.current
+      if (rec) {
+        try { rec.stop() } catch { /* already stopped */ }
+      }
+      setListening(false)
+      setVoiceNote(voiceFlagsRef.current.gotResult ? 'Stopped — review your message, then tap Send.' : '')
+      return
+    }
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition
     if (!SR) {
-      setMsgs((m) => [
-        ...m,
-        { role: 'bot', text: "Voice isn't supported in this browser — type instead, and I'll book you the same way. (Voice works in Chrome on desktop and Android.)" },
-      ])
+      voiceSay("Voice isn't supported in this browser — type your message instead and I'll help the same way. (Voice works in Chrome on desktop and Android.)")
       return
     }
-    if (listening) {
-      recogRef.current && recogRef.current.stop()
-      setListening(false)
+    /* Permission pre-check: if the mic is already blocked for this
+     * site, explain how to unblock it and never start recognition
+     * (starting would fail silently behind the browser's block). */
+    try {
+      if (navigator.permissions && navigator.permissions.query) {
+        const perm = await navigator.permissions.query({ name: 'microphone' })
+        if (perm && perm.state === 'denied') {
+          voiceSay("Your microphone is blocked for this site, so I can't hear you yet. Tap the lock icon in your browser's address bar, allow Microphone, then tap the mic again — or just type your message and I'll help the same way.")
+          return
+        }
+      }
+    } catch {
+      /* Some browsers can't query mic permission — recognition's own
+       * error handling below still covers a denial. */
+    }
+    const flags = { userStopped: false, timedOut: false, gotResult: false, errored: false }
+    voiceFlagsRef.current = flags
+    const base = input.trim() ? `${input.trimEnd()} ` : ''
+    let rec
+    try {
+      rec = new SR()
+    } catch {
+      voiceSay("Voice couldn't start just now — type your message instead and I'll help the same way.")
       return
+    }
+    recogRef.current = rec
+    rec.lang = 'en-US'
+    rec.interimResults = true
+    rec.continuous = false
+    rec.maxAlternatives = 1
+    rec.onstart = () => {
+      setListening(true)
+      setVoiceNote('Listening… tap the mic to stop.')
+    }
+    rec.onresult = (ev) => {
+      let heard = ''
+      for (let i = 0; i < ev.results.length; i += 1) {
+        heard += ev.results[i][0].transcript
+      }
+      heard = heard.trim()
+      if (heard) {
+        flags.gotResult = true
+        clearVoiceTimer()
+        setInput(base + heard)
+      }
+    }
+    rec.onerror = (ev) => {
+      const code = (ev && ev.error) || ''
+      clearVoiceTimer()
+      setListening(false)
+      /* Silent only when the customer stopped it themselves, or our
+       * own no-speech timeout already explained itself. */
+      if ((code === 'aborted' && (flags.userStopped || flags.timedOut)) || flags.errored) return
+      flags.errored = true
+      setVoiceNote('')
+      if (code === 'not-allowed' || code === 'service-not-allowed') {
+        voiceSay("I don't have permission to use your microphone yet. Tap the lock icon in your browser's address bar, allow Microphone for this site, then tap the mic again — or type your message and I'll help the same way.")
+      } else if (code === 'audio-capture') {
+        voiceSay("I couldn't find a working microphone on this device. Check your mic and try again — or type your message and I'll help the same way.")
+      } else if (code === 'network') {
+        voiceSay('Voice needs a network connection and it dropped just then. Check your connection and tap the mic again — or type your message instead.')
+      } else if (code === 'no-speech') {
+        voiceSay("I didn't hear anything that time. Tap the mic and speak a little closer — or type your message instead.")
+      } else if (code === 'language-not-supported') {
+        voiceSay("Voice isn't available in this language setting — type your message instead and I'll help the same way.")
+      } else {
+        voiceSay("Voice hit a snag just now. Tap the mic to try again — or type your message and I'll help the same way.")
+      }
+    }
+    rec.onend = () => {
+      clearVoiceTimer()
+      setListening(false)
+      if (recogRef.current === rec) recogRef.current = null
+      if (flags.gotResult && !flags.errored) {
+        setVoiceNote('Got it — review your message, then tap Send.')
+        setTimeout(() => inputRef.current?.focus(), 60)
+      } else if (!flags.errored && !flags.userStopped && !flags.timedOut) {
+        setVoiceNote('')
+      }
     }
     try {
-      const rec = new SR()
-      recogRef.current = rec
-      rec.lang = 'en-US'
-      rec.interimResults = false
-      rec.onresult = (ev) => {
-        const t = ev.results[0][0].transcript
-        setListening(false)
-        send(t)
-      }
-      rec.onend = () => setListening(false)
-      rec.onerror = () => setListening(false)
       rec.start()
       setListening(true)
+      setVoiceNote('Listening… tap the mic to stop.')
+      /* No-speech timeout: ~8s with nothing heard aborts cleanly
+       * with a message instead of hanging open. */
+      clearVoiceTimer()
+      voiceTimerRef.current = setTimeout(() => {
+        if (flags.gotResult || flags.userStopped) return
+        flags.timedOut = true
+        setListening(false)
+        setVoiceNote('')
+        try { rec.abort() } catch { /* already stopped */ }
+        voiceSay("I didn't hear anything, so I stopped listening. Tap the mic and tell me what's going on with your appliance — or type it instead.")
+      }, 8000)
     } catch {
+      clearVoiceTimer()
       setListening(false)
+      setVoiceNote('')
+      voiceSay("Voice couldn't start just now — type your message instead and I'll help the same way.")
     }
-  }, [listening, send])
+  }, [listening, input, voiceSay, clearVoiceTimer])
 
   return (
     <>
@@ -394,7 +550,7 @@ export default function SpeedyFloat() {
               <b>Speedy</b>
               <small>Top Speed AI assistant • Live</small>
             </span>
-            <button type="button" onClick={() => setOpen(false)} aria-label="Close chat">×</button>
+            <button type="button" onClick={closePanel} aria-label="Close chat">×</button>
           </div>
 
           <div className="os-float-quick">
@@ -477,6 +633,12 @@ export default function SpeedyFloat() {
 
           </div>
 
+          {voiceNote && (
+            <p className={`os-voice-note${listening ? ' os-voice-live' : ''}`} role="status" aria-live="polite">
+              {listening && <span className="os-voice-dot" aria-hidden="true" />}
+              {voiceNote}
+            </p>
+          )}
           <form
             className="os-float-input"
             onSubmit={(e) => {
@@ -496,7 +658,7 @@ export default function SpeedyFloat() {
             <button type="button" onClick={() => fileRef.current && fileRef.current.click()} aria-label="Send a photo for diagnosis" title="Send a photo — Speedy will take a first look">
               <ScanIcon />
             </button>
-            <button type="button" className={listening ? 'os-mic-on' : ''} onClick={toggleMic} aria-label={listening ? 'Stop voice input' : 'Book by voice'} title="Book by voice">
+            <button type="button" className={listening ? 'os-mic-on' : ''} onClick={toggleMic} aria-pressed={listening} aria-label={listening ? 'Stop voice input' : 'Book by voice'} title={listening ? 'Listening… tap to stop' : 'Book by voice'}>
               <WaveIcon />
             </button>
             <input

@@ -2044,6 +2044,44 @@
 
 /* Phase D+ — voice input listening state in the Speedy panel */
 .os-float-input .os-mic-on { background: #E8322E !important; color: #fff !important; animation: os-pulse 1.2s ease-in-out infinite; }
+@keyframes os-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.72; transform: scale(1.06); }
+}
+
+/* PT-441 permanent mic fix (2026-12-10): visible voice status line
+   above the composer — listening state and review prompt are never
+   silent. */
+.os-voice-note {
+  flex: none; display: flex; align-items: center; gap: 8px;
+  margin: 0; padding: 8px 14px; background: #fff7e8;
+  border-top: 1px solid #f0dfae; color: #7a5a12;
+  font-size: 13px; font-weight: 600; line-height: 1.4;
+}
+.os-voice-note.os-voice-live { background: #fdecec; border-top-color: #f5c2c0; color: #8c1d18; }
+.os-voice-dot {
+  flex: none; width: 9px; height: 9px; border-radius: 50%;
+  background: #E8322E; animation: os-pulse 1.2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .os-voice-dot { animation: none; }
+  .os-float-input .os-mic-on { animation: none; }
+}
+
+/* PT-441: while the .net React Speedy panel is open, the shared
+   embed float pills (Turbo Search .tsq-btn, Offers .tsp-btn, Guide
+   .sg-btn, widget .tsw-btn) hide — the flagship dock coordinator's
+   dialog hide-set does not know .os-float-panel, so the Turbo pill
+   painted over the panel disclaimer on mobile. Pills return the
+   moment the panel closes (the panel carries its own close). */
+body:has(.os-float-panel) .tsq-btn,
+body:has(.os-float-panel) .tsp-btn,
+body:has(.os-float-panel) .sg-btn,
+body:has(.os-float-panel) .tsw-btn {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
 
 /* ============================================
    POSTER BANNERS (image-forward design pass)
