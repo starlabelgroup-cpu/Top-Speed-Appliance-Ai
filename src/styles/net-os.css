@@ -2341,3 +2341,120 @@ section[id],
 @media (max-width: 640px) {
   .os-float-panel { right: 0; }
 }
+
+/* P-130(2) + P-131(1) (2026-12-12, Ramone approved; Preview only,
+   Promote is Ramone's): residual clearance D-104a/d + pill-stack
+   D-105. CSS spacing/positioning only — no copy, price, or logo
+   change, and no pill label or destination change.
+
+   Bottom-right stack is now deterministic on this host instead of
+   relying on each embed's own bottom guess (the Turbo embed's
+   stackAboveFloat() inline bottom, its <=760px docked slot, and the
+   native Tell Speedy bottom disagreed, so the pills overlapped at
+   rest and Tell Speedy could sit half-cut after scroll):
+     Tell Speedy (.os-float-btn)  bottom 16px, min-height 54px
+     Turbo Search (.tsq-btn)      bottom 82px, min-height 48px
+   i.e. a fixed 12px gap, both fully inside the viewport (safe-area
+   aware, transform pinned to none) at rest and at any scroll
+   position. Stylesheet !important also wins over the embed's
+   inline style.bottom, so its stacking script can no longer move
+   the Turbo pill into Tell Speedy. Panels open above the stack. */
+.os-float-btn {
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+  right: calc(16px + env(safe-area-inset-right, 0px)) !important;
+  min-height: 54px;
+  line-height: 1.15;
+  box-sizing: border-box;
+  margin: 0;
+  transform: none !important;
+}
+.tsq-btn {
+  bottom: calc(82px + env(safe-area-inset-bottom, 0px)) !important;
+  right: calc(16px + env(safe-area-inset-right, 0px)) !important;
+  min-height: 48px;
+  line-height: 1.15;
+  box-sizing: border-box;
+  margin: 0;
+  transform: none !important;
+}
+.tsq-panel {
+  bottom: calc(142px + env(safe-area-inset-bottom, 0px)) !important;
+  right: calc(16px + env(safe-area-inset-right, 0px)) !important;
+  max-height: min(640px, calc(100dvh - 158px)) !important;
+}
+.os-float-panel {
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  right: calc(16px + env(safe-area-inset-right, 0px));
+}
+/* Phone: the sticky action bar owns the bottom ~64px, so the same
+   stack rides above it with the same 12px gap — Tell Speedy at
+   72px (min-height 50px), Turbo Search at 134px (min-height 46px),
+   neither overlapping the bar, each other, or the viewport edge. */
+@media (max-width: 640px) {
+  .os-float-btn {
+    bottom: calc(72px + env(safe-area-inset-bottom, 0px)) !important;
+    right: calc(12px + env(safe-area-inset-right, 0px)) !important;
+    min-height: 50px;
+  }
+  .tsq-btn {
+    bottom: calc(134px + env(safe-area-inset-bottom, 0px)) !important;
+    right: calc(12px + env(safe-area-inset-right, 0px)) !important;
+    min-height: 46px;
+  }
+  .tsq-panel {
+    bottom: calc(192px + env(safe-area-inset-bottom, 0px)) !important;
+    right: 12px !important;
+    left: 12px !important;
+    width: auto !important;
+    max-height: calc(100dvh - 208px) !important;
+  }
+  .os-float-panel { right: 0; bottom: 0; }
+}
+
+/* D-104a: MEET SPEEDY card line clearance at rest. Widen the P-126
+   right lane from 176px to 216px (the Tell Speedy pill is the
+   wider of the two bottom-right pills), so every card line —
+   title, copy, ask row, button and the meta line — ends clear of
+   the pill stack at every desktop width, and deepen the hero's
+   bottom lane so the card's last line is not in the pill band. */
+.os-hero-inner { padding-bottom: 148px; }
+@media (min-width: 1101px) {
+  .os-speedy-card {
+    padding-right: max(28px, calc(216px - max(0px, (100vw - 1360px) / 2)));
+  }
+}
+@media (max-width: 1100px) {
+  .os-hero-inner { padding-bottom: 176px; }
+  .os-speedy-card { padding-right: 28px; }
+}
+
+/* D-104d: sticky-nav scroll clearance. The P-117 offset was tight
+   enough that anchored hero buttons and footer column headings
+   could land clipped under the sticky header; add headroom to the
+   offset and give the hero CTAs/tiles, the Speedy card and the
+   footer columns/headings their own scroll-margin (scroll-padding
+   alone only covers the scroll container's snap/anchor target).
+   Footer also gets bottom lane padding so its last rows can scroll
+   fully clear of the bottom-right pill stack. */
+:root { --os-sticky-offset: 176px; }
+@media (max-width: 1080px) {
+  :root { --os-sticky-offset: 248px; }
+}
+@media (max-width: 760px) {
+  :root { --os-sticky-offset: 300px; }
+}
+html { scroll-padding-top: calc(var(--os-sticky-offset) + 12px); }
+:where(section[id], [id="meet-speedy"], [id="services"],
+       .os-hero-ctas, .os-hero-ctas .os-btn, .os-hero-tiles,
+       .os-hero-tile, .os-speedy-card, .os-footer-cols,
+       .os-footer-col-head, .footer .os-foot-nav) {
+  scroll-margin-top: calc(var(--os-sticky-offset) + 12px);
+}
+.footer.footer-os {
+  padding-bottom: calc(148px + env(safe-area-inset-bottom, 0px));
+}
+@media (max-width: 640px) {
+  .footer.footer-os {
+    padding-bottom: calc(204px + env(safe-area-inset-bottom, 0px));
+  }
+}

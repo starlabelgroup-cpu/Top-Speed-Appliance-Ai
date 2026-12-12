@@ -40,9 +40,9 @@ function Footer() {
       <p>Fast • Reliable • Professional</p>
       <p>Service-area business — repairs at your location across 65 cities in Broward, Palm Beach &amp; Miami-Dade.</p>
 
-      <div style={{ maxWidth: 1000, margin: '18px auto 4px', padding: '0 16px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', gap: 18, textAlign: 'left' }}>
+      <div className="os-footer-cols" style={{ maxWidth: 1000, margin: '18px auto 4px', padding: '0 16px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', gap: 18, textAlign: 'left' }}>
         <div>
-          <p style={{ fontWeight: 700, marginBottom: 8 }}>Repair Services</p>
+          <p className="os-footer-col-head" style={{ fontWeight: 700, marginBottom: 8 }}>Repair Services</p>
           <Link to="/appliance-repair" style={{ display: 'block', lineHeight: 1.9 }}>Appliance Repair</Link>
           <Link to="/refrigerator-repair" style={{ display: 'block', lineHeight: 1.9 }}>Refrigerator Repair</Link>
           <Link to="/washer-repair" style={{ display: 'block', lineHeight: 1.9 }}>Washer Repair</Link>
@@ -52,7 +52,7 @@ function Footer() {
           <Link to="/commercial-appliance-repair" style={{ display: 'block', lineHeight: 1.9 }}>Commercial Appliance Repair</Link>
         </div>
         <div>
-          <p style={{ fontWeight: 700, marginBottom: 8 }}>Service Locations</p>
+          <p className="os-footer-col-head" style={{ fontWeight: 700, marginBottom: 8 }}>Service Locations</p>
           <Link to="/appliance-repair-fort-lauderdale" style={{ display: 'block', lineHeight: 1.9 }}>Fort Lauderdale</Link>
           <Link to="/refrigerator-repair-miami-fl" style={{ display: 'block', lineHeight: 1.9 }}>Miami</Link>
           <Link to="/appliance-repair-hollywood-fl" style={{ display: 'block', lineHeight: 1.9 }}>Hollywood</Link>
@@ -61,7 +61,7 @@ function Footer() {
           <Link to="/service-areas" style={{ display: 'block', lineHeight: 1.9 }}>Service Areas</Link>
         </div>
         <div>
-          <p style={{ fontWeight: 700, marginBottom: 8 }}>Customer Center</p>
+          <p className="os-footer-col-head" style={{ fontWeight: 700, marginBottom: 8 }}>Customer Center</p>
           <Link to="/schedule-service" style={{ display: 'block', lineHeight: 1.9 }}>Schedule Service</Link>
           <Link to="/request-a-quote" style={{ display: 'block', lineHeight: 1.9 }}>Request a Quote</Link>
           <Link to="/track" style={{ display: 'block', lineHeight: 1.9 }}>Track My Tech</Link>
@@ -69,7 +69,7 @@ function Footer() {
           <Link to="/faqs" style={{ display: 'block', lineHeight: 1.9 }}>FAQs</Link>
         </div>
         <div>
-          <p style={{ fontWeight: 700, marginBottom: 8 }}>Top Speed</p>
+          <p className="os-footer-col-head" style={{ fontWeight: 700, marginBottom: 8 }}>Top Speed</p>
           <Link to="/turbo-search" style={{ display: 'block', lineHeight: 1.9 }}>Turbo Search</Link>
           <Link to="/ask-speedy" style={{ display: 'block', lineHeight: 1.9 }}>Ask Speedy AI</Link>
           <Link to="/tell-speedy" style={{ display: 'block', lineHeight: 1.9 }}>Tell Speedy AI</Link>
@@ -79,11 +79,8 @@ function Footer() {
           <Link to="/our-technicians" style={{ display: 'block', lineHeight: 1.9 }}>Our Technicians</Link>
           <Link to="/contact-us" style={{ display: 'block', lineHeight: 1.9 }}>Contact Us</Link>
           <a href="https://topspeedserviceos.com/jobs" target="_blank" rel="noopener noreferrer" style={{ display: 'block', lineHeight: 1.9 }}>Jobs</a>
+          <Link to="/privacy" style={{ display: 'block', lineHeight: 1.9 }}>Privacy Policy</Link>
         </div>
-      </div>
-
-      <div className="footer-links-wrapper">
-        <Link to="/privacy" className="footer-link">Privacy Policy</Link>
       </div>
 
       <div className="footer-social" aria-label="Social media">
