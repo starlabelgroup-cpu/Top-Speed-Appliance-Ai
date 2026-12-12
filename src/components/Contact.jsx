@@ -59,15 +59,13 @@ function Contact() {
             </a>
 
             <a
-              href="https://g.page/r/CcII31xB8cIPEBM/review"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/reviews"
               className="google-btn google-reviews"
-              title="Leave a review on Google"
-              aria-label="Google Reviews - Leave a Review"
+              title="Read customer reviews"
+              aria-label="Reviews - Read customer reviews"
             >
               <span className="google-icon"><svg className="fxi" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7 1.1-5.6-4.2-4 5.7-.7z"/><circle cx="12" cy="11.4" r="1" fill="#E8322E" stroke="none"/></svg></span>
-              <span className="btn-text">Google Reviews</span>
+              <span className="btn-text">Reviews</span>
             </a>
 
             <a

@@ -78,6 +78,7 @@ function Footer() {
           <Link to="/reviews" style={{ display: 'block', lineHeight: 1.9 }}>Reviews</Link>
           <Link to="/our-technicians" style={{ display: 'block', lineHeight: 1.9 }}>Our Technicians</Link>
           <Link to="/contact-us" style={{ display: 'block', lineHeight: 1.9 }}>Contact Us</Link>
+          <a href="https://topspeedserviceos.com/jobs" target="_blank" rel="noopener noreferrer" style={{ display: 'block', lineHeight: 1.9 }}>Jobs</a>
         </div>
       </div>
 

@@ -2307,3 +2307,37 @@ section[id],
   :root { --os-sticky-offset: 300px; }
   .os-hero-checker { width: min(300px, 62vw); }
 }
+
+/* P-126 / P-127 .net legs (2026-12-12, Ramone approved; Preview only,
+   Promote is Ramone's): float-pill clearance, CSS spacing only — pill
+   labels, positions, copy and prices unchanged. The Offers & Promos
+   pill (.tsp-btn, flagship promos embed) is fixed bottom-left and the
+   Turbo Search pill (.tsq-btn) bottom-right; at desktop widths both
+   lanes overlapped hero content at rest (D-100: Offers over the first
+   "A" of APPLIANCE REPAIR.; D-101: Turbo over MEET SPEEDY card text).
+   Fix: reserve the pill lanes inside the hero — extra hero bottom
+   padding, a capped headline measure, a left lane inset for the hero
+   copy column and a matching right lane inset (padding) for the
+   Speedy card, each sized from the 1360px wrap so content starts /
+   ends clear of the fixed pills at every desktop width. The red Tell
+   Speedy float (.os-float-btn) and its panel inset further from the
+   right edge so the full pill renders. */
+.os-hero-inner { padding-bottom: 112px; }
+.os-hero-title { max-width: 640px; }
+@media (min-width: 1101px) {
+  .os-hero-inner > div:first-child {
+    padding-left: max(0px, calc(176px - max(0px, (100vw - 1360px) / 2)));
+  }
+  .os-speedy-card {
+    padding-right: max(28px, calc(176px - max(0px, (100vw - 1360px) / 2)));
+  }
+}
+@media (max-width: 1100px) {
+  .os-hero-inner { padding-bottom: 128px; }
+  .os-hero-title { max-width: 100%; }
+}
+.os-float-btn { right: 28px; }
+.os-float-panel { right: 28px; }
+@media (max-width: 640px) {
+  .os-float-panel { right: 0; }
+}

@@ -56,7 +56,6 @@ const mainSchema = {
       priceRange: '$',
       sameAs: [
         'https://www.facebook.com/profile.php?id=61596590488055',
-        'https://g.page/r/CcII31xB8cIPEAE/review',
         'https://www.instagram.com/rom64220/',
         'https://www.instagram.com/topspeedappliance/',
         'https://topspeedserviceos.com/',
@@ -118,7 +117,6 @@ const networkSchema = {
       description: 'A comprehensive appliance service network including service dispatch, mobile booking app, referral program, home service platform, and lead generation.',
       sameAs: [
         'https://www.facebook.com/profile.php?id=61596590488055',
-        'https://g.page/r/CcII31xB8cIPEAE/review',
         'https://www.instagram.com/rom64220/',
         'https://www.instagram.com/topspeedappliance/',
         'https://topspeedserviceos.com/',
