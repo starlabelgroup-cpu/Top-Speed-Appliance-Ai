@@ -154,12 +154,12 @@ section {
 }
 
 .cta-button:hover {
-  background-color: #ff1a1a;
+  background-color: #e81111;
 }
 
 /* === Services === */
 .services {
-  background-color: #f9f9f9;
+  background-color: #eceff4;
 }
 
 .service-grid {
@@ -218,7 +218,7 @@ section {
 }
 
 .contact-form button:hover {
-  background-color: #ff1a1a;
+  background-color: #e81111;
 }
 
 /* === Footer === */
@@ -329,12 +329,12 @@ section {
 }
 
 .cta-button:hover {
-  background-color: #ff1a1a;
+  background-color: #e81111;
 }
 
 /* === Services === */
 .services {
-  background-color: #f9f9f9;
+  background-color: #eceff4;
 }
 
 .service-grid {
@@ -393,7 +393,7 @@ section {
 }
 
 .contact-form button:hover {
-  background-color: #ff1a1a;
+  background-color: #e81111;
 }
 
 /* === Footer === */
@@ -403,3 +403,25 @@ section {
   text-align: center;
   padding: 20px;
 }
+
+/* P-155 D-158/D-157 residual (Ramone approved 2026-12-15): floating pills
+   (Guide .sg-btn, Offers .tsp-btn, Tell/Ask Speedy .tsw-btn/#speedyBtn,
+   Turbo Search .tsq-btn) inset fully at all times — kill periodic
+   edge-nudge clip. Embed sets left/right:12px inline; host margins bring
+   total inset to 16px; no transform/animation/transition nudge. */
+.sg-btn,.tsp-btn:not(.tsp-docked){margin-left:4px!important;transform:none!important;animation:none!important;transition:none!important}
+.tsq-btn,.tsw-btn,#speedyBtn{margin-right:4px!important;transform:none!important;animation:none!important;transition:none!important}
+
+/* === Bold Glossy fleet tokens (2026-12-18) ===
+   Same gloss system as the flagship gloss.css: deep gloss gradients,
+   a white sheen, and BIG fluid type for headings. */
+:root{
+  --ts-sheen:linear-gradient(180deg,rgba(255,255,255,.34) 0%,rgba(255,255,255,.07) 46%,rgba(255,255,255,0) 54%,rgba(0,0,0,.10) 100%);
+  --ts-gloss-red:linear-gradient(180deg,#e81111 0%,#d10000 52%,#8f0000 100%);
+  --ts-gloss-dark:linear-gradient(180deg,#2b3038 0%,#12151a 55%,#060708 100%);
+  --ts-btn-shadow:0 10px 22px rgba(90,4,10,.28),inset 0 1px 0 rgba(255,255,255,.38),inset 0 -2px 5px rgba(0,0,0,.20);
+}
+.header{background-image:var(--ts-gloss-dark);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 24px rgba(2,8,22,.35)}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08}
+h2{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.12}
+.gloss-cta{background-image:var(--ts-gloss-red);box-shadow:var(--ts-btn-shadow);min-height:52px;padding:14px 26px;font-size:clamp(15px,1.35vw,17px)}
