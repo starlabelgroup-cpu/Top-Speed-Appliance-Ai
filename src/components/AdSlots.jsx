@@ -2,7 +2,7 @@ import React from 'react'
 
 /**
  * Real ad placements (Ramone directive 2026-12-18: "Add ads updates
- * ads" + "Everything" — Ad Updates ads across
+ * ads" + "Everything" — real FlyStream ads AND Ad Updates ads across
  * the whole .net site, matching the flagship's page-type coverage,
  * each placement ONCE per page).
  *
@@ -10,6 +10,10 @@ import React from 'react'
  *  - Ad Updates: the [data-tops-updates] slots are filled by
  *    /tops-updates-embed.js (loaded in index.html from the flagship
  *    origin) from the Service OS Ad Updates feed (42 active promos).
+ *  - FlyStream: the [data-fly-rotation] units are filled by
+ *    rotation-embed.js (loaded in index.html from
+ *    speed-flyers-flyos.vercel.app) from the live FlyOS rotation
+ *    feed (139 circulating flyers).
  * Both embeds watch the DOM with MutationObserver, so slots rendered
  * by React are picked up. An empty feed leaves the slot dark — no
  * house/sample creative is ever injected by this component.
@@ -23,6 +27,10 @@ export function TopsUpdatesSlot({ placement, layout, style }) {
       style={style}
     />
   )
+}
+
+export function FlyRotationSlot({ style }) {
+  return <div data-fly-rotation style={style} />
 }
 
 /** Standard in-flow wrap for a mid-page ad placement — neutral

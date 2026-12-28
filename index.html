@@ -204,7 +204,14 @@ body:has(#data-adstream-live-player) header.ts-header::after { display: none; }
 </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
-    <div id="root"></div>
+      <script src="https://topspeedserviceos.com/shared/stream-embed.js" defer></script>
+  <!-- FlyStream / FlyOS rotation embed (Ramone directive 2026-12-18
+       "Add real fly stream ads" + "Everything"): the same live
+       rotation embed that serves on the flagship. It fills the
+       [data-fly-rotation] units placed once per page in the React
+       pages from the real FlyOS rotation feed. -->
+  <script async src="https://speed-flyers-flyos.vercel.app/rotation-embed.js"></script>
+<div id="root"></div>
     <!-- Ad Updates footer slot (Area 153) — ONE static template slot
          OUTSIDE #root, so React hydration can never discard it. The Ad
          Updates embed fills it in place; the explicit footer slot also

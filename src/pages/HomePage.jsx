@@ -7,7 +7,7 @@ import SocialStreamBlock from '../components/SocialStreamBlock'
 import LibraryAd from '../components/LibraryAd'
 import { FleetStrip, RacingIcon, Stoplight } from '../components/RacingMotifs'
 import CommercialServices from '../components/CommercialServices'
-import { TopsUpdatesSlot } from '../components/AdSlots'
+import { TopsUpdatesSlot, FlyRotationSlot } from '../components/AdSlots'
 
 /**
  * Homepage — Figma frame 01 "Desktop Homepage — .NET × Service OS"
@@ -37,6 +37,7 @@ const ECO_CARDS = [
   { name: 'Appliance Connect', desc: 'Book, track and manage your repairs — customers', status: 'Live', href: SERVICE_OS_LINKS.connect },
   { name: 'Appliance Pro', desc: 'Commercial appliance service', status: 'Live', href: SERVICE_OS_LINKS.appliancePro },
   { name: 'PulseStream', desc: 'Live flyer streams', status: 'Live', href: SERVICE_OS_LINKS.pulseStream },
+  { name: 'Super Fly Stream Network', desc: 'Super Fly Stream + partner ad systems', status: 'Live', to: '/super-fly-stream-network' },
   { name: 'Top Speed 360', desc: 'Videos, stories and live events', status: 'Live', href: SERVICE_OS_LINKS.topSpeed360 },
   { name: 'Speedy Video', desc: 'Repair videos with Speedy', status: 'Live', href: SERVICE_OS_LINKS.speedyVideo },
   { name: 'Appliance X', desc: 'Records, invoices and warranties', status: 'Live', href: SERVICE_OS_LINKS.applianceX },
@@ -186,6 +187,18 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* FlyStream rotation unit (Ramone directive 2026-12-18): the
+          static "Fly Stream — Live Flyers" promo card that stood here
+          (APR-20261213-023) is REMOVED on his order, and this position
+          now carries a REAL FlyStream ad placement — the live FlyOS
+          rotation unit, filled by rotation-embed.js from the real
+          FlyStream feed. No static promo card, no sample ads; an empty
+          feed leaves the unit dark. */}
+      <section className="os-section" style={{ paddingTop: 10, paddingBottom: 10 }}>
+        <div className="os-wrap">
+          <FlyRotationSlot />
+        </div>
+      </section>
 
 
       {/* ---------- what we repair ---------- */}
@@ -269,6 +282,13 @@ export default function HomePage() {
       </section>
       <div className="os-checker-sm" style={{ height: 20 }} aria-hidden="true" />
 
+      {/* FlyStream rotation unit (2026-12-18 "Everything") — homepage
+          placement 2 of 4, matching the flagship's homepage count. */}
+      <section className="os-section" style={{ paddingTop: 10, paddingBottom: 10 }}>
+        <div className="os-wrap">
+          <FlyRotationSlot />
+        </div>
+      </section>
 
       {/* ---------- need moment (scenario library, below the posters) ---------- */}
       <section className="os-section" style={{ paddingTop: 10 }}>
@@ -328,6 +348,13 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* FlyStream rotation unit (2026-12-18 "Everything") — homepage
+          placement 3 of 4. */}
+      <section className="os-section" style={{ paddingTop: 10, paddingBottom: 10 }}>
+        <div className="os-wrap">
+          <FlyRotationSlot />
+        </div>
+      </section>
 
       {/* ---------- ecosystem band ---------- */}
       <section className="os-eco">
@@ -429,6 +456,13 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* FlyStream rotation unit (2026-12-18 "Everything") — homepage
+          placement 4 of 4. */}
+      <section className="os-section" style={{ paddingTop: 10, paddingBottom: 10 }}>
+        <div className="os-wrap">
+          <FlyRotationSlot />
+        </div>
+      </section>
 
       {/* Social + Ads streams (2026-11-23): the official Facebook
           Page's latest real posts and the Top Speed Ads stream,

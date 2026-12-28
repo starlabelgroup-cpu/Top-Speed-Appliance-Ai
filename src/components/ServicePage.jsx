@@ -4,7 +4,7 @@ import { openSpeedy, useAttributionSearch, withAttribution } from '../lib/servic
 import '../styles/service-and-city-pages.css'
 import ServiceBookButton from './ServiceBookButton'
 import LibraryAd from './LibraryAd'
-import { AdSection, TopsUpdatesSlot } from './AdSlots'
+import { AdSection, TopsUpdatesSlot, FlyRotationSlot } from './AdSlots'
 import { posterCoverFor, POSTER_COVER_TEXT } from '../utils/posterCover'
 
 /**
@@ -818,6 +818,9 @@ const ServicePageComponent = ({ service }) => {
           + one live FlyStream rotation unit per service page. */}
       <AdSection>
         <TopsUpdatesSlot placement="home" layout="card" />
+      </AdSection>
+      <AdSection>
+        <FlyRotationSlot />
       </AdSection>
 
       <section className="service-final-cta">

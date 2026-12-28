@@ -1,6 +1,6 @@
 import React from 'react'
 import { SERVICE_OS_LINKS } from '../lib/serviceOs'
-import { AdSection } from '../components/AdSlots'
+import { AdSection, FlyRotationSlot } from '../components/AdSlots'
 import { posterCoverFor, POSTER_COVER_TEXT } from '../utils/posterCover'
 
 const POSTER_IMG_STYLE = { width: '100%', display: 'block', borderRadius: 14, border: '1.5px solid #D8E2F2' }
@@ -208,6 +208,9 @@ export default function MediaPage() {
         {/* FlyStream rotation unit (2026-12-18 "Everything"): one live
             FlyOS rotation placement on the media page, alongside the
             existing Ad Updates video slot above. */}
+        <AdSection>
+          <FlyRotationSlot />
+        </AdSection>
       </div>
     </div>
   )

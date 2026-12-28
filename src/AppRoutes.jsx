@@ -21,6 +21,7 @@ const AccountPage = lazy(() => import('./pages/AccountPage'))
 const MediaPage = lazy(() => import('./pages/MediaPage'))
 const ServiceAreasPage = lazy(() => import('./pages/ServiceAreasPage'))
 const MarketingOsPage = lazy(() => import('./pages/MarketingOsPage'))
+const SuperFlyNetworkPage = lazy(() => import('./pages/SuperFlyNetworkPage'))
 const SeoLandingPage = lazy(() => import('./pages/SeoLandingPage'))
 const LocationServicePage = lazy(() => import('./pages/LocationServicePage'))
 const AdminLogin = lazy(() => import('./components/AdminLogin'))
@@ -68,6 +69,7 @@ function AppRoutes() {
           <Route path="/services/:serviceSlug/:symptomSlug" element={<MarketingOsPage />} />
           <Route path="/service-directory" element={<ServiceDirectoryPage />} />
           <Route path="/network" element={<NetworkArchitecture />} />
+          <Route path="/super-fly-stream-network" element={<SuperFlyNetworkPage />} />
           <Route path="/brands" element={<BrandsPage />} />
           <Route path="/pricing" element={<InfoPage page="pricing" />} />
           <Route path="/warranty" element={<InfoPage page="warranty" />} />

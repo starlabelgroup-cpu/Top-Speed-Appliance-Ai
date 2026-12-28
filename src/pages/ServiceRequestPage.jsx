@@ -4,7 +4,7 @@ import { leadsDatabase } from '../services/leadsDatabase'
 import { storageGetItem, storageSetJson } from '../utils/storage'
 import { bookGuest, preferredWindowFor, extractZip, citiesForZip, attributionParams, buildViaTag, SERVICE_CITIES, SERVICE_OS_LINKS } from '../lib/serviceOs'
 import TrackMyTech from '../components/TrackMyTech'
-import { AdSection, TopsUpdatesSlot } from '../components/AdSlots'
+import { AdSection, TopsUpdatesSlot, FlyRotationSlot } from '../components/AdSlots'
 import { SpeedyPanel, SPEEDY_PREFILL_KEY } from '../components/SpeedyPanel'
 import MobileStickyBar from '../components/MobileStickyBar'
 import '../styles/service-request.css'
@@ -931,6 +931,9 @@ export default function ServiceRequestPage() {
           + one live FlyStream rotation unit on the Smart Booking page. */}
       <AdSection>
         <TopsUpdatesSlot placement="home" layout="card" />
+      </AdSection>
+      <AdSection>
+        <FlyRotationSlot />
       </AdSection>
       <MobileStickyBar />
     </div>

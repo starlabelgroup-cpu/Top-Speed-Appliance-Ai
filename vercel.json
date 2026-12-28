@@ -1415,6 +1415,10 @@
     {
       "source": "/tell-speedy",
       "destination": "/index.html"
+    },
+    {
+      "source": "/super-fly-stream-network",
+      "destination": "/index.html"
     }
   ],
   "headers": [

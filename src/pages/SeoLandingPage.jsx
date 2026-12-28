@@ -18,7 +18,7 @@ import {
 } from '../data/seoLeadData'
 import { titleCase } from '../utils/slug'
 import { useSeo } from '../utils/useSeo'
-import { AdSection, TopsUpdatesSlot } from '../components/AdSlots'
+import { AdSection, TopsUpdatesSlot, FlyRotationSlot } from '../components/AdSlots'
 import { posterCoverFor, POSTER_COVER_TEXT } from '../utils/posterCover'
 import '../styles/seo-leads.css'
 
@@ -630,6 +630,9 @@ export default function SeoLandingPage() {
           + one live FlyStream rotation unit per SEO landing page. */}
       <AdSection>
         <TopsUpdatesSlot placement="home" layout="card" />
+      </AdSection>
+      <AdSection>
+        <FlyRotationSlot />
       </AdSection>
     </main>
   )
