@@ -60,7 +60,7 @@ function buildFaqSchema({ origin, canonicalPath, faqs, serviceName, cityName }) 
 function NotFoundSection() {
   const attrQs = useAttributionSearch()
   return (
-    <main className="location-service-page">
+    <main id="main-content" tabindex="-1" className="location-service-page">
       <section className="location-hero">
         <p className="location-eyebrow">Service Page Not Found</p>
         <h1>We could not find that city + service combination.</h1>
@@ -236,7 +236,7 @@ export default function LocationServicePage({ citySlug: citySlugProp, serviceSlu
   }
 
   return (
-    <main className="location-service-page">
+    <main id="main-content" tabindex="-1" className="location-service-page">
       <section className="location-hero">
         <p className="location-eyebrow">{page.serviceName} • {page.cityName}, FL</p>
         <h1>Professional {page.serviceName} Services in {page.cityName}, FL</h1>

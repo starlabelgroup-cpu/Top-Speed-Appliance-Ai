@@ -13,7 +13,7 @@ import { BOOKING_CONFIG } from '../config/bookingConfig'
 const mainSchema = {
       '@context': 'https://schema.org',
       '@type': 'LocalBusiness',
-      '@id': 'https://topspeedappliance.net',
+      '@id': 'https://topspeedserviceos.com/#localbusiness',
       name: BOOKING_CONFIG.BUSINESS_NAME,
       image: 'https://cdn.builder.io/api/v1/image/assets%2Fa186f40324f047e6b518d0ea27bf7f66%2F55f8330765584b548ff08a3d1f6b6116?format=webp&width=800',
       description: 'Top Speed Appliance provides professional appliance repair services in South Florida. Expert technicians, fast service, affordable prices.',
@@ -68,18 +68,13 @@ const mainSchema = {
         'https://browardapplianceservice.com/',
         'https://www.appliancepro.net/',
         'https://topspeedappliances.com/',
-        'https://pepperlists.com/',
-        'https://www.cleanoutvents.com/',
         'https://appliancereferral.com/',
         'https://us1-appliance-repair.vercel.app/',
         'https://us1-appliances.vercel.app/',
-        'https://book-ai-livid.vercel.app/',
-        'https://salonexpress.vercel.app/',
-        'https://freshroute-three.vercel.app/'
       ],
       parentOrganization: {
         '@type': 'Organization',
-        '@id': 'https://topspeedserviceos.com/#organization',
+        '@id': 'https://topspeedserviceos.com/#localbusiness',
         name: 'Top Speed Appliance',
         url: 'https://topspeedserviceos.com/'
       },
@@ -101,7 +96,7 @@ const mainSchema = {
       hasMap: 'https://www.google.com/maps/place/Top+Speed+Appliance',
       isPartOf: {
         '@type': 'Organization',
-        '@id': 'https://topspeedserviceos.com/#organization',
+        '@id': 'https://topspeedserviceos.com/#localbusiness',
         name: 'Top Speed Appliance',
         url: 'https://topspeedserviceos.com/'
       }
@@ -110,7 +105,7 @@ const mainSchema = {
 const networkSchema = {
       '@context': 'https://schema.org',
       '@type': 'Organization',
-      '@id': 'https://topspeedserviceos.com/#organization',
+      '@id': 'https://topspeedserviceos.com/#localbusiness',
       name: 'Top Speed Appliance',
       url: 'https://topspeedserviceos.com/',
       logo: 'https://cdn.builder.io/api/v1/image/assets%2Fa186f40324f047e6b518d0ea27bf7f66%2F55f8330765584b548ff08a3d1f6b6116?format=webp&width=800',
@@ -129,14 +124,9 @@ const networkSchema = {
         'https://browardapplianceservice.com/',
         'https://www.appliancepro.net/',
         'https://topspeedappliances.com/',
-        'https://pepperlists.com/',
-        'https://www.cleanoutvents.com/',
         'https://appliancereferral.com/',
         'https://us1-appliance-repair.vercel.app/',
         'https://us1-appliances.vercel.app/',
-        'https://book-ai-livid.vercel.app/',
-        'https://salonexpress.vercel.app/',
-        'https://freshroute-three.vercel.app/'
       ]
     }
 

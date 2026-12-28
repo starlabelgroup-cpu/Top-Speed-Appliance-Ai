@@ -84,6 +84,7 @@ function App() {
 
   return (
     <ErrorBoundary>
+      <a className="skip-link" href="#main-content">Skip to main content</a>
       <Router>
         <AppRoutes />
       </Router>

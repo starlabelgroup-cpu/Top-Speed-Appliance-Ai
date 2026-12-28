@@ -189,7 +189,7 @@ function Section({ section, banner }) {
 
 function NotFound() {
   return (
-    <main className="seo-landing-page">
+    <main id="main-content" tabindex="-1" className="seo-landing-page">
       <section className="seo-landing-header">
         <h1 className="seo-landing-title">Page Not Found</h1>
         <p className="seo-landing-subtitle">The page you are looking for does not exist.</p>
@@ -263,7 +263,7 @@ export default function MarketingOsPage() {
 
   if (state.status === 'loading') {
     return (
-      <main className="mop-page">
+      <main id="main-content" tabindex="-1" className="mop-page">
         <section className="mop-hero">
           <div className="mop-wrap">
             <p className="mop-loading">Loading…</p>
@@ -277,7 +277,7 @@ export default function MarketingOsPage() {
 
   if (state.status === 'error' || !page) {
     return (
-      <main className="mop-page">
+      <main id="main-content" tabindex="-1" className="mop-page">
         <section className="mop-hero">
           <div className="mop-wrap">
             <h1 className="mop-hero-title">Top Speed Appliance</h1>
@@ -307,7 +307,7 @@ export default function MarketingOsPage() {
   const isSymptomGuide = pathParts[0] === 'services' && pathParts.length === 3
 
   return (
-    <main className="mop-page">
+    <main id="main-content" tabindex="-1" className="mop-page">
       {sections.map((section, i) => (
         <Section key={i} section={section} banner={section?.type === 'hero' ? bannerForPath(path) : null} />
       ))}

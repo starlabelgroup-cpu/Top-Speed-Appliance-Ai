@@ -138,7 +138,7 @@ export default function AdminLeadsPage() {
   }
 
   return (
-    <main className="admin-leads-page">
+    <main id="main-content" tabindex="-1" className="admin-leads-page">
       <header className="admin-leads-header">
         <div className="admin-leads-header-left">
           <Link to="/" className="admin-leads-back-link">← Back to Home</Link>

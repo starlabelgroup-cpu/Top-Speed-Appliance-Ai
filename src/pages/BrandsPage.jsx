@@ -6,7 +6,7 @@ import '../styles/brands-page.css'
 
 function BrandsPage() {
   return (
-    <main className="brands-page">
+    <main id="main-content" tabindex="-1" className="brands-page">
       <section className="brands-hero">
         <h1>Appliance Brands We Repair</h1>
         <p>Top Speed Appliance repairs major appliance brands across South Florida. Book online with Speedy or email us your request.</p>

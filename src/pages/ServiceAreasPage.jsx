@@ -84,7 +84,7 @@ export default function ServiceAreasPage() {
       : 'Built-in service area data'
 
   return (
-    <main className="seo-leads-page">
+    <main id="main-content" tabindex="-1" className="seo-leads-page">
       <section className="seo-leads-hero">
         <div className="seo-leads-hero-inner">
           <div className="seo-leads-hero-badge"><span className="ts-eyebrow-icon" aria-hidden="true"><RacingIcon name="road" size={16} /></span>Local SEO • Directories • QR Codes</div>
