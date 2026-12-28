@@ -164,15 +164,6 @@ function Header() {
               LiveSphere
             </a>
             <a
-              href="https://speed-flyers-flyos.vercel.app/?utm_source=topspeedappliance.net&utm_medium=snippet&utm_campaign=fly-stream#flystream"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="nav-link"
-              data-fly-stream-snippet="header"
-            >
-              ▶ Fly Stream — Live Flyers
-            </a>
-            <a
               href={SERVICE_OS_LINKS.propertyManagers}
               target="_blank"
               rel="noopener noreferrer"
