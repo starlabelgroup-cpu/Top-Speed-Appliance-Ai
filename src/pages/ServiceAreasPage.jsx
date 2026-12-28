@@ -212,7 +212,7 @@ export default function ServiceAreasPage() {
 
       <section className="seo-leads-footer">
         <div className="seo-leads-footer-inner">
-          <h2 className="seo-leads-footer-title">Need Same-Day Appliance Repair?</h2>
+          <h2 className="seo-leads-footer-title">Need Appliance Repair?</h2>
           <p className="seo-leads-footer-text">Call or book online and get fast service across Palm Beach, Broward, and Miami-Dade.</p>
           <div className="seo-leads-footer-actions">
             <a className="cta-button" href={BOOKING_CONFIG.PHONE_LINK}>Call {BOOKING_CONFIG.PHONE_NUMBER}</a>

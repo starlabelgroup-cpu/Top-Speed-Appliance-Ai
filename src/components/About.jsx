@@ -6,7 +6,7 @@ function About() {
       <h2>About Us</h2>
       <img src="/images/site/about-uploaded.webp" alt="Professional technician" className="about-image" />
       <p>
-        At <strong>Top Speed Appliance</strong>, we specialize in fast, professional, and affordable appliance repair services throughout South Florida. Our certified technicians are trained to handle all major brands and models, ensuring your appliances are fixed right the first time.
+        At <strong>Top Speed Appliance</strong>, we specialize in fast, professional, and affordable appliance repair services throughout South Florida. Our technicians are trained to handle all major brands and models, ensuring your appliances are fixed right the first time.
       </p>
       <p>
         With over 15 years of experience in the appliance repair industry, we pride ourselves on quick response times, transparent pricing, and exceptional customer service. We believe in honest diagnostics and reliable repairs that last.

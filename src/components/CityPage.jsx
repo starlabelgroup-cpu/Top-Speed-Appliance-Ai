@@ -21,66 +21,66 @@ const CityPageComponent = ({ city }) => {
   const cityConfig = {
     'fort-lauderdale': {
       displayName: 'Fort Lauderdale',
-      seoTitle: 'Appliance Repair in Fort Lauderdale, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Fort Lauderdale, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Fort Lauderdale from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Fort Lauderdale, FL',
-      intro: 'Top Speed Appliance offers professional appliance repair in Fort Lauderdale, FL. Our licensed technicians provide fast, same-day service for all major appliances. We service washers, dryers, refrigerators, ovens, and more — all with transparent pricing and trusted service.',
+      intro: 'Top Speed Appliance offers professional appliance repair in Fort Lauderdale, FL. We service washers, dryers, refrigerators, ovens, and more — $99 diagnostic credited toward your repair, $210 flat labor, and a 90-day warranty.',
       neighborhoods: ['Downtown Fort Lauderdale', 'Las Olas', 'Victoria Park', 'Flagler Village', 'Colee Hammock', 'Oakland Park']
     },
     'hollywood-fl': {
       displayName: 'Hollywood',
-      seoTitle: 'Appliance Repair in Hollywood, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Hollywood, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Hollywood from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Hollywood, FL',
-      intro: 'Top Speed Appliance delivers professional appliance repair in Hollywood, FL. From washers and dryers to refrigerators and ovens, we provide fast, same-day service for all major brands. Our local technicians are licensed, insured, and dedicated to reliable repairs.',
+      intro: 'Top Speed Appliance delivers professional appliance repair in Hollywood, FL. From washers and dryers to refrigerators and ovens, we repair all major brands — with a written quote before any work begins and a 90-day warranty.',
       neighborhoods: ['Downtown Hollywood', 'Hollywood Beach', 'Young Circle', 'Dania Beach', 'Liberia', 'Emerald Hills']
     },
     'plantation-fl': {
       displayName: 'Plantation',
-      seoTitle: 'Appliance Repair in Plantation, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Plantation, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Plantation from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Plantation, FL',
-      intro: 'Top Speed Appliance provides trusted appliance repair in Plantation, FL. Our experienced technicians repair washers, dryers, refrigerators, and ovens, offering same-day service for all major brands. We\'re your local Plantation appliance repair specialists.',
+      intro: 'Top Speed Appliance provides trusted appliance repair in Plantation, FL. Our technicians repair washers, dryers, refrigerators, and ovens for all major brands. We\'re your local Plantation appliance repair specialists.',
       neighborhoods: ['Central Plantation', 'Westview', 'Plantation Acres', 'West Broward', 'Oak Ridge', 'Colonades']
     },
     'pembroke-pines-fl': {
       displayName: 'Pembroke Pines',
-      seoTitle: 'Appliance Repair in Pembroke Pines, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Pembroke Pines, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Pembroke Pines from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Pembroke Pines, FL',
-      intro: 'Top Speed Appliance provides reliable appliance repair in Pembroke Pines, FL. Our licensed technicians repair washers, dryers, refrigerators, and ovens with same-day service available. We\'re dedicated to fast, honest repairs for all major brands.',
+      intro: 'Top Speed Appliance provides reliable appliance repair in Pembroke Pines, FL. Our technicians repair washers, dryers, refrigerators, and ovens. We\'re dedicated to honest repairs for all major brands — quoted in writing before work begins.',
       neighborhoods: ['Pembroke Lakes', 'Chapel Trail', 'Silver Lakes', 'Heritage Park', 'Pembroke Gardens', 'Pembroke Commons']
     },
     'delray-beach-fl': {
       displayName: 'Delray Beach',
-      seoTitle: 'Appliance Repair in Delray Beach, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Delray Beach, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Delray Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Delray Beach, FL',
-      intro: 'Top Speed Appliance brings professional appliance repair to Delray Beach, FL. Our certified technicians service washers, dryers, refrigerators, and ovens with same-day appointments available. Fast, reliable, and honest service for all major brands.',
+      intro: 'Top Speed Appliance brings professional appliance repair to Delray Beach, FL. Our technicians service washers, dryers, refrigerators, and ovens. Reliable, honest service for all major brands, backed by a 90-day warranty.',
       neighborhoods: ['Downtown Delray Beach', 'Atlantic Avenue', 'West Delray', 'Delray Manors', 'Oriole Road', 'Delray Oaks']
     },
     'boynton-beach-fl': {
       displayName: 'Boynton Beach',
-      seoTitle: 'Appliance Repair in Boynton Beach, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Boynton Beach, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Boynton Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Boynton Beach, FL',
-      intro: 'Top Speed Appliance brings fast appliance repair to Boynton Beach, FL. Our licensed technicians repair all major appliance brands with same-day service available. We handle washers, dryers, refrigerators, ovens, and more — all with upfront, honest pricing.',
+      intro: 'Top Speed Appliance brings fast appliance repair to Boynton Beach, FL. Our technicians repair all major appliance brands. We handle washers, dryers, refrigerators, ovens, and more — all with upfront, honest pricing.',
       neighborhoods: ['Downtown Boynton Beach', 'Gateway Center', 'Leisureville', 'Heatherwood', 'Olympus', 'Seacrest']
     },
     'jupiter-fl': {
       displayName: 'Jupiter',
-      seoTitle: 'Appliance Repair in Jupiter, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Jupiter, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Jupiter from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Jupiter, FL',
-      intro: 'Top Speed Appliance brings professional appliance repair to Jupiter, FL. Our certified technicians service washers, dryers, refrigerators, and ovens with same-day availability. Fast, reliable repairs for all major brands from your local Jupiter service team.',
+      intro: 'Top Speed Appliance brings professional appliance repair to Jupiter, FL. Our technicians service washers, dryers, refrigerators, and ovens. Reliable repairs for all major brands from your local Jupiter service team.',
       neighborhoods: ['Downtown Jupiter', 'Jupiter Island', 'Tequesta', 'Abacoa', 'North Jupiter Ridge', 'Limestone Creek']
     },
     'palm-beach-gardens-fl': {
       displayName: 'Palm Beach Gardens',
-      seoTitle: 'Appliance Repair in Palm Beach Gardens, FL | Same-Day Service',
+      seoTitle: 'Appliance Repair in Palm Beach Gardens, FL | Top Speed Appliance',
       metaDescription: 'Appliance repair in Palm Beach Gardens from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
       h1: 'Appliance Repair in Palm Beach Gardens, FL',
-      intro: 'Top Speed Appliance offers professional appliance repair in Palm Beach Gardens, FL. Our licensed technicians repair all major appliance brands with same-day service available. From washers and dryers to refrigerators and ovens — we handle it all with trusted service.',
+      intro: 'Top Speed Appliance offers professional appliance repair in Palm Beach Gardens, FL. Our technicians repair all major appliance brands. From washers and dryers to refrigerators and ovens — we handle it all with trusted service.',
       neighborhoods: ['Downtown Palm Beach Gardens', 'Gardens Mall', 'PGA Boulevard', 'Military Trail', 'Northlake', 'Allamanda']
     }
   }
@@ -186,7 +186,7 @@ const CityPageComponent = ({ city }) => {
       <section className="city-section">
         <h2>Why {config.displayName} Chooses Top Speed Appliance</h2>
         <ul className="benefits-list">
-          <li>Local, licensed technicians</li>
+          <li>Local Top Speed technicians</li>
           <li>Same-day service available</li>
           <li>Honest and transparent pricing</li>
           <li>Trusted and reliable repairs</li>
@@ -234,16 +234,16 @@ const CityPageComponent = ({ city }) => {
         <h2>Frequently Asked Questions</h2>
         <div className="faq-list">
           <div className="faq-item">
-            <h3>Do you offer same-day service in {config.displayName}?</h3>
-            <p>Yes, same-day service is available in most areas of {config.displayName}.</p>
+            <h3>How do appointments work in {config.displayName}?</h3>
+            <p>We book appointments Monday–Friday, 8 AM–7 PM in {config.displayName}. Book online or call (844) 460-7038 and we'll confirm your window.</p>
           </div>
           <div className="faq-item">
             <h3>Do you service all brands?</h3>
             <p>Yes, we repair all major appliance brands.</p>
           </div>
           <div className="faq-item">
-            <h3>Are your technicians licensed?</h3>
-            <p>Yes, all technicians are licensed, insured, and background checked.</p>
+            <h3>What should I expect from my technician?</h3>
+            <p>A uniformed Top Speed Appliance technician, a written quote before any work begins, and a 90-day warranty on parts and labor.</p>
           </div>
           <div className="faq-item">
             <h3>What areas do you service?</h3>

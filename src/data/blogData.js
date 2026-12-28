@@ -21,7 +21,7 @@ Water pooling under your refrigerator indicates a problem with the drain line or
 ## Why Choose Top Speed Appliance
 When searching for refrigerator repair near me, choose a company with:
 - Expert technicians trained on all major brands
-- Fast same-day service available
+- Written quote before any work begins
 - Fair pricing with no hidden fees
 - Guaranteed workmanship
 
@@ -36,7 +36,7 @@ Don't let a broken refrigerator spoil your food or ruin your day. Call Top Speed
     slug: 'washer-dryer-repair-near-me',
     title: 'Washer and Dryer Repair Near Me: Fast Professional Service',
     excerpt: 'Looking for washer and dryer repair near me? Get fast, reliable service for all washer and dryer problems from Top Speed Appliance.',
-    content: `When your washer and dryer stop working, you need professional help fast. At Top Speed Appliance, we provide expert washer and dryer repair near me with same-day service options available.
+    content: `When your washer and dryer stop working, you need professional help fast. At Top Speed Appliance, we provide expert washer and dryer repair near me with appointments Monday–Friday, 8 AM–7 PM.
 
 ## Washer Repair Services
 Our technicians repair all types of washers including top-load, front-load, and high-efficiency models. Common problems we fix include:
@@ -61,8 +61,8 @@ Regular maintenance of your washer and dryer can prevent costly repairs. We reco
 - Clearing lint traps after each dryer load
 - Having professional maintenance annually
 
-## Same-Day Service Available
-When you need washer and dryer repair near me, don't wait. Top Speed Appliance offers same-day appointments and can usually fix your appliances the same day. Call us now for fast, reliable washer and dryer repair service.`,
+## Book a Repair Appointment
+When you need washer and dryer repair near me, don't wait. Top Speed Appliance books appointments Monday–Friday, 8 AM–7 PM. Call us now for reliable washer and dryer repair service.`,
     category: 'Washer & Dryer',
     date: '2024-01-18',
     author: 'Top Speed Appliance Team',
@@ -95,7 +95,7 @@ Keep your dishwasher running smoothly with regular maintenance:
 - Ensure proper loading for optimal cleaning
 
 ## Fast Dishwasher Repair Service
-When your dishwasher breaks down, you need fast, reliable service. Top Speed Appliance offers same-day dishwasher repair appointments and can get your dishwasher running again quickly. Call us today for professional dishwasher repair service.`,
+When your dishwasher breaks down, you need fast, reliable service. Top Speed Appliance books dishwasher repair appointments Monday–Friday, 8 AM–7 PM and can get your dishwasher running again. Call us today for professional dishwasher repair service.`,
     category: 'Dishwasher',
     date: '2024-01-16',
     author: 'Top Speed Appliance Team',
@@ -449,8 +449,8 @@ Attempting DIY dryer repairs can be dangerous, especially with gas dryers. Profe
 - Can diagnose complex electrical issues
 - Ensure proper reassembly and safety
 
-## Same-Day Service Available
-Top Speed Appliance offers same-day dryer repair in Miami for most issues. Get your dryer running again quickly. [Book your dryer repair appointment](/dryer-repair-miami-fl) online 24/7.
+## Book a Dryer Repair Appointment
+Top Speed Appliance repairs dryers across Miami. Get your dryer running again quickly. [Book your dryer repair appointment](/dryer-repair-miami-fl) online anytime.
 
 ## Emergency Service
 If your dryer fails during the week, we can often schedule emergency service. Call us immediately for fast response times.

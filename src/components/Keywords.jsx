@@ -13,7 +13,7 @@ function Keywords() {
     {
       type: 'Washer',
       title: 'Washer and Dryer Repair Near Me',
-      description: 'Need washer and dryer repair near me? Our certified technicians offer same-day service for washing machine and dryer problems including drainage, spinning, heating, and electrical issues.',
+      description: 'Need washer and dryer repair near me? We repair washing machine and dryer problems including drainage, spinning, heating, and electrical issues.',
       services: ['Drainage problems', 'Spinning issues', 'Heating element repair', 'Drum repairs', 'Electrical problems'],
     },
     {
@@ -64,8 +64,8 @@ function Keywords() {
             <p>Same-day service available for most appliance repairs in South Florida</p>
           </div>
           <div className="faq-item">
-            <h4><svg className="fxi" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12.8l5.2 5.2L20 6.8"/><circle cx="19" cy="17.5" r="1.15" fill="#E8322E" stroke="none"/></svg> Certified Technicians</h4>
-            <p>All our technicians are certified and trained on all major appliance brands</p>
+            <h4><svg className="fxi" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12.8l5.2 5.2L20 6.8"/><circle cx="19" cy="17.5" r="1.15" fill="#E8322E" stroke="none"/></svg> Trained Technicians</h4>
+            <p>All our technicians are trained on all major appliance brands</p>
           </div>
           <div className="faq-item">
             <h4><svg className="fxi" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9.4 3.8h5.2M10 3.8c0 2-1.2 3-2.4 4.2C5.9 9.7 5 11.4 5 13.5A6.9 5.9 0 0 0 12 19.4a6.9 5.9 0 0 0 7-5.9c0-2.1-.9-3.8-2.6-5.5C15.2 6.8 14 5.8 14 3.8"/><path d="M12 9.4v6.4M14 11.2a2.6 2.6 0 0 0-2-1 2.3 2.3 0 0 0-2.3 2c0 2.9 4.6 1.6 4.6 3.9 0 1.1-1 1.7-2.3 1.7a2.8 2.8 0 0 1-2.3-1.1" stroke="#E8322E"/></svg> Affordable Pricing</h4>

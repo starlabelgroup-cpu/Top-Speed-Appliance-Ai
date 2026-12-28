@@ -19,8 +19,8 @@ const PHONE_HREF = BOOKING_CONFIG.PHONE_LINK
 
 const DEFAULT_BENEFITS = [
   `${SERVICE_FEE} service fee, quoted upfront`,
-  'Same-day service available in most areas',
-  'Licensed and insured technicians',
+  'Appointments Monday–Friday, 8 AM–7 PM',
+  'Uniformed Top Speed technicians',
   '90-day parts & labor warranty on repairs'
 ]
 
@@ -30,7 +30,7 @@ const COMMERCIAL_PRICING = {
   note: 'Commercial repairs are quoted after diagnosis, and you approve the quote before work begins. Book online or call to schedule a visit.'
 }
 
-const COMMERCIAL_BENEFITS = ['Quotes provided before work begins', 'Scheduling around your business hours', 'Licensed and insured technicians', '90-day parts & labor warranty on repairs']
+const COMMERCIAL_BENEFITS = ['Quotes provided before work begins', 'Scheduling around your business hours', 'Uniformed Top Speed technicians', '90-day parts & labor warranty on repairs']
 
 const INSTALLATION_PRICING = {
   label: 'Pricing',
@@ -38,7 +38,7 @@ const INSTALLATION_PRICING = {
   note: 'Installation is quoted based on your appliance and the hookups it needs. Book online or call for an exact price.'
 }
 
-const INSTALLATION_BENEFITS = ['Installation quoted before work begins', 'Licensed and insured technicians', 'Same-day service available in most areas']
+const INSTALLATION_BENEFITS = ['Installation quoted before work begins', 'Uniformed Top Speed technicians', 'Appointments Monday–Friday, 8 AM–7 PM']
 
 const COMMERCIAL_RELATED_LINKS = [
   { href: '/commercial-refrigeration-repair', label: 'Commercial Refrigeration Repair' },
@@ -64,7 +64,7 @@ const SERVICE_CONFIG = {
     image: '/visuals/page-washer.webp',
     imageAlt: 'Top Speed Appliance technician repairing a washer motor',
     imageMode: 'poster',
-    intro: 'Top Speed Appliance provides professional washer repair in Fort Lauderdale and nearby areas. Our licensed technicians service all major brands for leaks, spin problems, drain issues, and error codes.',
+    intro: 'Top Speed Appliance provides professional washer repair in Fort Lauderdale and nearby areas. Our technicians service all major brands for leaks, spin problems, drain issues, and error codes.',
     problems: ['Washer not spinning', 'Water leaking', 'Won\'t drain', 'Loud noises', 'Error codes', 'Not filling with water'],
     brands: ['Samsung', 'LG', 'Whirlpool', 'GE', 'Maytag', 'Kenmore', 'Frigidaire', 'Speed Queen', 'Bosch', 'Electrolux'],
     faqs: [
@@ -124,7 +124,7 @@ const SERVICE_CONFIG = {
     faqs: [
       { question: 'How much does oven repair cost?', answer: `The ${SERVICE_FEE} service fee covers the technician visit and diagnosis. Parts and labor are quoted before any work begins.` },
       { question: 'Do you repair all brands of ovens and stoves?', answer: 'Yes, we service all major brands including luxury models like Wolf.' },
-      { question: 'Are your technicians qualified for gas stoves?', answer: 'Yes, all gas appliance work is performed by licensed technicians.' },
+      { question: 'Are your technicians qualified for gas stoves?', answer: 'Yes — gas stove work is handled by technicians assigned to gas appliances, and every repair is quoted in writing before work begins.' },
       { question: 'Can repairs be done the same day?', answer: 'Same-day repair is available in most cases. Book online or call to check availability.' }
     ]
   },
@@ -236,7 +236,7 @@ const SERVICE_CONFIG = {
     faqs: [
       { question: 'Which home appliances do you repair?', answer: 'We repair washers, dryers, refrigerators, ovens and stoves, dishwashers, and microwaves.' },
       { question: 'How much does a home appliance repair cost?', answer: `The ${SERVICE_FEE} service fee covers the technician visit and diagnosis. Parts and labor are quoted before any work begins.` },
-      { question: 'Do you offer same-day service?', answer: 'Same-day service is available in most areas. Book online or call to check availability.' },
+      { question: 'How do appointments work?', answer: 'We book Monday–Friday, 8 AM–7 PM. Book online or call (844) 460-7038 and we will confirm your window.' },
       { question: 'Do you offer a warranty?', answer: 'Yes, all repairs come with a 90-day warranty on parts and labor.' }
     ]
   },
@@ -305,7 +305,7 @@ const SERVICE_CONFIG = {
       { question: 'Do you repair gas and electric commercial cooking equipment?', answer: 'Yes, we service both gas and electric commercial ovens, ranges, fryers, and griddles.' },
       { question: 'Can you repair a fryer that is not heating?', answer: 'Yes, we diagnose heating elements, thermostats, and controls on commercial fryers.' },
       { question: 'How are commercial cooking repairs priced?', answer: 'Repairs are quoted after diagnosis, and you approve the quote before any work begins.' },
-      { question: 'Do you offer same-day service for restaurants?', answer: 'Same-day service is available in many areas. Call us to check availability for urgent breakdowns.' }
+      { question: 'How fast can you come out for a restaurant breakdown?', answer: 'We book Monday–Friday, 8 AM–7 PM. Call (844) 460-7038 for the earliest window — we know a down appliance costs you covers.' }
     ]
   },
   commercialDishwasher: {

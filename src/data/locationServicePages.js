@@ -10,7 +10,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Miami-Dade County',
     canonicalPath: '/dryer-repair-miami-fl',
     hero: {
-      intro: 'Top Speed Appliance delivers licensed and insured dryer repair in Miami with same-day appointments when available. We help homeowners, condos, and property managers keep laundry rooms running without downtime.',
+      intro: 'Top Speed Appliance delivers dryer repair in Miami for homeowners, condos, and property managers keeping laundry rooms running without downtime.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -24,7 +24,7 @@ export const LOCATION_SERVICE_PAGES = [
     ],
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Electrolux', 'Bosch', 'Frigidaire'],
     whyChoose: [
-      'Certified technicians who specialize in high-efficiency and gas dryers',
+      'Technicians who specialize in high-efficiency and gas dryers',
       'Fully stocked vehicles with OEM parts for faster fixes',
       'Transparent pricing with digital estimates and approvals',
       'Integrated booking, SMS, and push reminders so you never miss an appointment'
@@ -35,12 +35,12 @@ export const LOCATION_SERVICE_PAGES = [
     },
     faqs: [
       {
-        question: 'Do you offer same-day dryer repair in Miami?',
-        answer: 'Yes. Submit a booking request before noon and we do our best to dispatch a certified technician the same day, subject to schedule availability.'
+        question: 'How quickly can I get a dryer repair appointment in Miami?',
+        answer: 'We book appointments Monday–Friday, 8 AM–7 PM. Book online or call (844) 460-7038 and we will confirm the earliest window available for your area.'
       },
       {
-        question: 'Are your technicians licensed and insured?',
-        answer: 'Every Top Speed Appliance technician carries Florida licensing, insurance, and background checks so you are protected on each visit.'
+        question: 'What should I expect from the technician who comes out?',
+        answer: 'A uniformed Top Speed Appliance technician, a $99 diagnostic credited toward your repair if you approve it, a written quote before any work begins, and a 90-day warranty on parts and labor.'
       },
       {
         question: 'What dryer brands do you service?',
@@ -65,7 +65,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Miami-Dade County',
     canonicalPath: '/washer-dryer-repair-miami-fl',
     hero: {
-      intro: 'Top Speed Appliance provides expert washer and dryer repair in Miami for all major brands. Whether your laundry stops unexpectedly or needs preventive care, our certified technicians deliver fast, reliable service.',
+      intro: 'Top Speed Appliance provides expert washer and dryer repair in Miami for all major brands. Whether your laundry stops unexpectedly or needs preventive care, our technicians deliver fast, reliable service.',
       ctaLabel: 'Book Washer/Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -79,7 +79,7 @@ export const LOCATION_SERVICE_PAGES = [
     ],
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Speed Queen', 'Electrolux', 'Bosch'],
     whyChoose: [
-      'Licensed technicians experienced with front-loaders, top-loaders, and combo units',
+      'Technicians experienced with front-loaders, top-loaders, and combo units',
       'Genuine replacement parts stocked for quick repairs',
       'Transparent estimates with no surprise charges',
       '24/7 online booking for your convenience'
@@ -103,7 +103,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'How quickly can you come out?',
-        answer: 'Same-day and next-day appointments are available in most areas of Miami. Call or book online to check availability.'
+        answer: 'We book appointments Monday–Friday, 8 AM–7 PM. Book online or call (844) 460-7038 and we will confirm the earliest window available for your area.'
       },
       {
         question: 'Do you offer maintenance plans?',
@@ -120,7 +120,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Miami-Dade County',
     canonicalPath: '/refrigerator-repair-miami-fl',
     hero: {
-      intro: 'Top Speed Appliance delivers fast refrigerator repair in Miami, restoring cold food storage before spoilage occurs. Our certified technicians handle French doors, ice makers, and commercial fridges.',
+      intro: 'Top Speed Appliance delivers fast refrigerator repair in Miami, restoring cold food storage before spoilage occurs. Our technicians handle French doors, ice makers, and commercial fridges.',
       ctaLabel: 'Book Refrigerator Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -146,7 +146,7 @@ export const LOCATION_SERVICE_PAGES = [
     faqs: [
       {
         question: 'Is it safe to keep my fridge running if it is not cooling?',
-        answer: 'No. Stop storing perishable food immediately. Call us right away—we offer emergency same-day appointments to prevent food waste.'
+        answer: 'No. Stop storing perishable food immediately. Call us right away — the sooner we see it, the better the chance of saving your food. Appointments run Monday–Friday, 8 AM–7 PM.'
       },
       {
         question: 'Why is my ice maker not working?',
@@ -175,7 +175,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Miami-Dade County',
     canonicalPath: '/oven-stove-repair-miami-fl',
     hero: {
-      intro: 'Top Speed Appliance provides expert oven and stove repair throughout Miami. From electric ranges to gas cooktops and convection ovens, our certified technicians fix it right the first time.',
+      intro: 'Top Speed Appliance provides expert oven and stove repair throughout Miami. From electric ranges to gas cooktops and convection ovens, our technicians fix it right the first time.',
       ctaLabel: 'Book Oven/Stove Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -217,7 +217,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'What is your emergency service window?',
-        answer: 'We offer same-day service 6 AM to 6 PM weekdays and Saturday appointments for oven/stove emergencies.'
+        answer: 'We book appointments Monday–Friday, 8 AM–7 PM. Book online or call (844) 460-7038 and we will confirm the earliest window available for your area.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d358686.13787315083!2d-80.51983479093477!3d25.78239079497669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b69b9a020bf5%3A0xe26638e22d2aef14!2sMiami%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'
@@ -288,7 +288,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Broward County',
     canonicalPath: '/dryer-repair-fort-lauderdale-fl',
     hero: {
-      intro: 'Top Speed Appliance brings expert dryer repair to Fort Lauderdale, serving residential and commercial properties throughout Broward County. Get same-day service and transparent pricing from certified technicians.',
+      intro: 'Top Speed Appliance brings expert dryer repair to Fort Lauderdale, serving residential and commercial properties throughout Broward County. Transparent pricing and a 90-day warranty on every repair.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -303,7 +303,7 @@ export const LOCATION_SERVICE_PAGES = [
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Electrolux', 'Bosch', 'Frigidaire'],
     whyChoose: [
       'Broward County specialist with deep local knowledge',
-      'Thermal fuse and heating element certified repairs',
+      'Thermal fuse and heating element repairs',
       'Vent cleaning by Cleanout Vents, our vent partner',
       'Text updates and appointment flexibility'
     ],
@@ -322,7 +322,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Can you service my gas dryer?',
-        answer: 'Yes, we are certified to repair both gas and electric dryers, including proper fuel line inspection and valve replacement.'
+        answer: 'Yes — we repair both gas and electric dryers, including fuel line inspection and valve replacement.'
       },
       {
         question: 'What is a thermal fuse and why does it blow?',
@@ -343,7 +343,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Broward County',
     canonicalPath: '/washer-dryer-repair-fort-lauderdale-fl',
     hero: {
-      intro: 'Top Speed Appliance specializes in washer and dryer repair throughout Fort Lauderdale and Broward County. From water leaks to electrical issues, our certified technicians resolve laundry emergencies fast.',
+      intro: 'Top Speed Appliance specializes in washer and dryer repair throughout Fort Lauderdale and Broward County. From water leaks to electrical issues, our technicians resolve laundry problems fast.',
       ctaLabel: 'Book Washer/Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -357,8 +357,8 @@ export const LOCATION_SERVICE_PAGES = [
     ],
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Speed Queen', 'Electrolux', 'Bosch'],
     whyChoose: [
-      'Broward County specialists for fast same-day service',
-      'Certified in both washer seal and dryer vent repairs',
+      'Broward County appliance repair specialists',
+      'Washer seal and dryer vent repairs',
       'Warranty-backed parts and workmanship',
       'Vent cleaning by Cleanout Vents, our vent partner'
     ],
@@ -412,7 +412,7 @@ export const LOCATION_SERVICE_PAGES = [
     ],
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Bosch', 'Electrolux', 'Frigidaire'],
     whyChoose: [
-      'Certified in gas line safety and regulations',
+      'Gas line safety checks on every job',
       'Control board replacement and recalibration',
       'Temperature sensor diagnostics included',
       'Work performed on luxury brand ranges'
@@ -424,15 +424,15 @@ export const LOCATION_SERVICE_PAGES = [
     faqs: [
       {
         question: 'My oven door won\'t close—is it a safety issue?',
-        answer: 'A broken door latch prevents proper sealing and can affect cooking. We replace hinges and latches same-day in most cases.'
+        answer: 'A broken door latch prevents proper sealing and can affect cooking. We replace hinges and latches in most cases.'
       },
       {
         question: 'Why is my oven cooking too fast?',
         answer: 'Temperature sensor failure or control board drift can cause overheating. We recalibrate or replace the sensor.'
       },
       {
-        question: 'Are your technicians certified for gas stoves?',
-        answer: 'Yes, all gas appliance work is performed by licensed technicians with state certification.'
+        question: 'Are your technicians qualified for gas stoves?',
+        answer: 'Gas appliance work is performed by technicians assigned to gas appliances, and every repair is quoted in writing before work begins.'
       },
       {
         question: 'Can you fix a broken oven heating element?',
@@ -453,7 +453,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Broward County',
     canonicalPath: '/dishwasher-repair-fort-lauderdale-fl',
     hero: {
-      intro: 'Top Speed Appliance provides reliable dishwasher repair in Fort Lauderdale. Get your dishes sparkling clean again with same-day diagnostics and repair.',
+      intro: 'Top Speed Appliance provides reliable dishwasher repair in Fort Lauderdale. Get your dishes sparkling clean again with straightforward diagnostics and repair.',
       ctaLabel: 'Book Dishwasher Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -469,7 +469,7 @@ export const LOCATION_SERVICE_PAGES = [
     whyChoose: [
       'Same-day service for most repairs',
       'Spray arm and pump replacement specialists',
-      'All seals and gaskets OEM certified',
+      'OEM seals and gaskets',
       'Quiet operation guarantee'
     ],
     serviceAreas: {
@@ -511,7 +511,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dryer-repair-boca-raton-fl',
     hero: {
-      intro: 'Top Speed Appliance serves Boca Raton with professional dryer repair, heat pump dryer expertise, and emergency same-day appointments. Serving single-family homes and luxury condos across Palm Beach County.',
+      intro: 'Top Speed Appliance serves Boca Raton with professional dryer repair and heat pump dryer expertise, for single-family homes and luxury condos across Palm Beach County.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -527,7 +527,7 @@ export const LOCATION_SERVICE_PAGES = [
     whyChoose: [
       'Palm Beach County dryer specialist with heat pump experience',
       'Moisture sensor calibration; vent cleaning by our partner Cleanout Vents',
-      'Premium OEM parts sourced same-day',
+      'Premium OEM parts, quoted before installation',
       'White-glove service for luxury homes'
     ],
     serviceAreas: {
@@ -566,7 +566,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/washer-dryer-repair-boca-raton-fl',
     hero: {
-      intro: 'Top Speed Appliance handles washer and dryer repair in Boca Raton with same-day service availability. Expert care for your laundry appliances.',
+      intro: 'Top Speed Appliance handles washer and dryer repair in Boca Raton. Expert care for your laundry appliances.',
       ctaLabel: 'Book Washer/Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -651,7 +651,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Can you repair expensive luxury oven brands?',
-        answer: 'Yes, we are certified to service Wolf, Sub-Zero, Thermador, and other premium brands with specialized knowledge.'
+        answer: 'Yes — we service Wolf, Sub-Zero, Thermador, and other premium brands, with specialized knowledge of their systems.'
       },
       {
         question: 'My gas burner keeps clicking but won\'t light—is it dangerous?',
@@ -706,7 +706,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Can you fix a Miele or Bosch dishwasher?',
-        answer: 'Yes, we are factory-certified Miele and Bosch service partners with genuine replacement parts in stock.'
+        answer: 'Yes — we service Miele and Bosch appliances and fit genuine replacement parts for them.'
       },
       {
         question: 'My dishwasher is leaking—is it urgent?',
@@ -734,7 +734,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dryer-repair-west-palm-beach-fl',
     hero: {
-      intro: 'Top Speed Appliance delivers experienced dryer repair in West Palm Beach with certified technicians and same-day availability. Serving residential, commercial, and multi-unit properties across Palm Beach County.',
+      intro: 'Top Speed Appliance delivers experienced dryer repair in West Palm Beach. Serving residential, commercial, and multi-unit properties across Palm Beach County.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -823,7 +823,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Can you service high-efficiency (HE) washers?',
-        answer: 'Yes, HE washers require specialized knowledge about low-water cycles and sensors. We are fully certified.'
+        answer: 'Yes, HE washers require specialized knowledge about low-water cycles and sensors, and our technicians are experienced with both.'
       },
       {
         question: 'What\'s included in preventive maintenance?',
@@ -844,7 +844,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/refrigerator-repair-west-palm-beach-fl',
     hero: {
-      intro: 'Top Speed Appliance provides emergency refrigerator repair in West Palm Beach with same-day availability. Prevent food spoilage with rapid professional service.',
+      intro: 'Top Speed Appliance provides refrigerator repair in West Palm Beach. A warm fridge risks food spoilage — call (844) 460-7038 and we will confirm the earliest appointment we have.',
       ctaLabel: 'Book Refrigerator Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -902,7 +902,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dryer-repair-delray-beach-fl',
     hero: {
-      intro: 'Top Speed Appliance brings professional dryer repair to Delray Beach with certified technicians and transparent pricing. Same-day service available.',
+      intro: 'Top Speed Appliance brings professional dryer repair to Delray Beach with transparent pricing and a 90-day warranty.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1026,7 +1026,7 @@ export const LOCATION_SERVICE_PAGES = [
     ],
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Electrolux', 'Frigidaire', 'Bosch'],
     whyChoose: [
-      'Gas safety certified technicians',
+      'Gas safety checks on every job',
       'Pilot light expertise',
       'Broiler and convection specialists',
       'Emergency service available'
@@ -1070,7 +1070,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dryer-repair-boynton-beach-fl',
     hero: {
-      intro: 'Top Speed Appliance provides fast dryer repair in Boynton Beach with same-day diagnostics and affordable pricing.',
+      intro: 'Top Speed Appliance provides fast dryer repair in Boynton Beach with straightforward diagnostics and honest pricing.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1141,8 +1141,8 @@ export const LOCATION_SERVICE_PAGES = [
     whyChoose: [
       'Emergency 2-hour response time',
       'Food safety compliance guaranteed',
-      'Compressor replacement certified',
-      'Refrigerant handling EPA certified'
+      'Compressor replacement',
+      'Refrigerant handling'
     ],
     serviceAreas: {
       neighborhoods: ['Downtown Boynton Beach', 'Gateway Center', 'Leisureville', 'Heatherwood', 'Olympus', 'Seacrest'],
@@ -1238,7 +1238,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dishwasher-repair-delray-beach-fl',
     hero: {
-      intro: 'Professional dishwasher repair in Delray Beach with same-day service. Get your dishes sparkling clean again with expert diagnostics and repair.',
+      intro: 'Professional dishwasher repair in Delray Beach. Get your dishes sparkling clean again with expert diagnostics and repair.',
       ctaLabel: 'Book Dishwasher Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1253,7 +1253,7 @@ export const LOCATION_SERVICE_PAGES = [
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Bosch', 'Miele', 'Electrolux'],
     whyChoose: [
       'Drain system specialist',
-      'Spray arm and pump replacement certified',
+      'Spray arm and pump replacement',
       'Water seal expertise for all models',
       'Quiet operation guarantee'
     ],
@@ -1280,7 +1280,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Do you service Bosch and Miele specifically?',
-        answer: 'Yes, we are certified for European brands with specialist knowledge of their water systems.'
+        answer: 'Yes — we service European brands, with specialist knowledge of their water systems.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d897809.8889346032!2d-80.36481945000001!3d26.3548236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d916c5c1a33333%3A0x8b02dc91b27e1c26!2sDelray%20Beach%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'
@@ -1296,7 +1296,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/washer-dryer-repair-boynton-beach-fl',
     hero: {
-      intro: 'Complete washer and dryer repair service in Boynton Beach with same-day diagnostics. Keep your laundry routine on track with Top Speed Appliance.',
+      intro: 'Complete washer and dryer repair service in Boynton Beach with straightforward diagnostics. Keep your laundry routine on track with Top Speed Appliance.',
       ctaLabel: 'Book Washer/Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1351,7 +1351,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/oven-stove-repair-boynton-beach-fl',
     hero: {
-      intro: 'Expert oven and stove repair in Boynton Beach serving both gas and electric ranges. Same-day service with certified technicians.',
+      intro: 'Expert oven and stove repair in Boynton Beach serving both gas and electric ranges, quoted in writing before work begins.',
       ctaLabel: 'Book Oven/Stove Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1406,7 +1406,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dishwasher-repair-boynton-beach-fl',
     hero: {
-      intro: 'Professional dishwasher repair in Boynton Beach with transparent pricing and same-day service options available.',
+      intro: 'Professional dishwasher repair in Boynton Beach with transparent pricing.',
       ctaLabel: 'Book Dishwasher Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1421,7 +1421,7 @@ export const LOCATION_SERVICE_PAGES = [
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Bosch', 'Miele', 'Electrolux'],
     whyChoose: [
       'Spray system and pump specialist',
-      'Seal and gasket replacement certified',
+      'Seal and gasket replacement',
       'Water flow diagnostics included',
       'Quiet operation restoration'
     ],
@@ -1464,7 +1464,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dryer-repair-jupiter-fl',
     hero: {
-      intro: 'Top Speed Appliance provides professional dryer repair in Jupiter with same-day service availability. Expert technicians keep your laundry running smoothly.',
+      intro: 'Top Speed Appliance provides professional dryer repair in Jupiter. Expert technicians keep your laundry running smoothly.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1494,7 +1494,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Can I repair a dryer myself?',
-        answer: 'Most repairs require technical expertise. DIY attempts can create safety hazards. Leave it to certified technicians.'
+        answer: 'Most repairs require technical expertise. DIY attempts can create safety hazards. Leave it to a professional technician.'
       },
       {
         question: 'What\'s the typical lifespan of a dryer?',
@@ -1506,7 +1506,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Do you service both gas and electric dryers?',
-        answer: 'Yes, we are certified for both types with specialized knowledge of gas valve and ignition systems.'
+        answer: 'Yes — we repair both types, with specialized knowledge of gas valve and ignition systems.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d897809.8889346032!2d-80.36481945000001!3d26.9585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9a9b1f0e0e0e1%3A0xf0e0e0e0e0e0e0e0!2sJupiter%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'
@@ -1590,7 +1590,7 @@ export const LOCATION_SERVICE_PAGES = [
     whyChoose: [
       'Emergency 2-hour response time',
       'Food safety priority',
-      'EPA-certified refrigerant handling',
+      'Refrigerant handling',
       'Ice maker and water system expert'
     ],
     serviceAreas: {
@@ -1600,7 +1600,7 @@ export const LOCATION_SERVICE_PAGES = [
     faqs: [
       {
         question: 'How quickly can you respond to a fridge emergency?',
-        answer: 'We typically respond within 2 hours during business hours. Same-day service prevents food waste.'
+        answer: 'Call us as soon as you can — a warm fridge risks food waste. We book appointments Monday–Friday, 8 AM–7 PM and will confirm the earliest window we have.'
       },
       {
         question: 'Is a constantly running compressor normal?',
@@ -1608,7 +1608,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Can you repair Sub-Zero and Viking refrigerators?',
-        answer: 'Yes, we are certified for premium brands with specialist knowledge of their complex cooling systems.'
+        answer: 'Yes — we service premium brands, with specialist knowledge of their complex cooling systems.'
       },
       {
         question: 'What causes frost buildup in the freezer?',
@@ -1629,7 +1629,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/oven-stove-repair-jupiter-fl',
     hero: {
-      intro: 'Professional oven and stove repair in Jupiter for gas and electric ranges. Certified technicians deliver expert service with same-day appointments.',
+      intro: 'Professional oven and stove repair in Jupiter for gas and electric ranges. Our technicians deliver expert service, quoted in writing before work begins.',
       ctaLabel: 'Book Oven/Stove Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1671,7 +1671,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Do you service luxury oven brands?',
-        answer: 'Yes, we are certified to service Wolf, Sub-Zero, and other premium brands with specialized expertise.'
+        answer: 'Yes — we service Wolf, Sub-Zero, and other premium brands with specialized expertise.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d897809.8889346032!2d-80.36481945000001!3d26.9585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9a9b1f0e0e0e1%3A0xf0e0e0e0e0e0e0e0!2sJupiter%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'
@@ -1699,9 +1699,9 @@ export const LOCATION_SERVICE_PAGES = [
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Bosch', 'Miele', 'Electrolux'],
     whyChoose: [
       'Pump and motor specialist',
-      'Water seal replacement certified',
+      'Water seal replacement',
       'Quiet operation restoration',
-      'Bosch and Miele certified service'
+      'Bosch and Miele service'
     ],
     serviceAreas: {
       neighborhoods: ['Downtown Jupiter', 'Jupiter Island', 'Tequesta', 'Abacoa', 'North Jupiter Ridge', 'Limestone Creek'],
@@ -1742,7 +1742,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dryer-repair-palm-beach-gardens-fl',
     hero: {
-      intro: 'Top Speed Appliance provides fast, reliable dryer repair in Palm Beach Gardens with same-day service availability and transparent pricing.',
+      intro: 'Top Speed Appliance provides fast, reliable dryer repair in Palm Beach Gardens with transparent pricing.',
       ctaLabel: 'Book Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1797,7 +1797,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/washer-dryer-repair-palm-beach-gardens-fl',
     hero: {
-      intro: 'Complete washer and dryer repair service in Palm Beach Gardens with expert diagnostics and same-day turnaround when possible.',
+      intro: 'Complete washer and dryer repair service in Palm Beach Gardens with expert diagnostics.',
       ctaLabel: 'Book Washer/Dryer Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1869,7 +1869,7 @@ export const LOCATION_SERVICE_PAGES = [
       'Emergency 2-hour response commitment',
       'Food safety guarantee',
       'Compressor and refrigerant specialist',
-      'EPA-certified technicians'
+      'Top Speed technicians'
     ],
     serviceAreas: {
       neighborhoods: ['Downtown Palm Beach Gardens', 'Gardens Mall', 'PGA Boulevard', 'Military Trail', 'Northlake', 'Allamanda'],
@@ -1878,7 +1878,7 @@ export const LOCATION_SERVICE_PAGES = [
     faqs: [
       {
         question: 'How quickly can you repair a warm refrigerator?',
-        answer: 'Same-day emergency response within 2 hours. Fast service prevents food loss and health risks.'
+        answer: 'Call (844) 460-7038 as soon as you notice it — the sooner we see it, the better the chance of saving your food. Appointments run Monday–Friday, 8 AM–7 PM.'
       },
       {
         question: 'What causes a refrigerator to stop cooling completely?',
@@ -1907,7 +1907,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/oven-stove-repair-palm-beach-gardens-fl',
     hero: {
-      intro: 'Professional oven and stove repair in Palm Beach Gardens for gas and electric ranges. Certified technicians with same-day service options.',
+      intro: 'Professional oven and stove repair in Palm Beach Gardens for gas and electric ranges. Repairs quoted in writing before work begins, backed by a 90-day warranty.',
       ctaLabel: 'Book Oven/Stove Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1921,7 +1921,7 @@ export const LOCATION_SERVICE_PAGES = [
     ],
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Bosch', 'Wolf', 'Sub-Zero'],
     whyChoose: [
-      'Gas safety certified technicians',
+      'Gas safety checks on every job',
       'Temperature sensor calibration expert',
       'Control board replacement specialist',
       'Luxury brand service available'
@@ -1949,7 +1949,7 @@ export const LOCATION_SERVICE_PAGES = [
       },
       {
         question: 'Do you service high-end ranges like Wolf?',
-        answer: 'Yes, we are certified to service premium brands with specialized expertise in their complex systems.'
+        answer: 'Yes — we service premium brands with specialized expertise in their complex systems.'
       }
     ],
     googleMapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d897809.8889346032!2d-80.36481945000001!3d26.8185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d918c5c1a33333%3A0x8b02dc91b27e1c26!2sPalm%20Beach%20Gardens%2C%20FL!5e0!3m2!1sen!2sus!4v1707680000000!5m2!1sen!2sus'
@@ -1962,7 +1962,7 @@ export const LOCATION_SERVICE_PAGES = [
     county: 'Palm Beach County',
     canonicalPath: '/dishwasher-repair-palm-beach-gardens-fl',
     hero: {
-      intro: 'Expert dishwasher repair in Palm Beach Gardens with fast diagnostics and same-day service options. Get your dishes sparkling clean again.',
+      intro: 'Expert dishwasher repair in Palm Beach Gardens with fast diagnostics. Get your dishes sparkling clean again.',
       ctaLabel: 'Book Dishwasher Repair',
       secondaryCtaLabel: 'Call (844) 460-7038'
     },
@@ -1977,7 +1977,7 @@ export const LOCATION_SERVICE_PAGES = [
     brands: ['LG', 'Samsung', 'Whirlpool', 'Maytag', 'GE', 'Bosch', 'Miele', 'Electrolux'],
     whyChoose: [
       'Drain and pump specialist',
-      'Seal replacement certified',
+      'Seal replacement',
       'Bosch and Miele service center',
       'Quiet operation restoration'
     ],

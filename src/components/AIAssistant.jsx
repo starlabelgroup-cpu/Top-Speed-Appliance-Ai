@@ -102,7 +102,7 @@ export default function AIAssistant() {
     }
 
     if (text.includes('hours') || text.includes('open'))
-      return "We're open Monday–Friday, 8 AM to 7 PM. We offer same-day and emergency repair services!"
+      return "We're open Monday–Friday, 8 AM to 7 PM. Book online anytime or call (844) 460-7038 and we'll confirm your appointment window."
 
     if (text.includes('price') || text.includes('cost'))
       return "Residential pricing is flat: a $99 diagnostic, collected at booking and credited in full toward an approved repair (still due if you decline), plus $210 flat repair labor. Parts and materials are priced in a written quote, and no work is done without your approved written quote. Commercial service is priced by custom quote. No hidden fees!"

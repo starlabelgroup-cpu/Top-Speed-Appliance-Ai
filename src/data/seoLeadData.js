@@ -72,7 +72,7 @@ export const SEO_SERVICES = [
   {
     slug: 'appliance-repair',
     name: 'Appliance Repair',
-    short: 'Fast, same-day appliance repair with certified technicians.'
+    short: 'Appliance repair for South Florida homes — $99 diagnostic credited toward your repair, $210 flat labor.'
   },
   {
     slug: 'home-appliance-repair',

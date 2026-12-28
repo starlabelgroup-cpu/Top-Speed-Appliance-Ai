@@ -13,7 +13,7 @@ function Services() {
     {
       type: 'Washer',
       title: 'Washer & Dryer Repair Near Me',
-      desc: 'Professional washer and dryer repair near me with same-day service available. We fix drainage, spinning, heating, drum, and electrical problems.',
+      desc: 'Professional washer and dryer repair near me. We fix drainage, spinning, heating, drum, and electrical problems.',
       image: '/images/service/washer-dryer-service.webp',
     },
     {
@@ -25,7 +25,7 @@ function Services() {
     {
       type: 'Dishwasher',
       title: 'Dishwasher Repair Near Me',
-      desc: 'Dishwasher repair near me with certified technicians. We fix cleaning issues, drainage problems, leaks, and power issues same-day on all brands.',
+      desc: 'Dishwasher repair near me. We fix cleaning issues, drainage problems, leaks, and power issues on all brands.',
       image: '/images/service/dishwasher-service.webp',
     },
     {

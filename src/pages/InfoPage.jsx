@@ -80,7 +80,7 @@ const INFO_PAGES = {
       {
         title: 'Why Customers Choose Us',
         items: [
-          'Certified technicians across all major appliance brands',
+          'Technicians across all major appliance brands',
           'Upfront quotes before any work begins',
           'Same-day service available in most areas',
         ],
@@ -140,7 +140,7 @@ const INFO_PAGES = {
           { label: 'Appliance Repair in Plantation, FL', href: '/appliance-repair-plantation-fl' },
           { label: 'Appliance Repair in Pembroke Pines, FL', href: '/appliance-repair-pembroke-pines-fl' },
           { label: 'Refrigerator Repair in Miami, FL', href: '/refrigerator-repair-miami-fl' },
-          { label: 'Appliance Repair in Boca Raton, FL', href: '/refrigerator-repair-boca-raton-fl' },
+          { label: 'Appliance Repair in Boca Raton, FL', href: '/appliance-repair-boca-raton' },
           { label: 'Appliance Repair in West Palm Beach, FL', href: '/refrigerator-repair-west-palm-beach-fl' },
           { label: 'All Service Areas', href: '/service-areas' },
           { label: 'Service Directory', href: '/service-directory' },
@@ -163,7 +163,7 @@ const INFO_PAGES = {
     imageAlt: 'Schedule appliance repair service with Top Speed Appliance',
     imageMode: 'poster',
     h1: 'Schedule Service',
-    intro: 'Book a certified technician in about a minute — online, by phone, or through Speedy AI. Service runs Mon–Fri, 8am–7pm.',
+    intro: 'Book a technician in about a minute — online, by phone, or through Speedy AI. Service runs Mon–Fri, 8am–7pm.',
     sections: [
       {
         title: 'How Scheduling Works',
@@ -291,7 +291,7 @@ const INFO_PAGES = {
     image: '/images/site/about-technician.webp',
     imageAlt: 'Top Speed Appliance technicians',
     h1: 'Our Technicians',
-    intro: 'Licensed, EPA certified, uniformed — and tracked live to your door on every job.',
+    intro: 'Uniformed — and tracked live to your door on every job.',
     sections: [
       {
         title: 'The Team',

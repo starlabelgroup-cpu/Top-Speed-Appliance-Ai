@@ -16,8 +16,8 @@ import { BOOKING_CONFIG } from '../config/bookingConfig'
 export const SITE_URL = 'https://www.topspeedappliance.net'
 
 const HOME_META = {
-  title: 'Top Speed Appliance - Refrigerator, Washer, Oven & Dishwasher Repair Near Me',
-  description: 'Expert appliance repair services in South Florida. Refrigerator repair near me, washer and dryer repair, oven and stove repair, dishwasher repair. Fast response, certified technicians.',
+  title: 'Appliance Repair Tips & Guides | Top Speed Appliance',
+  description: 'Repair guides, maintenance tips, and honest advice for South Florida homeowners — refrigerators, washers, dryers, ovens, and dishwashers — from Top Speed Appliance.',
 }
 
 // Location + service landing pages (LocationServicePage). Their runtime head
@@ -30,7 +30,7 @@ const LOCATION_PAGE_META = Object.fromEntries(
     entry.canonicalPath,
     {
       title: `${entry.serviceName} in ${entry.cityName} FL | Top Speed Appliance`,
-      description: `Same-day ${entry.serviceName.toLowerCase()} in ${entry.cityName}. Licensed & insured technicians. $99 diagnostic credited toward your repair, 90-day warranty. Mon–Fri 8am–7pm — call Top Speed Appliance today.`,
+      description: `${entry.serviceName} in ${entry.cityName} from Top Speed Appliance. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm — call (844) 460-7038.`,
     },
   ])
 )
@@ -43,35 +43,35 @@ const CITY_PAGE_META = {
     description: 'The Super Fly Stream Network: live sponsored video, display and native advertising on both sides of the stream, with Top Speed Appliance booking one click away.',
   },
   '/appliance-repair-fort-lauderdale': {
-    title: 'Appliance Repair in Fort Lauderdale, FL | Same-Day Service',
+    title: 'Appliance Repair in Fort Lauderdale, FL | Top Speed Appliance',
     description: 'Appliance repair in Fort Lauderdale from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-hollywood-fl': {
-    title: 'Appliance Repair in Hollywood, FL | Same-Day Service',
+    title: 'Appliance Repair in Hollywood, FL | Top Speed Appliance',
     description: 'Appliance repair in Hollywood from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-plantation-fl': {
-    title: 'Appliance Repair in Plantation, FL | Same-Day Service',
+    title: 'Appliance Repair in Plantation, FL | Top Speed Appliance',
     description: 'Appliance repair in Plantation from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-pembroke-pines-fl': {
-    title: 'Appliance Repair in Pembroke Pines, FL | Same-Day Service',
+    title: 'Appliance Repair in Pembroke Pines, FL | Top Speed Appliance',
     description: 'Appliance repair in Pembroke Pines from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-delray-beach-fl': {
-    title: 'Appliance Repair in Delray Beach, FL | Same-Day Service',
+    title: 'Appliance Repair in Delray Beach, FL | Top Speed Appliance',
     description: 'Appliance repair in Delray Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-boynton-beach-fl': {
-    title: 'Appliance Repair in Boynton Beach, FL | Same-Day Service',
+    title: 'Appliance Repair in Boynton Beach, FL | Top Speed Appliance',
     description: 'Appliance repair in Boynton Beach from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-jupiter-fl': {
-    title: 'Appliance Repair in Jupiter, FL | Same-Day Service',
+    title: 'Appliance Repair in Jupiter, FL | Top Speed Appliance',
     description: 'Appliance repair in Jupiter from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
   '/appliance-repair-palm-beach-gardens-fl': {
-    title: 'Appliance Repair in Palm Beach Gardens, FL | Same-Day Service',
+    title: 'Appliance Repair in Palm Beach Gardens, FL | Top Speed Appliance',
     description: 'Appliance repair in Palm Beach Gardens from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
   },
 }
@@ -88,21 +88,21 @@ const CITY_PAGE_META = {
 const SEO_PAGE_META = {}
 for (const problem of SEO_PROBLEMS) {
   SEO_PAGE_META[`/${problem.slug}`] = {
-    title: `${problem.title} | Same-Day Appliance Repair | Top Speed Appliance`,
-    description: `${problem.summary} Top Speed Appliance offers same-day appliance repair across Broward, Palm Beach, and Miami-Dade. Call ${BOOKING_CONFIG.PHONE_NUMBER}.`,
+    title: `${problem.title} | Top Speed Appliance`,
+    description: `${problem.summary} Top Speed Appliance provides appliance repair across Broward, Palm Beach, and Miami-Dade. Call ${BOOKING_CONFIG.PHONE_NUMBER}.`,
   }
 }
 for (const county of SEO_COUNTIES) {
   SEO_PAGE_META[`/${county.slug}`] = {
     title: `Appliance Repair in ${county.name} | Top Speed Appliance`,
-    description: `Need appliance repair in ${county.name}? Same-day service available. Book online or call ${BOOKING_CONFIG.PHONE_NUMBER} for fast help.`,
+    description: `Need appliance repair in ${county.name}? Book online or call ${BOOKING_CONFIG.PHONE_NUMBER} — appointments Monday–Friday, 8 AM–7 PM.`,
   }
 }
 for (const cityName of getAllCities()) {
   const county = SEO_COUNTIES.find((c) => (SEO_CITIES_BY_COUNTY[c.slug] || []).includes(cityName))
   SEO_PAGE_META[`/${getCitySlug(cityName)}`] = {
     title: `Appliance Repair in ${cityName} FL | Top Speed Appliance`,
-    description: `Looking for appliance repair in ${cityName}? We serve ${county ? county.name : 'South Florida'} with same-day appointments. Call ${BOOKING_CONFIG.PHONE_NUMBER} or book online.`,
+    description: `Looking for appliance repair in ${cityName}? We serve ${county ? county.name : 'South Florida'} with appointments Monday–Friday, 8 AM–7 PM. Call ${BOOKING_CONFIG.PHONE_NUMBER} or book online.`,
   }
 }
 const SEO_AREAS = [
@@ -112,7 +112,7 @@ const SEO_AREAS = [
 for (const service of SEO_SERVICES) {
   for (const area of SEO_AREAS) {
     SEO_PAGE_META[`/${service.slug}-${area.slug}`] = {
-      title: `${service.name} in ${area.label} | Same-Day Service`,
+      title: `${service.name} in ${area.label} | Top Speed Appliance`,
       description: service.partner
         ? `${service.short} Serving ${area.label}.`
         : `${service.short} Serving ${area.label}. Call ${BOOKING_CONFIG.PHONE_NUMBER} or book online with Top Speed Appliance.`,
@@ -228,7 +228,7 @@ const STATIC_PAGE_META = {
   },
   '/our-technicians': {
     title: 'Our Technicians | Top Speed Appliance',
-    description: 'Meet the Top Speed Appliance technicians: licensed, EPA certified company techs and a vetted provider network — uniformed, tracked live, warranty-backed.',
+    description: 'Meet the Top Speed Appliance technicians: company techs and a vetted provider network — uniformed, tracked live, warranty-backed.',
   },
   '/turbo-search': {
     title: 'Turbo Search | Top Speed Appliance',

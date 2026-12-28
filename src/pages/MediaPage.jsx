@@ -35,7 +35,7 @@ function PosterImg({ src, alt }) {
 const VIDEOS = [
   { title: 'Why your fridge isn’t cooling', meta: '6:42  •  Repair Library' },
   { title: 'Washer won’t drain? Check this first', meta: '4:18  •  Repair Library' },
-  { title: 'Inside a same-day oven repair', meta: '9:05  •  From the Field' },
+  { title: 'Inside an oven repair, start to finish', meta: '9:05  •  From the Field' },
 ]
 
 const NEWS = [
@@ -176,7 +176,7 @@ export default function MediaPage() {
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(220px,1fr))', gap: 14, marginTop: 16 }}>
               <PosterImg src="/visuals/visual-logo.jpg" alt="Top Speed Appliance Repair logo — The Faster, The Better" />
-              <PosterImg src="/visuals/visual-hero.jpg" alt="Appliance Broken? Book Same-Day Repair — Broward County" />
+              <PosterImg src="/visuals/visual-hero.jpg" alt="Appliance Broken? Book a Repair — Broward County" />
               <PosterImg src="/visuals/visual-book-now.jpg" alt="Appliance Broken? Book Now" />
               <PosterImg src="/visuals/visual-oven.jpg" alt="Book Now Online Today — Affordable Appliance Repair" />
               <PosterImg src="/visuals/visual-washer-dryer.jpg" alt="Washer or Dryer Not Working? We fix it FAST" />
@@ -184,7 +184,7 @@ export default function MediaPage() {
               <PosterImg src="/visuals/visual-fast-reliable.jpg" alt="Fast, Reliable, Professional" />
               <PosterImg src="/visuals/visual-fridge-not-cooling.jpg" alt="Fridge Not Cooling?" />
               <PosterImg src="/visuals/visual-fix-fast.jpg" alt="Appliance Broken? We Fix It Fast" />
-              <PosterImg src="/visuals/visual-same-day.jpg" alt="Same-Day Appliance Repair" />
+              <PosterImg src="/visuals/visual-same-day.jpg" alt="Appliance Repair — Top Speed Appliance" />
               <PosterImg src="/visuals/visual-refrigerator.jpg" alt="Refrigerator Repair" />
               <PosterImg src="/visuals/visual-dishwasher.jpg" alt="Dishwasher Repair" />
               <PosterImg src="/visuals/visual-dryer.jpg" alt="Dryer Repair" />

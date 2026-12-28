@@ -106,8 +106,8 @@ function buildServiceSchema({ origin, canonicalPath, service, areaName, areaType
 function buildFaqSchema({ origin, canonicalPath, problem }) {
   const questions = [
     {
-      name: `Do you offer same-day help for ${problem.title.toLowerCase()}?`,
-      text: 'Yes. Top Speed Appliance offers fast scheduling across South Florida and can often provide same-day service depending on availability.'
+      name: `How fast can I get help for ${problem.title.toLowerCase()}?`,
+      text: 'We book appointments Monday–Friday, 8 AM–7 PM across South Florida. Book online or call (844) 460-7038 and we will confirm the earliest window for your area.'
     },
     {
       name: `Is ${problem.title.toLowerCase()} dangerous?`,
@@ -212,8 +212,8 @@ export default function SeoLandingPage() {
   const seo = useMemo(() => {
     if (pageModel.type === 'problem') {
       const { problem } = pageModel
-      const title = `${problem.title} | Same-Day Appliance Repair | Top Speed Appliance`
-      const description = `${problem.summary} Top Speed Appliance offers same-day appliance repair across Broward, Palm Beach, and Miami-Dade. Call ${BOOKING_CONFIG.PHONE_NUMBER}.`
+      const title = `${problem.title} | Top Speed Appliance`
+      const description = `${problem.summary} Top Speed Appliance provides appliance repair across Broward, Palm Beach, and Miami-Dade. Call ${BOOKING_CONFIG.PHONE_NUMBER}.`
 
       return {
         title,
@@ -261,7 +261,7 @@ export default function SeoLandingPage() {
     if (pageModel.type === 'city') {
       const countyName = cityCountyName(pageModel.cityName)
       const title = `Appliance Repair in ${pageModel.cityName} FL | Top Speed Appliance`
-      const description = `Looking for appliance repair in ${pageModel.cityName}? We serve ${countyName} with same-day appointments. Call ${BOOKING_CONFIG.PHONE_NUMBER} or book online.`
+      const description = `Looking for appliance repair in ${pageModel.cityName}? We serve ${countyName} with appointments Monday–Friday, 8 AM–7 PM. Call ${BOOKING_CONFIG.PHONE_NUMBER} or book online.`
 
       return {
         title,
@@ -285,7 +285,7 @@ export default function SeoLandingPage() {
     if (pageModel.type === 'service-location') {
       const { service, locationName, locationType } = pageModel
       const areaLabel = locationType === 'county' ? locationName : `${locationName} FL`
-      const title = `${service.name} in ${areaLabel} | Same-Day Service`
+      const title = `${service.name} in ${areaLabel} | Top Speed Appliance`
       const description = service.partner
         ? `${service.short} Serving ${areaLabel}.`
         : `${service.short} Serving ${areaLabel}. Call ${BOOKING_CONFIG.PHONE_NUMBER} or book online with Top Speed Appliance.`
@@ -440,7 +440,7 @@ export default function SeoLandingPage() {
     if (pageModel.type === 'problem') return pageModel.problem.summary
     if (pageModel.type === 'service-location') return pageModel.service.short
     if (pageModel.type === 'service') return pageModel.service.short
-    return 'Top Speed Appliance provides fast, reliable service with same-day availability.'
+    return 'Top Speed Appliance provides reliable service across South Florida, Monday–Friday, 8 AM–7 PM.'
   })()
 
   // Services flagged with a partner (dryer vent cleaning → Cleanout Vents)
@@ -615,7 +615,7 @@ export default function SeoLandingPage() {
           ) : (
             <>
               <h2 className="seo-landing-footer-title">Ready to Schedule?</h2>
-              <p className="seo-landing-footer-text">Book online or call now for same-day availability.</p>
+              <p className="seo-landing-footer-text">Book online or call (844) 460-7038 to book your appointment.</p>
               <div className="seo-landing-actions">
                 <button type="button" className="cta-button primary-btn" onClick={openSpeedy}>Book Online</button>
                 <a className="cta-button secondary-btn" href={BOOKING_CONFIG.PHONE_LINK}>Call {BOOKING_CONFIG.PHONE_NUMBER}</a>

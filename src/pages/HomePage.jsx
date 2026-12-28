@@ -86,11 +86,11 @@ export default function HomePage() {
             <span className="ts-hero-stripes" aria-hidden="true"><RacingIcon name="stripes" size={26} /></span>
             <span className="os-pill os-hero-pill">● Service OS — Live</span>
             <h1 className="os-hero-title">
-              Appliance Repair.
+              Appliance Repair
               <br />
-              Smarter. Faster.
+              Tips, Guides &amp;
               <br />
-              Connected.
+              Honest Advice.
             </h1>
             <p className="os-hero-copy">
               Professional home and commercial appliance service, powered by Speedy AI and the Top
@@ -246,7 +246,7 @@ export default function HomePage() {
                 <span className="ts-call-band band-p130" aria-hidden="true">CALL NOW · 844-460-7038</span>
               </span>
               <span className="ts-band-poster os-poster-cell">
-                <img className="os-poster-img" src="/visuals/visual-same-day.webp" alt="Same-Day Appliance Repair — Top Speed Appliance poster" loading="lazy" />
+                <img className="os-poster-img" src="/visuals/visual-same-day.webp" alt="Appliance Repair — Top Speed Appliance poster" loading="lazy" />
                 <span className="ts-call-band band-p130" aria-hidden="true">CALL NOW · 844-460-7038</span>
               </span>
               <span className="ts-band-poster os-poster-cell">

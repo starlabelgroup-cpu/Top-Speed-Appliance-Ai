@@ -56,7 +56,7 @@ function HomeCityGrid() {
       <p className="home-city-eyebrow">Local Service Directory</p>
       <h2>Appliance Repair by City</h2>
       <p className="home-city-grid-subtitle">
-        Find appliance repair in your city. Choose an appliance, then pick the local page for same-day service options.
+        Find appliance repair in your city. Choose an appliance, then pick the local page to see services and book an appointment.
       </p>
 
       <div className="home-city-appliances" role="group" aria-label="Filter by appliance">

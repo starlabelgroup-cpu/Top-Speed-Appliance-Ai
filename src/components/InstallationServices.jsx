@@ -13,7 +13,7 @@ const installationServices = [
     href: '/washer-dryer-installation',
     image: '/images/service/washer-dryer-service.webp',
     title: 'Washer and Dryer Installation',
-    desc: 'Washer and dryer hookups, venting, and leveling handled by certified technicians.',
+    desc: 'Washer and dryer hookups, venting, and leveling handled by our technicians.',
   },
   {
     href: '/refrigerator-installation',
