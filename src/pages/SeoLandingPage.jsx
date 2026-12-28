@@ -354,7 +354,7 @@ export default function SeoLandingPage() {
 
   if (pageModel.type === 'not-found') {
     return (
-      <main className="seo-landing-page">
+      <main id="main-content" tabindex="-1" className="seo-landing-page">
         <section className="seo-landing-header">
           <h1 className="seo-landing-title">Page Not Found</h1>
           <p className="seo-landing-subtitle">The page you are looking for does not exist.</p>
@@ -449,7 +449,7 @@ export default function SeoLandingPage() {
   const isPartnerService = Boolean(pageModel.service?.partner)
 
   return (
-    <main className="seo-landing-page">
+    <main id="main-content" tabindex="-1" className="seo-landing-page">
       <section className="seo-landing-header">
         <div className="seo-landing-breadcrumb">
           <Link to="/">Home</Link>
