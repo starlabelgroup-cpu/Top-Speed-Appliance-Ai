@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { SERVICE_OS_LINKS, attributionSearch, useAttributionSearch, withAttribution } from '../lib/serviceOs'
 import SocialStreamBlock from './SocialStreamBlock'
 import LibraryAd from './LibraryAd'
-import { AdSection, TopsUpdatesSlot, FlyRotationSlot } from './AdSlots'
+import { AdSection, TopsUpdatesSlot } from './AdSlots'
 import { RacingIcon } from './RacingMotifs'
 import '../styles/service-and-city-pages.css'
 
@@ -263,11 +263,6 @@ const CityPageComponent = ({ city }) => {
           nothing when the library returns no ad. */}
       <LibraryAd slot="city" city={city} />
 
-      {/* FlyStream rotation placement (2026-12-18 "Everything"): one
-          live FlyOS rotation unit per city page. */}
-      <AdSection>
-        <FlyRotationSlot />
-      </AdSection>
 
       {/* Final CTA */}
       <section className="city-final-cta">

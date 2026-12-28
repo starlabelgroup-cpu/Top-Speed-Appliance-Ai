@@ -38,10 +38,6 @@ const LOCATION_PAGE_META = Object.fromEntries(
 // City pages (CityPage). Same approach: the exact seoTitle/metaDescription
 // strings the component applies at runtime, keyed by route path.
 const CITY_PAGE_META = {
-  '/super-fly-stream-network': {
-    title: 'Super Fly Stream Network | Top Speed Appliance',
-    description: 'The Super Fly Stream Network: live sponsored video, display and native advertising on both sides of the stream, with Top Speed Appliance booking one click away.',
-  },
   '/appliance-repair-fort-lauderdale': {
     title: 'Appliance Repair in Fort Lauderdale, FL | Top Speed Appliance',
     description: 'Appliance repair in Fort Lauderdale from Top Speed Appliance: washer, dryer, refrigerator & oven repair. $99 diagnostic credited toward your repair, $210 flat labor, 90-day warranty. Mon–Fri 8am–7pm.',
