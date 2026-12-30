@@ -33,7 +33,7 @@ const ECO_CARDS = [
   { name: 'Book OS', desc: 'Service Setters dispatch', status: 'Live', href: SERVICE_OS_LINKS.book },
   { name: 'Appliance Connect Pro', desc: 'Your garage + history — homeowners & property managers', status: 'Live', href: SERVICE_OS_LINKS.connectProApp },
   { name: 'Local OS', desc: 'Directory, reviews, ads', status: 'Live', href: SERVICE_OS_LINKS.local },
-  { name: 'Media OS', desc: 'Top Speed 360 hub', status: 'In Design', to: '/media-os' },
+  { name: 'Media OS', desc: 'Super Fly Stream · Fly Video · PulseStream · Ad Server', status: 'Live', to: '/media-os' },
   { name: 'Appliance Connect', desc: 'Book, track and manage your repairs — customers', status: 'Live', href: SERVICE_OS_LINKS.connect },
   { name: 'Appliance Pro', desc: 'Commercial appliance service', status: 'Live', href: SERVICE_OS_LINKS.appliancePro },
   { name: 'PulseStream', desc: 'Live flyer streams', status: 'Live', href: SERVICE_OS_LINKS.pulseStream },
