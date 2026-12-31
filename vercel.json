@@ -1353,6 +1353,1038 @@
       "destination": "/index.html"
     },
     {
+      "source": "/coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dania",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hallandale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/north-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oakland-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/southwest-ranches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/aventura",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-aventura",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-aventura",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-aventura",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-aventura",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-aventura",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-aventura",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/bal-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-bal-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-bal-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-bal-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-bal-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-bal-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-bal-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/belle-glade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-belle-glade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-belle-glade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-belle-glade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-belle-glade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-belle-glade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-belle-glade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooper-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-cooper-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-cooper-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-cooper-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-cooper-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-cooper-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-cooper-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/coral-gables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-coral-gables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-coral-gables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-coral-gables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-coral-gables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-coral-gables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-coral-gables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cutler-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-cutler-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-cutler-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-cutler-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-cutler-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-cutler-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-cutler-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dania-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-dania-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-dania-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-dania-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-dania-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-dania-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-dania-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/florida-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-florida-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-florida-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-florida-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-florida-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-florida-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-florida-city",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/greenacres",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-greenacres",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-greenacres",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-greenacres",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-greenacres",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-greenacres",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-greenacres",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hallandale-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-hallandale-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-hallandale-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-hallandale-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-hallandale-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-hallandale-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-hallandale-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hialeah-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-hialeah-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-hialeah-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-hialeah-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-hialeah-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-hialeah-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-hialeah-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hillsboro-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-hillsboro-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-hillsboro-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-hillsboro-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-hillsboro-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-hillsboro-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-hillsboro-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/key-biscayne",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-key-biscayne",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-key-biscayne",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-key-biscayne",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-key-biscayne",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-key-biscayne",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-key-biscayne",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lake-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lake-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-lake-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-lake-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-lake-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-lake-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-lake-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lake-worth-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lake-worth-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-lake-worth-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-lake-worth-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-lake-worth-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-lake-worth-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-lake-worth-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lauderdale-by-the-sea",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lauderdale-by-the-sea",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-lauderdale-by-the-sea",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-lauderdale-by-the-sea",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-lauderdale-by-the-sea",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-lauderdale-by-the-sea",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-lauderdale-by-the-sea",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lauderdale-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lauderdale-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-lauderdale-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-lauderdale-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-lauderdale-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-lauderdale-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-lauderdale-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lazy-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lazy-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-lazy-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-lazy-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-lazy-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-lazy-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-lazy-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lighthouse-point",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lighthouse-point",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-lighthouse-point",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-lighthouse-point",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-lighthouse-point",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-lighthouse-point",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-lighthouse-point",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/miami-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-miami-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-miami-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-miami-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-miami-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-miami-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-miami-gardens",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/north-miami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-north-miami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-north-miami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-north-miami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-north-miami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-north-miami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-north-miami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/north-miami-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-north-miami-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-north-miami-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-north-miami-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-north-miami-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-north-miami-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-north-miami-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/north-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-north-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-north-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-north-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-north-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-north-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-north-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/palm-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-palm-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-palm-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-palm-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-palm-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-palm-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-palm-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/pembroke-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-pembroke-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-pembroke-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-pembroke-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-pembroke-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-pembroke-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-pembroke-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/riviera-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-riviera-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-riviera-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-riviera-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-riviera-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-riviera-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-riviera-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/royal-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-royal-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-royal-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-royal-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-royal-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-royal-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-royal-palm-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sea-ranch-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-sea-ranch-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-sea-ranch-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-sea-ranch-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-sea-ranch-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-sea-ranch-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-sea-ranch-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sunny-isles-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-sunny-isles-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-sunny-isles-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-sunny-isles-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-sunny-isles-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-sunny-isles-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-sunny-isles-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/surfside",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-surfside",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-surfside",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-surfside",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-surfside",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-surfside",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-surfside",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sweetwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-sweetwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-sweetwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-sweetwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-sweetwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-sweetwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-sweetwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/west-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-west-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-west-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-west-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-west-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-west-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-west-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wilton-manors",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-wilton-manors",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/home-appliance-repair-wilton-manors",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial-appliance-repair-wilton-manors",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-installation-wilton-manors",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-delivery-wilton-manors",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-vent-cleaning-wilton-manors",
+      "destination": "/index.html"
+    },
+    {
       "source": "/blog/:slug",
       "destination": "/index.html"
     },

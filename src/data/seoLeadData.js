@@ -34,7 +34,16 @@ export const SEO_CITIES_BY_COUNTY = {
     'Boynton Beach',
     'Jupiter',
     'Palm Beach Gardens',
-    'Wellington'
+    'Wellington',
+    'Belle Glade',
+    'Greenacres',
+    'Lake Park',
+    'Lake Worth Beach',
+    'North Palm Beach',
+    'Palm Beach',
+    'Palm Springs',
+    'Riviera Beach',
+    'Royal Palm Beach'
   ],
   'broward-county': [
     'Fort Lauderdale',
@@ -56,7 +65,20 @@ export const SEO_CITIES_BY_COUNTY = {
     'Weston',
     'Southwest Ranches',
     'Oakland Park',
-    'Tamarac'
+    'Tamarac',
+    'Cooper City',
+    'Dania Beach',
+    'Hallandale Beach',
+    'Hillsboro Beach',
+    'Lauderdale-by-the-Sea',
+    'Lauderdale Lakes',
+    'Lazy Lake',
+    'Lighthouse Point',
+    'Miramar',
+    'Pembroke Park',
+    'Sea Ranch Lakes',
+    'West Park',
+    'Wilton Manors'
   ],
   'miami-dade-county': [
     'Miami',
@@ -64,7 +86,20 @@ export const SEO_CITIES_BY_COUNTY = {
     'Miami Beach',
     'Doral',
     'Kendall',
-    'Homestead'
+    'Homestead',
+    'Aventura',
+    'Bal Harbour',
+    'Coral Gables',
+    'Cutler Bay',
+    'Florida City',
+    'Hialeah Gardens',
+    'Key Biscayne',
+    'Miami Gardens',
+    'North Miami',
+    'North Miami Beach',
+    'Sunny Isles Beach',
+    'Surfside',
+    'Sweetwater'
   ]
 }
 
