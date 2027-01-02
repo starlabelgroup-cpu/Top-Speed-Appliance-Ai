@@ -33,6 +33,14 @@ function Footer() {
           Precision motorsport, applied to appliance repair.
         </p>
       </div>
+
+      {/* PT-911 placement amendment (Ramone 2027-01-02): the Super Fly Stream
+          Network band sits directly below the Top Speed mascot. */}
+      <div className="os-superfly-band" style={{ maxWidth: 1000, margin: '22px auto 6px', padding: '0 16px', textAlign: 'center' }}>
+        <p className="os-superfly-head" style={{ fontWeight: 800, letterSpacing: '.06em', marginBottom: 10 }}>SUPER FLY STREAM NETWORK</p>
+        <div data-ts-superfly></div>
+      </div>
+
       <p className="os-foot-nav">
         <a href="https://topspeedserviceos.com/os-hub" target="_blank" rel="noopener noreferrer">Staff sign-in</a>
       </p>
@@ -95,11 +103,6 @@ function Footer() {
           <a href="https://topspeedserviceos.com/jobs" target="_blank" rel="noopener noreferrer" style={{ display: 'block', lineHeight: 1.9 }}>Jobs</a>
           <Link to="/privacy" style={{ display: 'block', lineHeight: 1.9 }}>Privacy Policy</Link>
         </div>
-      </div>
-
-      <div className="os-superfly-band" style={{ maxWidth: 1000, margin: '22px auto 6px', padding: '0 16px', textAlign: 'center' }}>
-        <p className="os-superfly-head" style={{ fontWeight: 800, letterSpacing: '.06em', marginBottom: 10 }}>SUPER FLY STREAM NETWORK</p>
-        <div data-ts-superfly></div>
       </div>
 
       <div className="footer-social" aria-label="Social media">
