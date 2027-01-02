@@ -1,8 +1,20 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { ShieldBadge } from './RacingMotifs'
 
 function Footer() {
+  // PT-911 (Ramone 2027-01-01): Super Fly Stream Network in the .NET footer.
+  // Satellite embed pattern from the flagship's super-fly-embed.js header:
+  // mount <div data-ts-superfly> + the absolute flagship script URL.
+  useEffect(() => {
+    if (document.querySelector('script[data-ts-superfly-embed]')) return
+    const s = document.createElement('script')
+    s.src = 'https://topspeedserviceos.com/shared/super-fly-embed.js'
+    s.defer = true
+    s.setAttribute('data-ts-superfly-embed', '1')
+    document.body.appendChild(s)
+  }, [])
+
   return (
     <footer className="footer footer-os">
       <div className="os-checker ts-checker-band" aria-hidden="true" />
@@ -83,6 +95,11 @@ function Footer() {
           <a href="https://topspeedserviceos.com/jobs" target="_blank" rel="noopener noreferrer" style={{ display: 'block', lineHeight: 1.9 }}>Jobs</a>
           <Link to="/privacy" style={{ display: 'block', lineHeight: 1.9 }}>Privacy Policy</Link>
         </div>
+      </div>
+
+      <div className="os-superfly-band" style={{ maxWidth: 1000, margin: '22px auto 6px', padding: '0 16px', textAlign: 'center' }}>
+        <p className="os-superfly-head" style={{ fontWeight: 800, letterSpacing: '.06em', marginBottom: 10 }}>SUPER FLY STREAM NETWORK</p>
+        <div data-ts-superfly></div>
       </div>
 
       <div className="footer-social" aria-label="Social media">
